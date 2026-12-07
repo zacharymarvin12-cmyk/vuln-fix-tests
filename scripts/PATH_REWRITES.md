@@ -21,3 +21,13 @@ The addendum text refers to lab paths such as `depth/E5_second_labeller/...` and
 (`repro-bundle/NOT_SHIPPED.tsv`). The gate now checks `repro-bundle/MANIFEST.release.sha256`, the frozen manifest minus exactly those
 lines. The two-line change is in `scripts/run_all.sh.diff`. `scripts/verify_bundle_split.py` checks the split (321 + 277 = 598).
 `MANIFEST.sha256` itself is shipped unchanged.
+
+## Role-word mapping for the frozen independent number check (step 5 of `scripts/reproduce.sh`)
+
+The frozen `repro-bundle/independent_check/indep_number_check.py` treats a value as the reviewer's own recompute (its own
+bootstrap B and seed, which by design differs slightly from the official output) only when the sentence names the internal
+role "Critic" within 160 characters before the value. The public paper uses neutral wording, so step 5 writes a scratch copy of
+`paper/PAPER.md` in the output folder with exactly three phrases mapped back ("The independent reviewer recomputed" -> "Critic
+independently recomputed"; "the reviewer's seed" -> "Critic's seed"; "The reviewer's recompute" -> "Critic's recompute"; same
+lines, no number touched) and runs the check on that copy. The shipped
+`paper/PAPER.md` is unchanged by this step.

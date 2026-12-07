@@ -3,7 +3,7 @@
 A pre-registered confirmation (paper v2, 21 November 2026, America/New_York) with external replication on MoreFixes (E1), an
 ecosystem breakdown (E2), a new-test decomposition (E3), a follow-up-window check (E4), and addendum E5 (second labeller).
 
-This package is a **local release candidate**. Copyright and authorship: Zachary Marvin. The public repository URL is not set yet (TODO: GitHub URL, to be filled in at push time). This copy has not been pushed and nothing has been posted from this machine.
+Public release. Copyright and authorship: Zachary Marvin. The public repository is [https://github.com/zacharymarvin12-cmyk/vuln-fix-tests](https://github.com/zacharymarvin12-cmyk/vuln-fix-tests).
 
 ## Licences
 
@@ -31,10 +31,10 @@ Official estimate $D = 0.141$, repo-cluster bootstrap 95% CI [0.1125, 0.1697] (B
 | Path | Role |
 |---|---|
 | `paper/PAPER.pdf`, `paper/PAPER.tex`, `paper/PAPER.md`, `paper/references.bib` | Public paper: a licence-cleaned rebuild of the reviewed paper v2 (29 pages). |
-| `paper/RELEASE_EDITS.diff` | Every change from the reviewed paper (author, licence line, internal banners and sentences). No number changed. |
+| `paper/RELEASE_EDITS.diff` | Every change from the reviewed paper (author, licence line, internal banners and sentences, repo-relative paths in place of lab-machine paths, neutral wording in place of internal role names). No number changed. |
 | `paper/build.sh`, `paper/header-includes.tex`, `paper/postprocess.py` | PDF rebuild with pandoc 3.14 and tectonic 0.17.0 from your `PATH` (neither is shipped). |
 | `addendum-e5/ADDENDUM_E5.md` | Addendum E5 (second labeller), reviewed text with the licence line; `ADDENDUM_E5.reviewed.md` and `RELEASE_EDITS.diff` show the one change. |
-| `addendum-e5/E5_second_labeller/` | E5 pre-registration, code, codebook, labels, sealed keys, rebuilt/recomputed results, hash list `E5.sha256` (packets not shipped). |
+| `addendum-e5/E5_second_labeller/` | E5 pre-registration, code, codebook, labels, sealed keys, rebuilt/recomputed results, hash list `E5.sha256` (packets not shipped). In two `INSTRUCTIONS.md` files one internal agent id is redacted; `REDACTIONS.tsv` gives their registered and release sha256. |
 | `addendum-e5/rescore_e5.py` | Re-scores E5 offline from the shipped key and labels and the frozen bundle. |
 | `ERRATA.md` | Errata and status notes (none changes a number). |
 | `repro-bundle/` | The frozen, reviewed reproduction bundle (code, hash registers, pre-registrations, cached extracts, frozen outputs, tests, independent number check), minus the files in `repro-bundle/NOT_SHIPPED.tsv`. |
@@ -76,9 +76,16 @@ Two offline builds were byte-identical (sha256 in `MANIFEST.md`).
 
 `repro-bundle/` is kept byte-identical apart from the manifest gate in `run_all.sh` (`scripts/run_all.sh.diff`), so its hash gates
 still pass. Its old "internal only", "draft" and "licence TBD" wording is historical and is superseded by this package's
-`LICENSE`, `LICENSE-paper` and `NOTICE`. The paper and bundle name the lab's AI agents by role ("Critic" reviewed, "Analyst"
-and "Engineer" checked and built, "Writer" wrote). `/workspace/lab` path literals are rewritten in memory at run time
-(`scripts/PATH_REWRITES.md`).
+`LICENSE`, `LICENSE-paper` and `NOTICE`. The bundle names the lab's AI agents by internal role labels (an independent reviewer, a second analyst, and the lab agents
+that built, labelled and wrote); the public paper and this README use neutral wording. Absolute lab-machine path literals in
+the bundle are rewritten in memory at run time (`scripts/PATH_REWRITES.md`).
+
+**Provenance note.** Internal lab identifiers remain in the frozen record under `repro-bundle/` for hash integrity: internal
+agent role labels, absolute lab-machine paths, and one lab backup-storage id (prefix `3718c71f`, inside backup paths) in 6
+files: `lab/c_vfc_tests_confirm/backup.sh`, `lab/c_vfc_tests_confirm/logs/backup_after_extract.log`,
+`lab/c_vfc_tests_confirm/logs/backup_after_score.log`, `lab/c_vfc_tests_confirm/depth/logs/e1_backup.log`,
+`lab/c_vfc_tests_confirm/depth/logs/e3_backup.log` and `lab/c_vfc_tests_confirm/depth/E4_followup_window/logs/e4_main.stdout`.
+No internal id appears in any other shipped file.
 
 ## Limitations
 

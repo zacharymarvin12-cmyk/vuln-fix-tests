@@ -152,13 +152,13 @@ Replication, Ecosystem Breakdown, and a New-Test Decomposition}
 No paid tools; public OSV exports, the MoreFixes v4 dump (CC BY 4.0;
 attribution below), and public Git repositories only.
 
-\textbf{Review status.} Confirmatory result review: Critic ACCEPT
-(\texttt{REVIEW\_RESULT.md}, 20 November 2026), with wording fixes
-applied below, including the paper-notes addendum of the same date. The
-pre-registered confirmatory call is GO. GATE0 is exploratory and does
-not alter that call. DEPTH result reviews: E1 ACCEPT (GO) with wording
-fixes W1--W4 (\texttt{REVIEW\_RESULT\_E1.md}, 20 November 2026); E2
-ACCEPT (confirmatory GO; E1-data NOT\_EVALUABLE)
+\textbf{Review status.} Confirmatory result review: independent-reviewer
+ACCEPT (\texttt{REVIEW\_RESULT.md}, 20 November 2026), with wording
+fixes applied below, including the paper-notes addendum of the same
+date. The pre-registered confirmatory call is GO. GATE0 is exploratory
+and does not alter that call. DEPTH result reviews: E1 ACCEPT (GO) with
+wording fixes W1--W4 (\texttt{REVIEW\_RESULT\_E1.md}, 20 November 2026);
+E2 ACCEPT (confirmatory GO; E1-data NOT\_EVALUABLE)
 (\texttt{REVIEW\_RESULT\_E2.md}, 20 November 2026); E3 ACCEPT (GO) with
 three wording and disclosure fixes (\texttt{REVIEW\_RESULT\_E3.md}, 21
 November 2026). All of those wording fixes are applied below.
@@ -234,8 +234,8 @@ New test definitions cover the whole confirmatory test-touch gap:
 \(D_{\mathrm{new}} = 0.170\) \([0.143, 0.196]\). These are new test
 definitions, never ``regression tests for the vulnerability''. The E3
 gate is point-based as registered; the Wilson lower bounds are \(0.79\)
-(security) and \(0.84\) (control). The labeller (Scout) is an agent
-applying the same codebook as the classifier, so the gate validates the
+(security) and \(0.84\) (control). The labeller is an AI agent applying
+the same codebook as the classifier, so the gate validates the
 implementation, not the construct. Inline Rust tests are unvalidated.
 
 \begin{quote}
@@ -265,8 +265,8 @@ is not a question about test quality, about tests that land in a later
 commit, or about whether the patch is causally more likely to include
 tests.
 
-The first study (\path{/workspace/lab/c_vfc_tests/}) pre-registered
-the ``less often'' direction:
+The first study (\path{repro-bundle/lab/c_vfc_tests/})
+pre-registered the ``less often'' direction:
 \(G = P(\text{test} \mid \text{matched control}) - P(\text{test} \mid \text{security fix}) > 0\),
 with a 10 percentage-point line. Its blind path-rule gate failed on a
 false-negative gap of 0.115 (3/26 security-arm misses versus 0/16
@@ -282,7 +282,7 @@ later lost in a box restore; the numbers just given survive only as
 reconstructed records (Section 3.7).
 
 This paper reports the pre-registered confirmation
-(\path{/workspace/lab/c_vfc_tests_confirm/}) and a pre-registered
+(\path{repro-bundle/lab/c_vfc_tests_confirm/}) and a pre-registered
 DEPTH extension on that confirmation (\texttt{depth/}). Before any of
 the new confirmatory sample was cloned, the confirmation hashed a
 protocol that (i) tests the \emph{reversed} direction,
@@ -290,9 +290,9 @@ protocol that (i) tests the \emph{reversed} direction,
 (ii) makes issue- or PR-referencing fix commits the primary comparator;
 (iii) holds out the first study's sample (and a buffer of unused frame
 positions); and (iv) uses an updated detector (rule v2) with a fresh
-60+60 label gate. Critic accepted the confirmatory result. The safe
-one-line claim, used verbatim wherever the confirmatory result is
-summarized, is:
+60+60 label gate. An independent reviewer accepted the confirmatory
+result. The safe one-line claim, used verbatim wherever the confirmatory
+result is summarized, is:
 
 \begin{quote}
 In 374 open-source repos, commits fixing OSV-recorded vulnerabilities
@@ -317,9 +317,9 @@ external-sample estimate is \(0.085\) \([0.042, 0.130]\) (JSON
 pre-registered half-size line \(0.0705\), and the GO rests on the
 registered point rule. The confirmatory \(0.141\) lies outside the E1
 interval, so the sign replicates externally and the size is smaller in
-that population. Critic rated the external sign HIGH, the smaller size
-(about 9 points versus 14) MEDIUM, and ``not attenuated below half''
-LOW. The E1 safe line, used verbatim, is:
+that population. The reviewer rated the external sign HIGH, the smaller
+size (about 9 points versus 14) MEDIUM, and ``not attenuated below
+half'' LOW. The E1 safe line, used verbatim, is:
 
 \begin{quote}
 In 185 open-source repos outside the original study's sample that also
@@ -335,9 +335,9 @@ confirmatory data (not a new confirmation) finds the effect positive in
 all 6 of 6 ecosystems, with a leave-one-out minimum of \(0.131\). The
 ecosystems are heterogeneous (Cochran \(Q\) \(p = 0.005\)). Packagist is
 weak at \(0.041\) \([-0.007, 0.096]\). This paper does not claim that
-the effect is the same size everywhere. Critic rated ``not carried by
-one ecosystem'' and ``positive in all six, significant in five'' HIGH,
-and rated uniformity of size LOW (do not claim). The E1-data
+the effect is the same size everywhere. The reviewer rated ``not carried
+by one ecosystem'' and ``positive in all six, significant in five''
+HIGH, and rated uniformity of size LOW (do not claim). The E1-data
 language-family breakdown is NOT\_EVALUABLE. The E2 safe line, used
 verbatim, is:
 
@@ -357,13 +357,12 @@ sample finds that new test definitions cover the whole test-touch gap:
 \([0.1433, 0.1964]\)). The measure is new test definitions, never
 ``regression tests for the vulnerability''. Required disclosures travel
 with that result: the Wilson lower bounds of the E3 gate are \(0.79\)
-and \(0.84\); the labeller (Scout) is an agent applying the same
-codebook as the classifier, so the gate validates the implementation,
-not the construct; and inline Rust tests are unvalidated. Critic rated
-the 17-point new-test gap and the claim that it covers all of the
-test-touch gap HIGH, and rated ``security fixes edit existing tests
-less'' and classifier validity MEDIUM. The E3 safe line, used verbatim,
-is:
+and \(0.84\); the labeller is an AI agent applying the same codebook as
+the classifier, so the gate validates the implementation, not the
+construct; and inline Rust tests are unvalidated. The reviewer rated the
+17-point new-test gap and the claim that it covers all of the test-touch
+gap HIGH, and rated ``security fixes edit existing tests less'' and
+classifier validity MEDIUM. The E3 safe line, used verbatim, is:
 
 \begin{quote}
 In 374 open-source repos, commits fixing OSV-recorded vulnerabilities
@@ -502,15 +501,15 @@ diffs were read by people.
 \subsection{Pre-registration}\label{pre-registration}
 
 The confirmation protocol is
-\path{/workspace/lab/c_vfc_tests_confirm/PREREG.md}. The SHA256 of
-the pre-registration body (\texttt{PREREG.md\#body}) is
+\path{repro-bundle/lab/c_vfc_tests_confirm/PREREG.md}. The SHA256
+of the pre-registration body (\texttt{PREREG.md\#body}) is
 \texttt{27abe3ec…0425}. Every phase of \texttt{run.py}
 (\texttt{-\/-clone}, \texttt{-\/-extract}, \texttt{-\/-score}) refuses
 to start unless \texttt{CRITIC\_CLEARED} exists and every hash in
-\texttt{PREREG.sha256} matches. Critic's plan review (18 November 2026)
-was CLEAR (GO). Changes after hashing are append-only in
-\texttt{AMENDMENTS.md} (Section 3.6). The body hash and the hashed files
-were not changed.
+\texttt{PREREG.sha256} matches. The independent reviewer's plan review
+(18 November 2026) was CLEAR (GO). Changes after hashing are append-only
+in \texttt{AMENDMENTS.md} (Section 3.6). The body hash and the hashed
+files were not changed.
 
 The pre-registered hypothesis is directional only: \(D > 0\) in
 repositories not used in the first study. Magnitude is reported with its
@@ -669,7 +668,7 @@ complete) and withhold the commit message, hash, arm and rule output.
 The sealed key is \texttt{out/label\_key.SEALED.json}. The question,
 unchanged from the first study, is whether the commit adds, modifies or
 deletes test code, including in-source test functions or modules. The
-labeller was Scout (blind, non-builder). Labels are in
+labeller was a separate lab agent (blind, non-builder). Labels are in
 \texttt{labelling/labels.csv} (SHA256 \texttt{3d3fd8c7…4cc0}). The gate
 passes if at least 54 packets are labelled in each arm, rule accuracy is
 at least 0.90 in each arm, and the absolute false-negative and
@@ -693,8 +692,8 @@ is now scripted in \texttt{repro/stages/a5\_candidates.py}
 \texttt{git\ diff} calls; the 30 selected with seed 20261120 equal the
 sealed A5 key's inline-only set). The eight truncated packets were
 rebuilt with a 5,000-line cap (three, A04, A07 and A08, were still cut).
-The 38 packets were labelled by Engineer (blind, non-builder; SHA256
-\texttt{559f8f23…801e}). The metric is agreement of the frozen v2
+The 38 packets were labelled by a second lab agent (blind, non-builder;
+SHA256 \texttt{559f8f23…801e}). The metric is agreement of the frozen v2
 detector with the labels, with exact Clopper--Pearson 95\% intervals. A5
 does not affect GO or KILL.
 
@@ -702,18 +701,18 @@ does not affect GO or KILL.
 running}\label{amendments-and-operational-running}
 
 \texttt{AMENDMENTS.md} is append-only. A1--A4 and A6 are operational:
-clones, extract, score and GATE0 were run off
-\path{/workspace/lab/cpu.lock} at \texttt{nice\ -n\ 19} under disk and
-memory guards, after a first clone crashed on a \texttt{du} race and a
-first GATE0 attempt was aborted when box-wide \texttt{MemAvailable} fell
-below 3 GB (abort log: 2,588,999,680 bytes, 8:05 AM ET). None of those
-amendments changes the estimand, the sample, the decision rule, the
-label gate or the analysis. A5 and the GATE0 specification were
-pre-registered before scoring, as just described. The SHA256 recorded in
-\texttt{A5.sha256} pins the first 7,159 bytes of the later-extended
-\texttt{AMENDMENTS.md} (the A5 section);
-\texttt{sha256sum\ -c\ A5.sha256} reports \texttt{AMENDMENTS.md} FAILED
-once later entries are appended, which is expected. The prefix check is
+clones, extract, score and GATE0 were run off the lab's CPU lock file
+\texttt{cpu.lock} at \texttt{nice\ -n\ 19} under disk and memory guards,
+after a first clone crashed on a \texttt{du} race and a first GATE0
+attempt was aborted when box-wide \texttt{MemAvailable} fell below 3 GB
+(abort log: 2,588,999,680 bytes, 8:05 AM ET). None of those amendments
+changes the estimand, the sample, the decision rule, the label gate or
+the analysis. A5 and the GATE0 specification were pre-registered before
+scoring, as just described. The SHA256 recorded in \texttt{A5.sha256}
+pins the first 7,159 bytes of the later-extended \texttt{AMENDMENTS.md}
+(the A5 section); \texttt{sha256sum\ -c\ A5.sha256} reports
+\texttt{AMENDMENTS.md} FAILED once later entries are appended, which is
+expected. The prefix check is
 \texttt{head\ -c\ 7159\ AMENDMENTS.md\ \textbar{}\ sha256sum} (expect
 \texttt{772cc1d2…916a}).
 
@@ -727,10 +726,11 @@ peak RSS 0.26 GB, exit 0, with no locked fallback.
 The first study's \texttt{RESULTS.md}, \texttt{out/}, labelling files
 and most clones are not on the box (a restore to about 6:16 PM ET on 18
 November 2026). Comparison numbers in this paper come from
-\path{/workspace/lab/c_vfc_tests/RESULTS_RECONSTRUCTED.md} and the
-reconstructed \path{/workspace/lab/c_vfc_tests/REVIEW_RESULT.md},
-which agree with the confirmation \texttt{PREREG.md} disclosure. They
-cannot be re-derived from files. The first study's sample also counted
+\path{repro-bundle/lab/c_vfc_tests/RESULTS_RECONSTRUCTED.md} and
+the reconstructed
+\path{repro-bundle/lab/c_vfc_tests/REVIEW_RESULT.md}, which agree
+with the confirmation \texttt{PREREG.md} disclosure. They cannot be
+re-derived from files. The first study's sample also counted
 \texttt{facebook/react} and \texttt{react/react} as two repositories
 although they share a HEAD; that duplication was not altered there (the
 sample was frozen) and is avoided here.
@@ -739,7 +739,7 @@ sample was frozen) and is avoided here.
 definitions}\label{depth-plan-and-shared-definitions}
 
 The DEPTH protocol is
-\path{/workspace/lab/c_vfc_tests_confirm/depth/DEPTH_PLAN.md},
+\path{repro-bundle/lab/c_vfc_tests_confirm/depth/DEPTH_PLAN.md},
 with frozen hashes in \texttt{depth/DEPTH\_PLAN.sha256}. Shared
 definitions match the confirmation: \(y\) is rule v2
 (\texttt{common\_confirm.is\_test\_path2} plus the frozen Rust inline
@@ -940,9 +940,9 @@ before the main run. Sources:
 
 The official call is \textbf{GO} (\texttt{decide.py}: ``D=0.1410, CI-lo
 0.1125\textgreater0, gate and guards pass''). Outputs:
-\texttt{out/results.json}. Critic independently recomputed the primary
-from \texttt{out/matched.json} as \(D = 0.141\) with a
-repository-cluster bootstrap (\(B = 1000\), Critic's seed) of
+\texttt{out/results.json}. The independent reviewer recomputed the
+primary from \texttt{out/matched.json} as \(D = 0.141\) with a
+repository-cluster bootstrap (\(B = 1000\), the reviewer's seed) of
 \([0.113, 0.169]\) and standard error 0.0141, close to the official
 interval \([0.113, 0.170]\) and official standard error 0.0146
 (different seed and \(B = 1000\)). No control commit is also a case
@@ -1076,10 +1076,11 @@ issue- or PR-referencing estimate is \(0.141\) \([0.113, 0.170]\), next
 to the first study's reconstructed S2 estimate of \(0.077\)
 \([0.029, 0.128]\) on the same (security minus control) scale. That
 interval is the sign flip of \(G = -0.077\) \([-0.128, -0.029]\), from
-\path{/workspace/lab/c_vfc_tests/RESULTS_RECONSTRUCTED.md} and the
-reconstructed \path{/workspace/lab/c_vfc_tests/REVIEW_RESULT.md}.
-The confirmation's point estimate is larger, but the intervals overlap.
-The samples, the detector and, for the primary, the exact control draw
+\path{repro-bundle/lab/c_vfc_tests/RESULTS_RECONSTRUCTED.md} and
+the reconstructed
+\path{repro-bundle/lab/c_vfc_tests/REVIEW_RESULT.md}. The
+confirmation's point estimate is larger, but the intervals overlap. The
+samples, the detector and, for the primary, the exact control draw
 differ, and the first study's files were lost, so this is a descriptive
 comparison of sign and a cautious comparison of size, not a pooled
 estimate.
@@ -1174,7 +1175,7 @@ agree). That packet's first-parent diff
 \texttt{actix-files/CHANGES.md}, \texttt{actix-files/src/lib.rs} and
 \texttt{actix-files/src/named.rs}, with no test path;
 \texttt{out/label\_key.SEALED.json} records arm \texttt{ctl} and
-\texttt{rule\_y\ =\ 1}. Of Scout's 120 notes, 67 use the template
+\texttt{rule\_y\ =\ 1}. Of the labeller's 120 notes, 67 use the template
 ``modifies test code: \textless test paths\textgreater{}'', 51 use the
 template ``production/docs/build files only'', and 2 use other wording
 (L060, a CI workflow judged not to be test code; L103, which cites the
@@ -1191,9 +1192,9 @@ specific test functions and modules. That check is one-sided.
 
 \subsection{A5 (secondary, non-gating)}\label{a5-secondary-non-gating}
 
-Engineer labelled all 38 packets 1. Agreement with the frozen v2
-detector is therefore 30/30 \(= 1.00\) on the inline-only subset
-(Clopper--Pearson 95\% \([0.884, 1.000]\)), 8/8 \(= 1.00\) on the
+The second lab agent labelled all 38 packets 1. Agreement with the
+frozen v2 detector is therefore 30/30 \(= 1.00\) on the inline-only
+subset (Clopper--Pearson 95\% \([0.884, 1.000]\)), 8/8 \(= 1.00\) on the
 truncated subset (\([0.631, 1.000]\)), and 38/38 \(= 1.00\) overall
 (\([0.907, 1.000]\)), with 0 rule-1/label-0 and 0 rule-0/label-1
 disagreements. By arm, that is 8 security and 30 control packets.
@@ -1269,7 +1270,7 @@ commit practice, not test quality or cause.
 \end{quote}
 
 The reporting file \texttt{depth/out/e1\_report.json} is left frozen.
-The safe line embedded in that file was superseded by Critic's W1
+The safe line embedded in that file was superseded by the reviewer's W1
 wording, and the W1 line above is the one in force.
 
 The official figures behind that line, from
@@ -1355,10 +1356,10 @@ referenced fixes (0.136) than Prospector-mined ones (0.031, CI
 was 0.087 versus 0.037 (difference not tested). Mis-attributed
 Prospector commits would dilute \(D\), but this was not checked. (Direct
 \(0.1360\) \([0.0729, 0.1942]\), 474 / 127; Prospector \(0.0309\)
-\([-0.0152, 0.0820]\), 440 / 117.) Critic's recompute within those 59
-repositories was \(0.087\) \([0.010, 0.176]\) versus \(0.037\)
+\([-0.0152, 0.0820]\), 440 / 117.) The reviewer's recompute within those
+59 repositories was \(0.087\) \([0.010, 0.176]\) versus \(0.037\)
 \([-0.031, 0.110]\) (\texttt{REVIEW\_RESULT\_E1.md}; not a field in
-\texttt{e1\_results.json}). Critic rated ``carried by directly
+\texttt{e1\_results.json}). The reviewer rated ``carried by directly
 referenced fixes'' LOW. This paper does not make that claim.
 
 \subsection{E2 results (ecosystem
@@ -1445,7 +1446,8 @@ cells: without C/C++ \(0.089\) \([0.026, 0.149]\); without Other
 \(0.080\) \([0.034, 0.124]\). No Holm or \(Q\) was computed, because the
 rule returns NOT\_EVALUABLE first. Descriptively, PHP is again the
 weakest cell, matching Packagist above; that comparison is unregistered
-and was not tested. Critic rated ``PHP is weak in both datasets'' LOW.
+and was not tested. The reviewer rated ``PHP is weak in both datasets''
+LOW.
 
 \textbf{Table 7.} E1 (MoreFixes) by language family, descriptive.
 Source: \texttt{depth/out/e2\_results.json}. This family is
@@ -1528,7 +1530,7 @@ tests'': \(\mathrm{share} = 1.20\) \([1.05, 1.40]\) (JSON \(1.2027\)
 security fixes more often add a test, and slightly less often only edit
 existing tests. The share never enters the call. The two categories are
 mutually exclusive, so the negative \(D_{\mathrm{other}}\) partly
-mirrors the new-test gap and is not an independent finding (Critic:
+mirrors the new-test gap and is not an independent finding (reviewer:
 MEDIUM). The FE guard is \(0.140\) \([0.114, 0.165]\) (JSON \(0.1403\)
 \([0.1139, 0.1653]\); 15,541 rows / 374 repositories) and passes.
 Descriptive only: \(D_{\mathrm{new}}\) from new test files alone (rule
@@ -1609,7 +1611,7 @@ Control & 50 & 47 & 0.94 {[}0.838, 0.979{]} & 3/31 \(= 0.097\) & 0/19 \\
 The false-negative-rate gap is 0.031 (limit 0.15); the
 false-positive-rate gap is 0.000 (limit 0.15); accuracy is at least 0.85
 in both arms, with at least 45 labelled per arm. All 8 disagreements are
-misses (classifier 0, Scout 1): P007, P020, P031, P057 and P064
+misses (classifier 0, labeller 1): P007, P020, P031, P057 and P064
 (security); P033, P048 and P056 (control). None are false positives. The
 notes show the misses are renamed or replaced tests (P007, P031, P057),
 framework-specific definitions the patterns do not cover (Deno
@@ -1620,7 +1622,7 @@ P064), and a net-count offset in a file where tests were also removed
 \(D_{\mathrm{new}}\) is understated a little. Gate recall is about 0.87
 (security) and 0.90 (control).
 
-Required disclosures (Critic; already applied in
+Required disclosures (independent reviewer; already applied in
 \texttt{E3\_RESULTS.md}):
 
 \begin{itemize}
@@ -1631,9 +1633,9 @@ Required disclosures (Critic; already applied in
   registered. Exact Wilson intervals are \([0.786, 0.957]\) and
   \([0.838, 0.979]\) (\texttt{e3\_disclosures.json}: 0.7864 and 0.8378).
 \item
-  \textbf{Labeller disclosure.} the labeller (Scout) is an agent
-  applying the same codebook as the classifier, so the gate validates
-  the implementation, not the construct.
+  \textbf{Labeller disclosure.} the labeller is an AI agent applying the
+  same codebook as the classifier, so the gate validates the
+  implementation, not the construct.
 \item
   \textbf{Inline Rust.} the inline-Rust rule (45 new-test commits) is
   unvalidated; no gate packet exercised it. Gate packets affected: 0. No
@@ -1649,8 +1651,8 @@ Required disclosures (Critic; already applied in
   diffs, so the labeller could sometimes infer the arm. The gate shows
   no false positive in either arm and a 0.03 false-negative gap. The
   14/100 figure is a manual, unscripted count with no recorded
-  definition (Critic's read; \texttt{REVIEW\_PLAN.md} lists the words
-  only as ``cve, xss, injection\ldots{}''; \texttt{repro/MATCH.md}
+  definition (the reviewer's read; \texttt{REVIEW\_PLAN.md} lists the
+  words only as ``cve, xss, injection\ldots{}''; \texttt{repro/MATCH.md}
   status UNSCRIPTED).
 \item
   Config-file test-definition hits: 0. No rule-(b) commit (0/3,201) gets
@@ -1664,14 +1666,14 @@ Required disclosures (Critic; already applied in
   saved; \texttt{repro/MATCH.md} status UNSCRIPTED.)
 \end{itemize}
 
-Descriptive checks on Scout's flags, with no relabelling: UNCERTAIN, all
-labelled 1, on P007, P048 and P056, where the classifier says 0 on all
-three (0/3 agree). These 3 are part of the 8 disagreements. Without
-them, accuracy would be 45/49 (security) and 47/48 (control); that
-figure is descriptive only, and the gate used all 100 labels as
-delivered. Parameter-row zeros (P001, P018, P028, P030, P042, P060,
-P062): the classifier says 0 on all 7 (7/7 agree). Scout's parameter-row
-rule matches the registered definition.
+Descriptive checks on the labeller's flags, with no relabelling:
+UNCERTAIN, all labelled 1, on P007, P048 and P056, where the classifier
+says 0 on all three (0/3 agree). These 3 are part of the 8
+disagreements. Without them, accuracy would be 45/49 (security) and
+47/48 (control); that figure is descriptive only, and the gate used all
+100 labels as delivered. Parameter-row zeros (P001, P018, P028, P030,
+P042, P060, P062): the classifier says 0 on all 7 (7/7 agree). The
+labeller's parameter-row rule matches the registered definition.
 
 \subsection{E4 results (follow-up
 window)}\label{e4-results-follow-up-window}
@@ -1698,11 +1700,11 @@ with author background (adjusted \(\approx -0.007\), which is
 JSON). That same-commit check's bootstrap interval in the E4 JSON is
 \([0.1119, 0.1691]\), rounded \([0.112, 0.169]\); it is a re-estimate
 under seed 20261122 and is not the official confirmatory interval
-\([0.1125, 0.1697]\). All four guards pass (Table 10). Critic rated the
-survival of the gap under same-author 7-day follow-up HIGH, the size of
-about 13 points after background adjustment MEDIUM, and tests added
-later by other people (reviewers or maintainers) LOW. The E4 safe line,
-used verbatim, is:
+\([0.1125, 0.1697]\). All four guards pass (Table 10). The reviewer
+rated the survival of the gap under same-author 7-day follow-up HIGH,
+the size of about 13 points after background adjustment MEDIUM, and
+tests added later by other people (reviewers or maintainers) LOW. The E4
+safe line, used verbatim, is:
 
 \begin{quote}
 In 374 open-source repos, commits fixing OSV-recorded vulnerabilities
@@ -1823,12 +1825,12 @@ first study's reconstructed S2 estimate of \(0.077\) \([0.029, 0.128]\)
 \([-0.128, -0.029]\) in the reconstructed first-study records). The
 confirmation's point estimate is larger, but the intervals overlap. The
 constructions are related but not identical, the detector changed, the
-samples are disjoint, and the first study's files were lost. Critic
-rated the sign comparison HIGH and the size comparison MEDIUM. Second,
-the conservative planning case in the screen was a true \(D\) of about
-0.04, with \(P(\mathrm{GO}) \approx 0.47\). The realized estimate is
-much larger than that shrinkage case; that is a fact about this sample,
-not a reason to ignore regression to the mean in later work.
+samples are disjoint, and the first study's files were lost. The
+reviewer rated the sign comparison HIGH and the size comparison MEDIUM.
+Second, the conservative planning case in the screen was a true \(D\) of
+about 0.04, with \(P(\mathrm{GO}) \approx 0.47\). The realized estimate
+is much larger than that shrinkage case; that is a fact about this
+sample, not a reason to ignore regression to the mean in later work.
 
 The DEPTH results add a third qualification, which belongs in the
 headline: the external-sample estimate is \(0.085\) \([0.042, 0.130]\),
@@ -1837,9 +1839,9 @@ against \(0.141\) in the confirmatory study. The E1 interval spans the
 confirmatory \(0.141\) is outside the E1 interval. Base rates in the
 external sample (28\% versus 20\%) are far below the confirmatory 63\%
 versus 49\%, the population is C/C++-heavy, and only 60\% of eligible
-cases (185 of 300 cloned repositories) had an issue-linked control.
-Critic rated the external sign HIGH, the smaller size MEDIUM, and ``not
-attenuated below half'' LOW. This paper does not claim that the
+cases (185 of 300 cloned repositories) had an issue-linked control. The
+reviewer rated the external sign HIGH, the smaller size MEDIUM, and
+``not attenuated below half'' LOW. This paper does not claim that the
 confirmatory 14-point size holds at half or more in the external
 population.
 
@@ -1870,7 +1872,7 @@ not about tests that target the vulnerability. The negative
 \(D_{\mathrm{other}}\) partly mirrors \(D_{\mathrm{new}}\) because the
 two categories partition the test-touching commits. Classifier validity
 is MEDIUM: Wilson lower bounds are 0.79 and 0.84, below the 0.85 bar,
-and the labeller (Scout) is an agent applying the same codebook as the
+and the labeller is an AI agent applying the same codebook as the
 classifier, so the gate validates the implementation, not the construct.
 The inline-Rust rule (45 commits) is unvalidated.
 
@@ -1939,7 +1941,8 @@ DEPTH limits recorded in \texttt{E1\_RESULTS.md},
   lacked an issue-linked control.
 \item
   The first study's original outputs were lost in a box restore; its
-  comparison numbers are from relayed and Critic-reconstructed records.
+  comparison numbers are from relayed and reviewer-reconstructed
+  records.
 \item
   Novelty is ``not found in 8 targeted searches (Nov 20, 2026)'', never
   ``first''.
@@ -1959,7 +1962,7 @@ DEPTH limits recorded in \texttt{E1\_RESULTS.md},
   files as new. The new-file-only share of 0.070 is a floor for the
   new-test gap. E3 is a decomposition of the same 3,031-case sample, not
   a replication. The E3 gate's Wilson lower bounds are 0.79 and 0.84;
-  the labeller (Scout) is an agent applying the same codebook as the
+  the labeller is an AI agent applying the same codebook as the
   classifier, so the gate validates the implementation, not the
   construct; inline Rust tests are unvalidated; blinding is partial
   (14/100 packets).
@@ -1975,18 +1978,18 @@ cases.
 \section{Reproducibility statement}\label{reproducibility-statement}
 
 Code, frozen hashes, seeds, logs and scored outputs for this
-confirmation live in \path{/workspace/lab/c_vfc_tests_confirm/}.
+confirmation live in \path{repro-bundle/lab/c_vfc_tests_confirm/}.
 DEPTH code and outputs live in
-\path{/workspace/lab/c_vfc_tests_confirm/depth/}. E4 code and
+\path{repro-bundle/lab/c_vfc_tests_confirm/depth/}. E4 code and
 outputs live in
-\path{/workspace/lab/c_vfc_tests_confirm/depth/E4_followup_window/};
+\path{repro-bundle/lab/c_vfc_tests_confirm/depth/E4_followup_window/};
 the official E4 estimates are in
 \texttt{depth/E4\_followup\_window/out/e4\_results.json} (and the
 post-hoc S3 in
 \texttt{depth/E4\_followup\_window/out/posthoc\_s3\_conf\_top5.json}).
 E4 is not one of the nine result JSONs reproduced by
 \texttt{repro/run\_all.sh}. The first study's surviving and
-reconstructed records live in \path{/workspace/lab/c_vfc_tests/}.
+reconstructed records live in \path{repro-bundle/lab/c_vfc_tests/}.
 Nothing in this paper was recomputed from raw clones for the write-up;
 figures are read from the existing JSON and Markdown outputs. Version 1
 of this paper is preserved, unchanged, in \texttt{paper/v1/}. This file
@@ -2004,7 +2007,7 @@ reports TOTAL wall 247 s; per-stage wall and CPU times are in
 11:06 and 11:10 AM ET on 22 November 2026):
 
 \begin{verbatim}
-cd /workspace/lab/c_vfc_tests_confirm/repro
+cd repro-bundle/lab/c_vfc_tests_confirm/repro
 ./run_all.sh
 \end{verbatim}
 
@@ -2105,7 +2108,7 @@ were not silently edited. This paper's body uses the corrected values.
   bound as 0.908. The JSON value 0.907487\ldots{} rounds half-up to
   0.907.
 \item
-  \texttt{depth/E1\_RESULTS.md} header quoted Critic's separate
+  \texttt{depth/E1\_RESULTS.md} header quoted the reviewer's separate
   bootstrap as 0.129 for the E1 upper bound. The registered
   \texttt{e1\_results.json} upper bound is 0.1303, which rounds to
   0.130. This paper uses the official JSON interval

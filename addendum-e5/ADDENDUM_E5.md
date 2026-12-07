@@ -4,7 +4,7 @@
 
 **This addendum postdates the frozen bundle.** It is a living-tree document under `c_vfc_tests_confirm/paper/`. It is **not** part of the 23 November 2026 frozen bundle at `c_vfc_tests_confirm/paper/bundle/` (`MANIFEST.sha256` sha `18451da8d8fd2799356d7350e6063186770bb9826a084dd11a75693207a3119d`, abbreviated 18451da8…119d; frozen 23 November 2026, 2:06 PM ET). That bundle was not edited for E5. The same E5 text was also folded into the living `paper/PAPER.md` (see `paper/PAPER_E5.diff`).
 
-**Source of truth.** `depth/E5_second_labeller/E5_RESULTS.md` (sha256 `c280df9eee8e9f64b3af664622220dfb06b6a1b4df5f52c197f26152a271d826`). Official numbers: `depth/E5_second_labeller/out/e5_results.json` (preferred where an MD report and a JSON field disagree). Critic result review: ACCEPT GO, with wording fixes F1–F6 applied (`depth/E5_second_labeller/CRITIC_PLAN_REVIEW.md`, result-review section, 25 November 2026). No new analyses and no amendments to registered numbers are made here.
+**Source of truth.** `depth/E5_second_labeller/E5_RESULTS.md` (sha256 `c280df9eee8e9f64b3af664622220dfb06b6a1b4df5f52c197f26152a271d826`). Official numbers: `depth/E5_second_labeller/out/e5_results.json` (preferred where an MD report and a JSON field disagree). Independent-reviewer result review: ACCEPT GO, with wording fixes F1–F6 applied (`depth/E5_second_labeller/CRITIC_PLAN_REVIEW.md`, result-review section, 25 November 2026). No new analyses and no amendments to registered numbers are made here.
 
 ## The E3 safe line stands
 
@@ -18,7 +18,7 @@ $D_{\mathrm{corr}}$ below is a corrected sensitivity that **holds E3's classific
 
 > An independent agent labeller, writing its own codebook and blind to the classifier's labels (not to arm), agreed with the classifier (kappa 0.74, 95% CI 0.56–0.90). The classifier missed about 11–12% of new tests in both groups, mostly parametrised cases, and made no false positives among 69 classifier positives. Corrected for this, the gap is 19 points (95% CI 15–24, holding E3's classifications fixed).
 
-Since the corrected gap is above the published 0.170, the published estimate is consistent with, and possibly slightly conservative relative to, the corrected one (Critic F5; `E5_RESULTS.md`).
+Since the corrected gap is above the published 0.170, the published estimate is consistent with, and possibly slightly conservative relative to, the corrected one (reviewer F5; `E5_RESULTS.md`).
 
 ## Official E5 call and key numbers
 

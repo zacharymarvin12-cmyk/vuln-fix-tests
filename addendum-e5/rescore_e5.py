@@ -6,7 +6,8 @@ The E5 scripts (E5_second_labeller/e5.py, recompute_supplements.py) are shipped 
 /workspace/lab/_lib. This runner reads their source and changes, IN MEMORY only: DEPTH -> repro-bundle/lab/c_vfc_tests_confirm/depth
 (the frozen bundle, which holds matched.json, the E3 sealed key and e3_classified.json), /workspace/lab/_lib -> repro-bundle/lab/_lib,
 and the output folder of recompute_supplements.py -> OUTDIR. Labels, sealed keys, seeds (20261125) and B = 2000 are unchanged.
-Checks: (1) every non-packet file in E5.sha256 matches; (2) e5 score_core (the body of `e5.py score`) equals
+Checks: (1) every non-packet file in E5.sha256 matches (the two INSTRUCTIONS.md files listed in E5_second_labeller/REDACTIONS.tsv,
+where one internal agent id was redacted for release, must instead match their release sha256 there); (2) e5 score_core (the body of `e5.py score`) equals
 out/e5_results.REBUILT_20261126.json on every field; (3) recompute_supplements.py reproduces both RECOMPUTED JSONs byte for byte.
 Exit 0 = all three hold. The labelling packets (third-party diffs) are not shipped and are not needed for scoring."""
 import hashlib, json, os, sys, types
@@ -15,8 +16,12 @@ E = os.path.join(HERE, 'E5_second_labeller'); LAB = os.path.join(ROOT, 'repro-bu
 DEPTH = os.path.join(LAB, 'c_vfc_tests_confirm', 'depth'); OUT = os.path.abspath(sys.argv[1]); os.makedirs(OUT, exist_ok=True)
 sha = lambda p: hashlib.sha256(open(p, 'rb').read()).hexdigest()
 reg = [l.split(None, 1) for l in open(os.path.join(E, 'E5.sha256')) if l.strip() and not l.startswith('#')]
-bad = [p for h, p in reg if '/packet/' not in p and sha(os.path.join(E, p.strip())) != h]
-print(f'(1) E5.sha256: {len(reg)} entries, {len(bad)} mismatches', bad or '')
+red = {l.split('\t')[0]: l.split('\t')[1:3] for l in open(os.path.join(E, 'REDACTIONS.tsv')).read().splitlines()[1:] if l.strip()}
+def ok1(h, p):
+    p = p.strip(); s = sha(os.path.join(E, p))
+    return s == h or (p in red and red[p][0] == h and red[p][1] == s)
+bad = [p for h, p in reg if '/packet/' not in p and not ok1(h, p)]
+print(f'(1) E5.sha256: {len(reg)} entries, {len(bad)} mismatches ({len(red)} redacted files matched via REDACTIONS.tsv)', bad or '')
 src = open(os.path.join(E, 'e5.py')).read()
 for old, new in (("DEPTH = os.path.dirname(HERE)", f"DEPTH = {DEPTH!r}"), ("'/workspace/lab/_lib'", repr(os.path.join(LAB, '_lib')))):
     assert src.count(old) == 1, old; src = src.replace(old, new)

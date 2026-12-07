@@ -3,3 +3,9 @@
 @@ -3 +3 @@
 -**INTERNAL ONLY.** Not for posting, submission, or circulation outside the laboratory. Code licence: TBD (pending user approval).
 +**Code: MIT. Paper: CC BY 4.0.** Copyright © 2026 Zachary Marvin.
+@@ -7 +7 @@
+-**Source of truth.** `depth/E5_second_labeller/E5_RESULTS.md` (sha256 `c280df9eee8e9f64b3af664622220dfb06b6a1b4df5f52c197f26152a271d826`). Official numbers: `depth/E5_second_labeller/out/e5_results.json` (preferred where an MD report and a JSON field disagree). Critic result review: ACCEPT GO, with wording fixes F1–F6 applied (`depth/E5_second_labeller/CRITIC_PLAN_REVIEW.md`, result-review section, 25 November 2026). No new analyses and no amendments to registered numbers are made here.
++**Source of truth.** `depth/E5_second_labeller/E5_RESULTS.md` (sha256 `c280df9eee8e9f64b3af664622220dfb06b6a1b4df5f52c197f26152a271d826`). Official numbers: `depth/E5_second_labeller/out/e5_results.json` (preferred where an MD report and a JSON field disagree). Independent-reviewer result review: ACCEPT GO, with wording fixes F1–F6 applied (`depth/E5_second_labeller/CRITIC_PLAN_REVIEW.md`, result-review section, 25 November 2026). No new analyses and no amendments to registered numbers are made here.
+@@ -21 +21 @@
+-Since the corrected gap is above the published 0.170, the published estimate is consistent with, and possibly slightly conservative relative to, the corrected one (Critic F5; `E5_RESULTS.md`).
++Since the corrected gap is above the published 0.170, the published estimate is consistent with, and possibly slightly conservative relative to, the corrected one (reviewer F5; `E5_RESULTS.md`).

@@ -1,0 +1,3 @@
+path	registered_sha256	release_sha256	change
+labelling/e5/INSTRUCTIONS.md	e4400f8ed829dc1ce9e518a0aefa7b2cb065ca608418d5e4f8bb3424aa652836	b2cf3ef58ec6cfccbcfbc7805b5789e17e08e8f09461c113936c9ff1c14e8a8b	one internal agent id (UUID) replaced by [internal lab id redacted]; no other byte changed
+labelling/e5_adj/INSTRUCTIONS.md	0787d7cc45e25e3f806c01c811ea83edd4245c3939699025e313957ce2dd74fd	1fcdb4952784c5b4475f3d3274c94ed85f1fe317dd13cff51bbbb3d908184e62	one internal agent id (UUID) replaced by [internal lab id redacted]; no other byte changed

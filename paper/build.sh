@@ -11,7 +11,7 @@ PANDOC=${PANDOC:-$(command -v pandoc || true)}; TECTONIC=${TECTONIC:-$(command -
 [ -n "$TECTONIC" ] || { echo "tectonic not found (tectonic 0.17.0 was used)" >&2; exit 1; }
 W=$(mktemp -d); trap 'rm -rf "$W"' EXIT
 cp PAPER.md references.bib header-includes.tex postprocess.py ../repro-bundle/lab/c_vfc_tests_confirm/paper/ieee.csl "$W/"
-(cd "$W" && "$PANDOC" PAPER.md --standalone --from markdown --to latex --output PAPER.tex --number-sections --shift-heading-level-by=-1 \
+(cd "$W" && env -u SOURCE_DATE_EPOCH -u FORCE_SOURCE_DATE "$PANDOC" PAPER.md --standalone --from markdown --to latex --output PAPER.tex --number-sections --shift-heading-level-by=-1 \
   --bibliography=references.bib --citeproc --csl=ieee.csl --variable=geometry:margin=1in --variable=fontsize=11pt \
   --variable=documentclass=article --include-in-header=header-includes.tex --metadata=link-citations:true \
   && python3 postprocess.py \

@@ -19,6 +19,7 @@ def to_path(m):
     return "\\path{" + raw + "}"
 
 t = re.sub(r"\\texttt\{(/workspace/[^}]*)\}", to_path, t)
+t = re.sub(r"\\texttt\{(repro-bundle/[^}]*)\}", to_path, t)
 t = re.sub(r"\\texttt\{([0-9a-f]{16,64})\}", to_path, t)
 t = re.sub(r"\\texttt\{((?:depth/)?E3\\_LABEL\\_INSTRUCTIONS\.md)}", to_path, t)
 t = re.sub(r"\\texttt\{(repro/out/[^}]*)\}", to_path, t)
