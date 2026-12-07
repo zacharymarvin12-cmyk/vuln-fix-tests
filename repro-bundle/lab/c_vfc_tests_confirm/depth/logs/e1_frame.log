@@ -1,0 +1,18 @@
+{'fixes': 567067, 'commits': 50986, 'repository': 10377}
+{
+ "counts": {
+  "repos_reliable": 10152,
+  "repos_below_min_fixes": 7299,
+  "commits_before_2016_07": 4988,
+  "repos_excluded_in_osv_frame": 831,
+  "commits_excluded_osv_or_case": 83,
+  "repos_eligible": 2022,
+  "fix_commits_eligible": 22401,
+  "fix_commits_eligible_capped30": 15039
+ },
+ "rows": {
+  "rows": 567067,
+  "non_github_or_nohash": 65
+ }
+}
+peak_rss_gb 0.45 wall_s 72

@@ -1,0 +1,93 @@
+{
+ "disagreements_n": 9,
+ "all_disagreements_in_adj_set": true,
+ "agreement_controls_n": 9,
+ "k_lab": 7,
+ "sides_with_labeller": [
+  0.7777777777777778,
+  0.4525889666922117,
+  0.9367748934594303
+ ],
+ "k_clf": 2,
+ "sides_with_classifier": [
+  0.2222222222222222,
+  0.06322510654056959,
+  0.5474110333077882
+ ],
+ "clf_side_ids": [
+  "P001",
+  "P031"
+ ],
+ "k_ctrl": 9,
+ "controls_match_labeller": [
+  1.0,
+  0.700854948272956,
+  1.0
+ ],
+ "adj_U": [],
+ "dis_detail": {
+  "P001": {
+   "A": "A12",
+   "adj": 0,
+   "lab": 1,
+   "clf": 0,
+   "arm": "sec"
+  },
+  "P011": {
+   "A": "A04",
+   "adj": 1,
+   "lab": 1,
+   "clf": 0,
+   "arm": "ctl"
+  },
+  "P025": {
+   "A": "A06",
+   "adj": 1,
+   "lab": 1,
+   "clf": 0,
+   "arm": "ctl"
+  },
+  "P031": {
+   "A": "A17",
+   "adj": 0,
+   "lab": 1,
+   "clf": 0,
+   "arm": "sec"
+  },
+  "P034": {
+   "A": "A10",
+   "adj": 1,
+   "lab": 1,
+   "clf": 0,
+   "arm": "ctl"
+  },
+  "P035": {
+   "A": "A03",
+   "adj": 1,
+   "lab": 1,
+   "clf": 0,
+   "arm": "sec"
+  },
+  "P048": {
+   "A": "A05",
+   "adj": 1,
+   "lab": 1,
+   "clf": 0,
+   "arm": "sec"
+  },
+  "P066": {
+   "A": "A14",
+   "adj": 1,
+   "lab": 1,
+   "clf": 0,
+   "arm": "sec"
+  },
+  "P087": {
+   "A": "A08",
+   "adj": 1,
+   "lab": 1,
+   "clf": 0,
+   "arm": "ctl"
+  }
+ }
+}

@@ -1,0 +1,62 @@
+NOTICE — third-party data and attributions
+
+Package code is MIT and the paper text (paper/ and addendum-e5/ADDENDUM_E5.md)
+is CC BY 4.0, both Copyright © 2026 Zachary Marvin (see LICENSE and
+LICENSE-paper). Neither licence covers third-party material, which keeps its
+own terms.
+
+1. Vulnerability advisory data (confirmatory study), obtained through the
+   OSV.dev exports (gs://osv-vulnerabilities/<Ecosystem>/all.zip) on
+   18 November 2026:
+   This work uses vulnerability advisory data from the GitHub Advisory
+   Database (https://github.com/github/advisory-database), the Python
+   Packaging Advisory Database (https://github.com/pypa/advisory-database),
+   the Go Vulnerability Database (https://vuln.go.dev) and the RustSec
+   Advisory Database (https://github.com/rustsec/advisory-db; CC0 1.0 except
+   GHSA-derived entries, CC BY 4.0). The CC BY 4.0 data are licensed under
+   https://creativecommons.org/licenses/by/4.0/. We modified the data: we
+   extracted the referenced GitHub fix commits and matched them to
+   repositories. No endorsement by the data providers is implied.
+   The raw OSV zips are NOT redistributed (they also hold records under other
+   licences). Derived tables shipped in repro-bundle/ (for example
+   lab/c_vfc_tests_confirm/out/matched.json: repository names, commit hashes,
+   advisory ids, dates and computed flags) carry this attribution.
+   Licence terms were checked by the lab on 21 November 2026; see
+   repro-bundle/lab/c_vfc_tests_confirm/repro/DATA_LICENSES.md.
+
+2. MoreFixes v4 (external replication, E1/E2). Akhoundali, J., Rahim Nouri, S.,
+   Rietveld, K. F. D., Gadyatskaya, O.: MoreFixes: Largest CVE dataset with
+   fixes (v4), Zenodo, 2026, https://zenodo.org/records/20776007, CC BY 4.0
+   (licence re-checked on the Zenodo record on 7 December 2026). Paper:
+   PROMISE 2024. The dump includes NVD-derived fields; this product uses the
+   NVD API but is not endorsed or certified by the NVD.
+   The 3.47 GB dump is NOT redistributed. Shipped derived data:
+   repro-bundle/lab/c_vfc_tests_confirm/depth/data/e1_frame.json,
+   e1_order.json and e1_cloned.json (repository names, commit hashes, CVE
+   ids, dates and counts; no source code). Not shipped: the 81 MB column
+   extract e1_tables_min.json (see scripts/E1_TABLES_MIN.md).
+
+3. Third-party source code is NOT redistributed. The repository clones and
+   the blind labelling packets (commit diffs from the studied repositories,
+   each under its own licence) are left out: 258 packet files from the
+   frozen bundle (repro-bundle/NOT_SHIPPED.tsv) and 118 E5 packet files
+   (addendum-e5/E5_NOT_SHIPPED.tsv), all listed with sha256. The label files
+   that are shipped hold ids, labels and short notes only.
+   repro-bundle/lab/c_vfc_tests_confirm/repro/clone_heads.tsv and
+   repro/fetch_data.sh let you re-clone each repository at its recorded HEAD.
+
+4. Saved copies of cited papers and the MoreFixes data dictionary and
+   environment sample (depth/prior_art/) are NOT redistributed; they are
+   cited in the paper and listed in repro-bundle/NOT_SHIPPED.tsv.
+
+5. Citation style: repro-bundle/lab/c_vfc_tests_confirm/paper/ieee.csl,
+   "IEEE Reference Guide version 11.29.2023" from the Citation Style Language
+   project, licensed CC BY-SA 3.0
+   (http://creativecommons.org/licenses/by-sa/3.0/), shipped unmodified.
+
+6. Build tools. pandoc and tectonic are not shipped; neither are any TeX
+   support files, Python wheels or fonts. Each keeps its own licence.
+
+The files under repro-bundle/ are the frozen reviewed bundle. Any "internal
+only", "draft", "licence TBD" or "not released" wording inside them is
+historical and is superseded by LICENSE, LICENSE-paper and this NOTICE.

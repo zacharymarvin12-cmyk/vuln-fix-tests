@@ -1,0 +1,5 @@
+D_new reproduced from terms (PPV=1,NPV=1): 0.1696
+perfect ('GO', np.float64(1.0), [np.float64(0.17), np.float64(0.17), np.float64(0.17)], {'kappa': 0, 'D_corr': 0, 'B': 400})
+E3-like ('PIVOT', np.float64(0.758), [np.float64(0.056), np.float64(-0.022), np.float64(0.124)], {'kappa': 0, 'D_corr': 0, 'B': 400})
+noisy ('PIVOT', np.float64(0.359), [np.float64(0.134), np.float64(0.054), np.float64(0.247)], {'kappa': 0, 'D_corr': 0, 'B': 400})
+DRYRUN PASS

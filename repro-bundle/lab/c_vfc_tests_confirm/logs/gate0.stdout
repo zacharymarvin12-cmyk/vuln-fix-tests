@@ -1,0 +1,60 @@
+GATE0 A6 retry OFF cpu.lock; start Fri Nov 20 13:20:09 2026
+waiting for /workspace/lab/cpu.lock ...
+lock acquired after 0s
+{
+ "D_primary": 0.141,
+ "size_matched": {
+  "D": 0.1021,
+  "lo": 0.0686,
+  "hi": 0.1348,
+  "n_cases": 1674,
+  "n_repos": 319
+ },
+ "fe_lpm": {
+  "D": 0.1122,
+  "lo": 0.0855,
+  "hi": 0.14,
+  "n_rows": 15541,
+  "n_repos": 374
+ },
+ "descriptive": {
+  "size_matched_adjacent_bin": {
+   "D": 0.1157,
+   "lo": 0.088,
+   "hi": 0.1433,
+   "n_cases": 2606,
+   "n_repos": 354
+  },
+  "size_matched_repo_equal_avg": 0.1089,
+  "cases_kept_size_matched": 1674,
+  "cases_primary": 3031,
+  "L_bin_counts_cases": [
+   0,
+   287,
+   364,
+   465,
+   570,
+   791,
+   541,
+   488,
+   246
+  ],
+  "L_bin_counts_controls": [
+   13,
+   1838,
+   1527,
+   1837,
+   1921,
+   2329,
+   1318,
+   1166,
+   561
+  ]
+ },
+ "decision": {
+  "call": "PASS",
+  "reason": "both legs CI-lo > 0 and >= 0.5 x primary"
+ }
+}
+GATE0 CALL: {'call': 'PASS', 'reason': 'both legs CI-lo > 0 and >= 0.5 x primary'}
+gate0 wall 4875s peak RSS 0.261 GB min MemAvailable 2.279 GB

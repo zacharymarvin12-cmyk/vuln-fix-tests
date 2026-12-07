@@ -1,0 +1,151 @@
+{
+ "main": {
+  "cases_total": 3752,
+  "repos_with_case": 427,
+  "controls_issue_total": 12510,
+  "controls_allfix_total": 16668,
+  "cases_without_issue_control": 721,
+  "share_without_issue_control_pct": 19.21641791044776,
+  "repos_only_without_issue_control": 53,
+  "p_test_sec_dropped": 0.6380027739251041,
+  "p_test_sec_kept": 0.626855823160673,
+  "clone_attempted": 451,
+  "clone_ok": 450,
+  "clone_failed": 1,
+  "clone_timeout": 0,
+  "clone_fail_pct": 0.22172949002217296,
+  "S1_attenuation_fraction": 0.26879432624113475,
+  "heldout_repos_in_sample": 450,
+  "label_gate": {
+   "sec": {
+    "acc": [
+     60,
+     60,
+     0.9398281469657729,
+     1.0
+    ],
+    "fn": [
+     0,
+     42,
+     0.0,
+     0.08379879207691124
+    ],
+    "fp": [
+     0,
+     18,
+     0.0,
+     0.17587922593328437
+    ]
+   },
+   "ctl": {
+    "acc": [
+     60,
+     60,
+     0.9398281469657729,
+     1.0
+    ],
+    "fn": [
+     0,
+     26,
+     0.0,
+     0.12872892362858793
+    ],
+    "fp": [
+     0,
+     34,
+     0.0,
+     0.10151455559221921
+    ]
+   }
+  },
+  "gate0_fe_over_primary": 0.7957446808510639,
+  "gate0_size_over_primary": 0.724113475177305,
+  "gate0_threshold": 0.0705,
+  "gate0_legA_case_share_pct": 55.229297261629824,
+  "gate0_size_account_pct_low": 20.425531914893615,
+  "gate0_size_account_pct_high": 27.588652482269506,
+  "gate_packets": 120,
+  "gate_inline_only": 1,
+  "notes_template_test": 67,
+  "notes_template_prod": 51,
+  "notes_other": 2,
+  "clone_toobig": 0
+ },
+ "a5": {
+  "packets": 38,
+  "inline_selected": 30,
+  "truncated": 8,
+  "still_truncated": 3,
+  "arm_sec": 8,
+  "arm_ctl": 30,
+  "pool_yp0_commits": 13384,
+  "labels_all_1": true,
+  "n_labels_1": 38
+ },
+ "e1": {
+  "cases_total": 1512,
+  "repos_with_case": 261,
+  "cases_without_issue_control": 598,
+  "coverage_pct": 60.44973544973545,
+  "clone_attempted": 303,
+  "clone_ok": 300,
+  "clone_alias": 2,
+  "clone_failed": 1,
+  "both_type_repos": 59,
+  "both_type_D_direct": 0.08744292237442923,
+  "both_type_D_prospector": 0.03665254237288137,
+  "kill_line": 0.0705,
+  "point_minus_kill_line": 0.01490000000000001
+ },
+ "e2": {
+  "conf_cells": 6,
+  "conf_cells_positive": 6,
+  "conf_holm_sig": 5,
+  "conf_loo_min_D": 0.1307,
+  "conf_loo_max_D": 0.1643,
+  "conf_loo_min_lo": 0.0999,
+  "conf_cell_min_D": 0.0407,
+  "conf_cell_max_D": 0.1732,
+  "conf_reversals": 0,
+  "conf_fail_minimums": 0,
+  "e1_evaluable": 2
+ },
+ "e3": {
+  "classified": 6676,
+  "newtest": 4558,
+  "via_a": 1312,
+  "via_b": 3201,
+  "via_c": 45,
+  "other_edits": 2118,
+  "via_c_pct": 0.6740563211503895,
+  "controls_issue_total": 12510,
+  "fn_rate_sec": 0.1282051282051282,
+  "fn_rate_ctl": 0.0967741935483871,
+  "recall_sec": 0.8717948717948718,
+  "recall_ctl": 0.9032258064516129,
+  "other_edit_rate_sec": 0.1422,
+  "other_edit_rate_ctl": 0.17070000000000002,
+  "D_new_plus_D_other_minus_D": 2.7755575615628914e-17,
+  "disagreements": 8,
+  "acc_wo_uncertain_sec": [
+   45,
+   49
+  ],
+  "acc_wo_uncertain_ctl": [
+   47,
+   48
+  ],
+  "rust_affected_packets": 0,
+  "rust_explained": 0,
+  "uncertain_n": 3,
+  "uncertain_agree": 0,
+  "param_n": 7,
+  "param_agree": 7,
+  "labels_n": 100,
+  "disagree_fp": 0
+ },
+ "integrity": {
+  "amendments_prefix_bytes_if_sha_ok": 7159,
+  "e3_sha256_entries": 108
+ }
+}

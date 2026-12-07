@@ -1,0 +1,16 @@
+SLOW ITEM (CPU 3.7s > 2x median 0.4s): element-hq/element-web
+Traceback (most recent call last):
+  File "/workspace/lab/c_vfc_tests_confirm/depth/e1.py", line 271, in <module>
+    {'clone': clone, 'extract': extract, 'score': score}[ph]()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/workspace/lab/c_vfc_tests_confirm/depth/e1.py", line 89, in clone
+    if os.path.exists(dst) and R0.du(dst) > CLONE_MAX_BYTES: p.kill(); status = 'too_big'; break
+                               ~~~~~^^^^^
+  File "/workspace/lab/c_vfc_tests_confirm/run.py", line 62, in du
+    def du(path): return sum(os.path.getsize(os.path.join(d, f)) for d, _, fs in os.walk(path) for f in fs)
+                         ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/lab/c_vfc_tests_confirm/run.py", line 62, in <genexpr>
+    def du(path): return sum(os.path.getsize(os.path.join(d, f)) for d, _, fs in os.walk(path) for f in fs)
+                             ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "<frozen genericpath>", line 86, in getsize
+FileNotFoundError: [Errno 2] No such file or directory: '/workspace/lab/c_vfc_tests_confirm/depth/repos/vim__vim.git/refs/tags/v9.2.1305.lock'

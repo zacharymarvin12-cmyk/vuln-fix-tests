@@ -1,0 +1,4 @@
+SLOW ITEM (CPU 2.5s > 2x median 0.2s): ray-project/ray
+SLOW ITEM (CPU 4.6s > 2x median 1.0s): symfony/symfony
+SLOW ITEM (CPU 2.3s > 2x median 0.4s): osgeo/gdal
+SLOW ITEM (CPU 2.4s > 2x median 0.5s): spinnaker/spinnaker

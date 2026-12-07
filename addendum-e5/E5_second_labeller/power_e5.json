@@ -1,0 +1,46 @@
+[
+ {
+  "scenario": "E3-like (FN .13/.10, FP 0)",
+  "kappa_mean": 0.75,
+  "kappa_ci_lo_mean": 0.592,
+  "Dcorr_ci_mean": [
+   0.154,
+   0.261
+  ],
+  "P_GO_kappa_and_D": 0.964,
+  "P_KILL": 0.0
+ },
+ {
+  "scenario": "moderate, non-differential (FN .20, FP .10)",
+  "kappa_mean": 0.462,
+  "kappa_ci_lo_mean": 0.267,
+  "Dcorr_ci_mean": [
+   0.165,
+   0.277
+  ],
+  "P_GO_kappa_and_D": 0.07,
+  "P_KILL": 0.002
+ },
+ {
+  "scenario": "differential: errors favour sec",
+  "kappa_mean": 0.38,
+  "kappa_ci_lo_mean": 0.193,
+  "Dcorr_ci_mean": [
+   0.284,
+   0.382
+  ],
+  "P_GO_kappa_and_D": 0.002,
+  "P_KILL": 0.034
+ },
+ {
+  "scenario": "poor construct (FN .05, FP .60)",
+  "kappa_mean": 0.257,
+  "kappa_ci_lo_mean": 0.142,
+  "Dcorr_ci_mean": [
+   0.153,
+   0.331
+  ],
+  "P_GO_kappa_and_D": 0.0,
+  "P_KILL": 0.584
+ }
+]

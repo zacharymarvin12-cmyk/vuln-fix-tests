@@ -1,0 +1,9 @@
+--- frozen/run_all.sh
++++ repro-bundle/run_all.sh
+@@ -33,4 +33,4 @@
+ echo "== MANIFEST.sha256 OK (vendored lab/_lib/stats.py pinned 69499f0b…35fc)"
+-(cd "$B" && sha256sum --quiet -c MANIFEST.sha256) || { echo "!!! bundle MANIFEST.sha256 mismatch (shipped data/code changed). ABORTING." >&2; exit 2; }
+-echo "== bundle MANIFEST.sha256 OK"
++(cd "$B" && sha256sum --quiet -c MANIFEST.release.sha256) || { echo "!!! bundle MANIFEST.release.sha256 mismatch (shipped data/code changed). ABORTING." >&2; exit 2; }
++echo "== bundle MANIFEST.release.sha256 OK"
+ CLONES=0; [ -d "$P/repos" ] && [ -d "$P/depth/repos" ] && CLONES=1

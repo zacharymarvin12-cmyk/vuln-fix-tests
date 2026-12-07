@@ -1,0 +1,15 @@
+{
+  "name": "vfc addendum E5 (addendum-e5/ADDENDUM_E5.md)",
+  "root": "../..",
+  "papers": ["addendum-e5/ADDENDUM_E5.md"],
+  "lock_prefix": "NO_LOCK_release_discover",
+  "results": {
+    "E5": "addendum-e5/E5_second_labeller/out/e5_results.REBUILT_20261126.json",
+    "ADJ": "addendum-e5/E5_second_labeller/recompute_20261126/e5_adjudication.RECOMPUTED_20261126.json",
+    "BLIND": "addendum-e5/E5_second_labeller/recompute_20261126/e5_blinding.RECOMPUTED_20261126.json",
+    "E3": "repro-bundle/lab/c_vfc_tests_confirm/depth/out/e3_results.json"
+  },
+  "exclude_keys": ["cpu_s", "wall_s", "mem", "mem_mb", "maxrss", "elapsed_s"],
+  "external_sections": "^(?:\\d+\\.\\s*)?(References)",
+  "text_sources": ["addendum-e5/E5_second_labeller/E5_RESULTS.md", "addendum-e5/E5_second_labeller/PREREG.md"]
+}

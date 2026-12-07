@@ -1,0 +1,24 @@
+# Virtual environments
+.venv/
+venv/
+# Python bytecode and test caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+# Local reproduction scratch (not shipped results)
+.repro-work/
+repro-bundle/out_rerun/
+# Optional local inputs (not shipped): clones and raw downloads, if you fetch them
+repro-bundle/lab/c_vfc_tests_confirm/repos/
+repro-bundle/lab/c_vfc_tests_confirm/depth/repos/
+repro-bundle/lab/c_vfc_tests_confirm/depth/data/raw/
+*.part
+# TeX intermediates (the shipped paper/note.pdf is kept)
+paper/*.aux
+paper/*.log
+paper/*.bbl
+paper/*.blg
+paper/*.out
+paper/*.xdv
+.DS_Store

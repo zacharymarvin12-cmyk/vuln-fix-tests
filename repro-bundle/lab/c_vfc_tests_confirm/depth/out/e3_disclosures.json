@@ -1,0 +1,168 @@
+{
+ "wilson": {
+  "sec": [
+   45,
+   50,
+   [
+    0.7864,
+    0.9565
+   ]
+  ],
+  "ctl": [
+   47,
+   50,
+   [
+    0.8378,
+    0.9794
+   ]
+  ]
+ },
+ "disagree": [
+  {
+   "id": "P007",
+   "arm": "sec",
+   "label": 1,
+   "clf": 0,
+   "via": null,
+   "inline_rs_hidden": false,
+   "config_hit": [],
+   "note": "UNCERTAIN: TestJSONProcessRequestDottedKeyDoesNotHideNestedValue renamed to TestJSONProcessRequestKeyCollisionDoesNotHideNestedValue and made table-driven with "
+  },
+  {
+   "id": "P020",
+   "arm": "sec",
+   "label": 1,
+   "clf": 0,
+   "via": null,
+   "inline_rs_hidden": false,
+   "config_hit": [],
+   "note": "tests/test_http_parser.py: new test_request_chunked_with_trailer and test_request_chunked_reject_bad_trailer (also py/c parser tests merged into parser-fixture "
+  },
+  {
+   "id": "P031",
+   "arm": "sec",
+   "label": 1,
+   "clf": 0,
+   "via": null,
+   "inline_rs_hidden": false,
+   "config_hit": [],
+   "note": "test_downloader_external.py: new TestDownloaderCookieBehavior::test_cookie_behavior (parametrized; replaces removed TestCurlFD::test_make_cmd, plus HTTP test se"
+  },
+  {
+   "id": "P033",
+   "arm": "ctl",
+   "label": 1,
+   "clf": 0,
+   "via": null,
+   "inline_rs_hidden": false,
+   "config_hit": [],
+   "note": "cli/tests/integration/bench_tests.rs: new itest!(bench_formatting) test case with new bench_formatting.ts/.out testdata"
+  },
+  {
+   "id": "P048",
+   "arm": "ctl",
+   "label": 1,
+   "clf": 0,
+   "via": null,
+   "inline_rs_hidden": false,
+   "config_hit": [],
+   "note": "UNCERTAIN (declarative YAML tests): new kuttl test-case dirs generate/.../clone-source-name-exceeds-63-characters and trigger-resource-name-exceeds-63-character"
+  },
+  {
+   "id": "P056",
+   "arm": "ctl",
+   "label": 1,
+   "clf": 0,
+   "via": null,
+   "inline_rs_hidden": false,
+   "config_hit": [],
+   "note": "UNCERTAIN: new createUrlTest(\"WithInvalidConnectAuthority\", ...) call registers a new Deno.test httpServerUrlWithInvalidConnectAuthority via a test factory (bor"
+  },
+  {
+   "id": "P057",
+   "arm": "sec",
+   "label": 1,
+   "clf": 0,
+   "via": null,
+   "inline_rs_hidden": false,
+   "config_hit": [],
+   "note": "IllegalTypesCheckTest.java: new testJDKTypes1737, testC3P0Types1737 (testIssue1599 renamed to testXalanTypes1599)"
+  },
+  {
+   "id": "P064",
+   "arm": "sec",
+   "label": 1,
+   "clf": 0,
+   "via": null,
+   "inline_rs_hidden": false,
+   "config_hit": [],
+   "note": "ScramAuthTest.java: new @RepeatedIfExceptionsTest testScramSha256_invalidServerSignatureIsRejected (plus handler option)"
+  }
+ ],
+ "uncertain": {
+  "P007": {
+   "label": 1,
+   "clf": 0,
+   "via": null
+  },
+  "P048": {
+   "label": 1,
+   "clf": 0,
+   "via": null
+  },
+  "P056": {
+   "label": 1,
+   "clf": 0,
+   "via": null
+  }
+ },
+ "param_row": {
+  "P001": {
+   "label": 0,
+   "clf": 0,
+   "via": null
+  },
+  "P018": {
+   "label": 0,
+   "clf": 0,
+   "via": null
+  },
+  "P028": {
+   "label": 0,
+   "clf": 0,
+   "via": null
+  },
+  "P030": {
+   "label": 0,
+   "clf": 0,
+   "via": null
+  },
+  "P042": {
+   "label": 0,
+   "clf": 0,
+   "via": null
+  },
+  "P060": {
+   "label": 0,
+   "clf": 0,
+   "via": null
+  },
+  "P062": {
+   "label": 0,
+   "clf": 0,
+   "via": null
+  }
+ },
+ "rust": {
+  "packets_with_prod_rs_test_attr_edits": [],
+  "packets_with_inline_note": 0,
+  "disagreements_explained": []
+ },
+ "config_hits": {
+  "via_b_commits": 3201,
+  "commits_with_config_file_hit": 0,
+  "commits_where_newtest_rests_only_on_config_files": 0,
+  "examples": [],
+  "n_classified": 6676
+ }
+}

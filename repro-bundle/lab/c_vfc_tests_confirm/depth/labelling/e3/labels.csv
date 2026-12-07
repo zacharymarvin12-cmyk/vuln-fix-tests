@@ -1,0 +1,101 @@
+id,label,note
+P001,0,"assertion/data-provider changes only: new yield rows in existing providers (InputTest encode-none provider, SimpleTokenParserTest provider) plus changed expected values; no new test method"
+P002,1,tests/by-util/test_split.rs: new #[test] fn test_split_non_utf8_paths
+P003,1,tests/test_agent.py::test_agent_rejects_non_positive_tool_timeout (new parametrized test)
+P004,1,new test_schema_creation_uses_inspect_when_schema_exists (old test_schema_creation_uses_safe_api renamed to ..._when_schema_does_not_exist; mock tweaks elsewhere)
+P005,1,cli/tests/integration/run_tests.rs: new #[test] fn permission_prompt_strips_ansi_codes_and_control_chars
+P006,0,fixture/mock tweaks (removed privateAttributes) and assertion change in transactions test; no new test
+P007,1,"UNCERTAIN: TestJSONProcessRequestDottedKeyDoesNotHideNestedValue renamed to TestJSONProcessRequestKeyCollisionDoesNotHideNestedValue and made table-driven with a new subtest case ""case-variant property name"""
+P008,1,new file api/user/passkey_pre_auth_test.go (TestTakePasskeyPreAuthSessionIsOneTime etc.) and internal/user/user_test.go::TestIssueLoginTokenRequiresPasskeyProofForPasskeyOnlyUser
+P009,0,"restructure: ""should send forget password otp"" merged into existing ""should reset password""; no new it()"
+P010,0,javadoc/comment edits in test helper InstrumentedStandardValidator; no test code
+P011,1,mergeIncrementalResult.spec.ts: it('rejects a plain-string __proto__ final segment')
+P012,1,FileProjectManagerTests.java: @Test testUntarZipSlip (plus new zip-slip.tar fixture)
+P013,1,tests/models/test_anthropic.py::test_model_settings_reusable_with_beta_headers
+P014,1,"curl_httpclient_test.py: new CurlHTTPClientStreamingTestCase with test_streaming_decompression_bomb, test_streaming_pause_and_resume, test_streaming_callback_exception"
+P015,1,XWikiDocumentTest.java: @Test displayEscapesClosingHTMLMacro
+P016,1,flowchart-elk.spec.js: it('7213: should render ELK edges with right angles not curves'); flowchart-v2.spec.js: it('7213: should render edges with rounded curve ...')
+P017,1,"ApplicationCacherTest.php: #[Test] invalidating_a_url_with_explicit_domain_updates_correct_url_index, invalidating_a_full_url_without_domain_extracts_domain_correctly"
+P018,0,"new rows in existing table-driven tests only (azure invalidURL, ecr InvalidDomain/InvalidSubdomain, google InvalidDomain); no new test function"
+P019,0,rename of existing it() title plus assertion change
+P020,1,"tests/test_http_parser.py: new test_request_chunked_with_trailer and test_request_chunked_reject_bad_trailer (also py/c parser tests merged into parser-fixture tests, HeadersParser helper changes)"
+P021,1,new files tests/test_browser_restful.py (e.g. TestSanitizeServer::test_strips_password) and tests/test_browser_tui.py (e.g. TestZeroconfAttackScenario::test_attacker_advertised_server_no_credential_leak)
+P022,1,"test_gpu_pcp_manager.py::test_block_table_rebind_updates_interleave, ::test_moe_padding_matches_pcp_all_gather; test_gpu_target_dependent_ar_speculator.py::test_run_model_uses_complete_pcp_padding"
+P023,1,server_test.go: new func TestParseSrvrEdgeCases (table-driven)
+P024,1,vulnerabilities.spec.js: new describe('(GHSA-42ph-pf9q-cr72) ...') with it(`blocks .${ext} file upload by default`) and it('blocks extensionless upload with parameterized Content-Type that bypasses regex')
+P025,0,test helper exporter change (slices.Clone) and benchmark body tweak; no new test
+P026,1,new file ConfigurableObjectEvaluatorTest.java with @Test method(s); ConfigurableClassPageTest gets setup and assertion changes
+P027,1,tests/visualselector/test_fetch_data.py::test_browsersteps_edit_UI_startsession
+P028,0,two new rows in existing table-driven TestContext_RealIP; no new test function
+P029,1,RedisCartPersisterTest.php: new testExpiration (other edits are constructor-arg updates)
+P030,0,two new rows in existing table-driven TestMultiEnvStepRunner_Run; no new test function
+P031,1,"test_downloader_external.py: new TestDownloaderCookieBehavior::test_cookie_behavior (parametrized; replaces removed TestCurlFD::test_make_cmd, plus HTTP test server helpers)"
+P032,1,baggage/baggage_test.go: new func TestBaggageParseValue (plus new row in TestBaggageParse)
+P033,1,cli/tests/integration/bench_tests.rs: new itest!(bench_formatting) test case with new bench_formatting.ts/.out testdata
+P034,0,whitespace/indentation fix in existing rego tests; no new test
+P035,1,tests/test_pack.py: WritePackTests.test_unpack_object_rejects_zero_ofs_delta
+P036,0,expected-value/assertion changes and config in existing specs; no new it()
+P037,1,"MergedAnnotationCollectorsTests.java: @Test toMultiValueMapDeclaresIdentityFinish, toMultiValueMapWithExplicitFinisherDoesNotDeclareIdentityFinish"
+P038,1,OrganizationInvitationLinkTest.java: @Test testRegistrationUsingRegistrationEndpoint
+P039,1,StrSplitterTest.java: @Test issue3421Test (other edits add final modifiers)
+P040,1,tests/by-util/test_cksum.rs: #[test] fn test_check_checkfile_with_io_error
+P041,0,mock fixture change (MagicMock -> ParseResult) in existing tests; no new test
+P042,0,"existing table case renamed/split plus one new table row (""respects max results"") and subset() helper; no new test function"
+P043,1,plugin/forward/setup_test.go: new func TestFailover
+P044,1,new file internal/regression_tests/issue_897_test.go: func TestIssue897
+P045,1,"PasswordPolicyControlTest.java: @Test testDecodeErrorWithOversizedBERLength, testDecodeErrorWithOversizedShortFormBERLength"
+P046,1,new file libs/core/tests/unit_tests/test_ssrf_protection.py (e.g. TestValidateSafeUrl::test_cloud_metadata_always_blocked)
+P047,1,parse.test.js: it('should not parse a function assignment in an accessor node'); security.test.js: it('should not allow passing a function name containg bad contents')
+P048,1,"UNCERTAIN (declarative YAML tests): new kuttl test-case dirs generate/.../clone-source-name-exceeds-63-characters and trigger-resource-name-exceeds-63-characters (steps, asserts, README); events test dir renamed no-events-* -> generate-events-upon-fail-generation with new 04-sleep step"
+P049,0,constructor-signature updates and expected-value changes in existing tests; no new test
+P050,0,expected-value changes (verbs list) in existing tests/fixtures; no new test
+P051,1,server/api_bot_test.go: new func TestBotConnect with subtests
+P052,1,image-optimizer.test.ts: new describe('experimental.imgOptDangerouslyAllowAVIF in next.config.js') with it('should optimize avif input when enabled')
+P053,0,new expectStrictError field in existing table rows and extra assertions in existing tests; no new test
+P054,0,assertion tightening (err instanceof InvalidOfferRedemptionCount)
+P055,1,"new file cmd/soft/hook/hook_test.go: TestRunCustomHookPropagatesExitError, TestRunCustomHookIgnoresMissingOrNonExecutableHook"
+P056,1,"UNCERTAIN: new createUrlTest(""WithInvalidConnectAuthority"", ...) call registers a new Deno.test httpServerUrlWithInvalidConnectAuthority via a test factory (borderline vs. param row); other calls get changed expected values"
+P057,1,"IllegalTypesCheckTest.java: new testJDKTypes1737, testC3P0Types1737 (testIssue1599 renamed to testXalanTypes1599)"
+P058,0,"test page-object helper edits (RealtimeEditToolbar, @since javadoc) and extra steps/assertions appended inside an existing RealtimeWYSIWYGEditorIT test method; no new @Test"
+P059,1,"new file pkg/models/task_position_test.go (TestFindPositionConflicts, TestRepairTaskPositions...); calculateTaskPosition.test.ts adds it('should handle equal positions (conflict) by nudging above') etc."
+P060,0,new rows in existing table-driven test plus field rename expVal->wantVal and subtest naming; no new test function
+P061,0,refactor File.createTempFile -> Files.createTempFile in existing tests; no new test
+P062,0,two new rows in existing table-driven TestURLDecodeUni; no new test function
+P063,1,"gnssOffsetCorrector.test.ts: it('starboard antenna forward of midships, vessel pointing east') (plus sign fixes in existing cases)"
+P064,1,ScramAuthTest.java: new @RepeatedIfExceptionsTest testScramSha256_invalidServerSignatureIsRejected (plus handler option)
+P065,1,"test_chat_endpoint.py: test_build_public_tmp_ignores_data_parameter, test_build_public_tmp_without_data_parameter"
+P066,1,client.test.js: test('does not replay a preloaded redirect when a later hop returns to the route') (plus new route fixtures)
+P067,1,"instrumentation.endpoint.test.ts: it(""uses the route template for http.route on parameterized endpoints"")"
+P068,1,"searxng-client.test.ts: it(""forwards the abort signal to the guarded endpoint""); new file searxng-client.transport.test.ts; runtime.test.ts: it(""does not fall back to another provider after parent cancellation"")"
+P069,1,"new test files e.g. app/tests/httpError.test.ts: test('HTML errors show the status instead of the response body'), internal/user/login_ban_test.go, router/client_ip_test.go (TestSaveSettingsAcceptsRedactedIPWhiteList renamed)"
+P070,0,whitespace only (blank line removed in setup_class); no test change
+P071,1,new files src/tests/backend/specs/timesliderRedirect.ts (it('redirects (302) direct visits to the pad page')) and frontend-new/specs/padmode.spec.ts (test('toolbar button enters history without leaving the pad URL')); other specs get URL updates/renames
+P072,1,"test_page_login.py::test_login_case_insensitive; test_user.py::test_add_user_with_duplicate_caseinsensitive, ::test_get_user_case_insensitive"
+P073,1,"cluster-adapter.ts: it(""broadcasts to local clients even when publishAndReturnOffset throws"") (plus shouldFailPublish mock flag)"
+P074,1,"AbstractIntegrationTest.java: new @Test testHugeDecompress; new concrete test classes BrotliIntegrationTest, JZlibIntegrationTest, JdkZlibIntegrationTest"
+P075,1,new file PauseTest.java (@Test testPause); KeycloakControllerTest.java: new @Test testPause
+P076,0,parametrize argument/value changes and ids for existing test_add/test_add_with_db; no new test function
+P077,1,"tests/test_symlinks.py: test_resolve_relative_symlink_outside_template_root_raises_error, test_resolve_absolute_symlink_outside_template_root_raises_error"
+P078,1,new file packages/nx/src/native/tests/native-bindings.spec.ts: it('index.d.ts should pass TypeScript type-checking')
+P079,0,"added exit-code assertions to existing tests, getExitCode() helper in test trait, formatting; no new test method"
+P080,1,tests/unit_tests/retrievers/test_svm.py: TestSVMRetriever::test_metadata_persists
+P081,0,fixture data and expected-value change in existing FileVersionTest test
+P082,1,"post_persistent_notification_test.go: new func TestSendPersistentNotificationsBotSender, TestSendPersistentNotificationsBotSenderNotInChannel; notification_push_test.go: new t.Run(""should return false if recipient is a bot"")"
+P083,1,ERC2771Context.test.js: it('returns the full original data when calldata length is less than 20 bytes (address length)') (plus variable rename)
+P084,1,request.test.ts: it('Should resolve double dots in URL'); serve-static.test.ts: it('Should handle double dots in URL')
+P085,1,server/jetstream_consumer_test.go: new func TestJetStreamPinnedTTL
+P086,1,pkg/packet/bgp/bgp_test.go: new func TestCapabilityBoundaryEnforcement (subtests e.g. CapFourOctetASNumber_CapLen0_rejected)
+P087,1,"new file MercurialStatusPermissionTest.java: @Test testTriggeredWithAnonymous, testTriggeredWithAllReadable, testTriggeredWithOneReadable"
+P088,1,test_http_parser.py::test_py_parser_normalises_method_to_uppercase; test_test_utils.py::test_retry_persistent_connection_lowercase_method; test_urldispatch.py::test_dispatch_lowercase_method
+P089,1,test/schema.test.js: it('disallows setting special properties with `virtual()` or constructor options')
+P090,1,"get-reply-run.media-only.test.ts: it(""rebinds a provisional pre-dispatch operation to a discovered existing session""); session-accessor test: it(""resolves one session before unrelated projection repair completes""); user-turn-transcript.test.ts: it(""waits for a deferred projection rebuild ..."")"
+P091,1,"ScimGroupEndpointsMockMvcTests.java: @Test patch_has_one_path, add_member_bad_token"
+P092,0,extra assertions appended to an existing XWikiTest test; no new test
+P093,1,"tests/multimodal/test_cache.py: test_mm_cache_miss_raises_and_recovers, test_mm_cache_miss_batches_all_drifted_hashes (Rust test helpers only switch to ..Default::default())"
+P094,1,"packages/import-export/test/vulnerabilities.js: it('attachment path traversal via aposAttachments.json'), it('does not hang when a traversal directory entry is present'), it('rejects non-string attachment id/name/extension (NoSQL operator smuggling)')"
+P095,0,expected-output changes in existing doctest file test_clean.txt; no new test
+P096,1,"tests/Utils/StringHelperTest.php: new testSanitizeDde with @dataProvider getDdeAttackStrings (other files: expected-string changes, removed assertions)"
+P097,0,test container config changes (SKIP_SETCAP env) in test helpers; no new test
+P098,1,"PlatformTest.cpp: TEST(PlatformTest, QuicAddrToString), TEST(PlatformTest, QuicAddrIpToString); TlsTest.cpp: TEST_F(TlsTest, ServerCertificateReferenceIdentityMismatch)"
+P099,0,mock/fixture shape change (hostSettings.pintura -> pintura) in existing tests
+P100,0,helper-call change and whitespace in existing Playwright tests; no new test

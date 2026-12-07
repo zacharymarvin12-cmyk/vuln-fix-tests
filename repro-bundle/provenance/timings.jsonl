@@ -1,0 +1,12 @@
+{"stage": "main_score", "wall_s": 2.41, "cpu_s": 1.71, "peak_rss_mb": 55.5, "python": "/workspace/lab/c_vfc_tests_confirm/repro/.venv/bin/python", "finished": "2026-11-22 11:06:10 ET"}
+{"stage": "a5_score", "wall_s": 1.37, "cpu_s": 0.55, "peak_rss_mb": 91.5, "python": "/workspace/lab/c_vfc_tests_confirm/repro/.venv/bin/python", "finished": "2026-11-22 11:06:11 ET"}
+{"stage": "a5_candidates", "wall_s": 102.83, "cpu_s": 47.63, "peak_rss_mb": 39.9, "python": "/workspace/lab/c_vfc_tests_confirm/repro/.venv/bin/python", "finished": "2026-11-22 11:07:54 ET"}
+{"stage": "gate0_score", "wall_s": 45.28, "cpu_s": 45.02, "peak_rss_mb": 59.5, "python": "/workspace/lab/c_vfc_tests_confirm/repro/.venv/bin/python", "finished": "2026-11-22 11:08:39 ET"}
+{"stage": "e1_score", "wall_s": 1.07, "cpu_s": 1.03, "peak_rss_mb": 43.7, "python": "/workspace/lab/c_vfc_tests_confirm/repro/.venv/bin/python", "finished": "2026-11-22 11:08:40 ET"}
+{"stage": "e1_headtree_report", "wall_s": 6.17, "cpu_s": 2.1, "peak_rss_mb": 94.6, "python": "/workspace/lab/c_vfc_tests_confirm/repro/.venv/bin/python", "finished": "2026-11-22 11:08:47 ET"}
+{"stage": "e2_score", "wall_s": 1.74, "cpu_s": 1.73, "peak_rss_mb": 75.5, "python": "/workspace/lab/c_vfc_tests_confirm/repro/.venv/bin/python", "finished": "2026-11-22 11:08:48 ET"}
+{"stage": "e3_score", "wall_s": 45.8, "cpu_s": 45.72, "peak_rss_mb": 68.6, "python": "/workspace/lab/c_vfc_tests_confirm/repro/.venv/bin/python", "finished": "2026-11-22 11:09:34 ET"}
+{"stage": "e3_disclose", "wall_s": 35.48, "cpu_s": 23.64, "peak_rss_mb": 68.6, "python": "/workspace/lab/c_vfc_tests_confirm/repro/.venv/bin/python", "finished": "2026-11-22 11:10:10 ET"}
+{"stage": "derived", "wall_s": 0.09, "cpu_s": 0.08, "peak_rss_mb": 61.8, "python": "/workspace/lab/c_vfc_tests_confirm/repro/.venv/bin/python", "finished": "2026-11-22 11:10:10 ET"}
+{"stage": "paper_check", "wall_s": 0.03, "cpu_s": 0.03, "peak_rss_mb": 21.2, "python": "/workspace/lab/c_vfc_tests_confirm/repro/.venv/bin/python", "finished": "2026-11-22 11:10:10 ET"}
+{"stage": "provenance", "wall_s": 2.89, "cpu_s": 2.7, "peak_rss_mb": 192.0, "python": "/workspace/lab/c_vfc_tests_confirm/repro/.venv/bin/python", "finished": "2026-11-22 11:10:13 ET"}

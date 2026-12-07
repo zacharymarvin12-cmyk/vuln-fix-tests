@@ -1,0 +1,2 @@
+SMOKE[go] gated call NOT_EVALUABLE (expect NOT_EVALUABLE), relaxed GO (expect GO); D 0.2976 [0.2784, 0.3216] cases 125; S3 undefined (5 repos) -> S1 used for relaxed call: True -> PASS (synthetic only)
+SMOKE[kill] gated call NOT_EVALUABLE (expect NOT_EVALUABLE), relaxed KILL (expect KILL); D -0.0096 [-0.0384, 0.0192] cases 125; S3 undefined (5 repos) -> S1 used for relaxed call: True -> PASS (synthetic only)

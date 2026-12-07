@@ -1,0 +1,10 @@
+{
+ "inline_only_candidates_total": 82,
+ "inline_only_selected": 30,
+ "truncated_main_packets": 8,
+ "truncated_overlapping_inline": 0,
+ "packets": 38,
+ "still_truncated_at_5000": 3,
+ "pool_yp0_commits_scanned": 13384,
+ "a5_key_sha256": "e482666a003dcc4bc5efd37395ff8d82f5c136693374c2026877033cfa8c8030"
+}

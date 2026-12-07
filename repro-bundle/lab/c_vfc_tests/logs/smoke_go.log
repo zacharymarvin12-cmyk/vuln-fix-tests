@@ -1,0 +1,101 @@
+extract done: repos 40 cases 1000 controls 5000 label_key sha256 57fc75b3017d72009de265afeda4066d28a144c24d869e6447b9953b3b45fb26
+{
+ "label_gate": {
+  "pass": true,
+  "acc_sec": [
+   1.0,
+   0.9286523998213857,
+   0.9999999999999999
+  ],
+  "acc_ctl": [
+   1.0,
+   0.9286523998213857,
+   0.9999999999999999
+  ],
+  "fn_gap": 0.0,
+  "fp_gap": 0.0,
+  "se_sec": 1.0,
+  "sp_sec": 1.0,
+  "se_ctl": 1.0,
+  "sp_ctl": 1.0,
+  "reason": "ok"
+ },
+ "primary": {
+  "G": 0.507,
+  "lo": 0.4974,
+  "hi": 0.517,
+  "n_cases": 1000,
+  "n_repos": 40
+ },
+ "rates": {
+  "P_test_sec": 0.0,
+  "P_test_ctl": 0.507
+ },
+ "guards": {
+  "S1_author_3day_window": {
+   "G": 0.6742,
+   "lo": 0.66,
+   "hi": 0.6888,
+   "n_cases": 1000,
+   "n_repos": 40
+  },
+  "S2_issue_linked_controls": {
+   "G": 0.5088,
+   "lo": 0.4865,
+   "hi": 0.532,
+   "n_cases": 970,
+   "n_repos": 40
+  },
+  "S3_leave_top5_repos": {
+   "G": 0.507,
+   "lo": 0.4962,
+   "hi": 0.5191,
+   "n_cases": 875,
+   "n_repos": 35
+  },
+  "S4_repo_equal_weight": {
+   "G": 0.507,
+   "lo": 0.4974,
+   "hi": 0.517,
+   "n_repos": 40
+  }
+ },
+ "top5_repos_by_case_count": [
+  "synth/r0",
+  "synth/r1",
+  "synth/r10",
+  "synth/r11",
+  "synth/r12"
+ ],
+ "descriptive_A1": {
+  "manifest_only_cases_dropped": 320,
+  "manifest_only_pool_dropped": 320,
+  "merge_case_share": 0.0,
+  "G_excluding_merge_cases": {
+   "G": 0.507,
+   "lo": 0.4974,
+   "hi": 0.517,
+   "n_cases": 1000,
+   "n_repos": 40
+  },
+  "G_FIX_type_cases_only": {
+   "G": 0.5048,
+   "lo": 0.4866,
+   "hi": 0.5239,
+   "n_cases": 519,
+   "n_repos": 40
+  },
+  "G_misclassification_corrected_point": 0.507
+ },
+ "realized_SE_vs_screen": {
+  "SE_realized": 0.005,
+  "SE_screen_conservative": 0.0236
+ },
+ "decision": {
+  "call": "GO",
+  "reason": "G=0.5070>=0.10, CI-lo 0.4974>0, gate and guards pass"
+ },
+ "safe_line_must_say_depends_on_PR_level_cases": false
+}
+FINAL CALL: {'call': 'GO', 'reason': 'G=0.5070>=0.10, CI-lo 0.4974>0, gate and guards pass'}
+SMOKE[go] expected GO, got GO; manifest-only advisory commits dropped 320/320; primary {'G': 0.507, 'lo': np.float64(0.4974), 'hi': np.float64(0.517), 'n_cases': 1000, 'n_repos': 40} -> PASS  (synthetic only)

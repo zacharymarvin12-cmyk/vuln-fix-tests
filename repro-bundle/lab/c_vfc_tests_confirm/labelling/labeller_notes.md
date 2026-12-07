@@ -1,0 +1,122 @@
+# Labeller notes (Scout), c_vfc_tests_confirm, 2026-11-20 12:38 UTC
+
+- L001: 1 — modifies test code: zeppelin-server/src/test/java/org/apache/zeppelin/service/NotebookServiceTest.java 
+- L002: 1 — modifies test code: packages/kit/src/utils/http.spec.js 
+- L003: 0 — production/docs/build files only; no test files, fixtures, snapshots, runner config or inline tests in diff
+- L004: 1 — modifies test code: pkg/apis/core/v1/podspec_safety_test.go pkg/executor/util/merge_test.go 
+- L005: 0 — production/docs/build files only; no test files, fixtures, snapshots, runner config or inline tests in diff (requirements/setup.py dependency bumps)
+- L006: 0 — production/docs/build files only; no test files, fixtures, snapshots, runner config or inline tests in diff
+- L007: 1 — modifies test code: tests/test_coverage_gaps.py 
+- L008: 1 — modifies test code: tests/all/funcref.rs tests/all/gc.rs 
+- L009: 1 — modifies test code: tests/models/test_cli.py tests/pyfunc/docker/test_docker.py 
+- L010: 0 — production/docs/build files only; no test files, fixtures, snapshots, runner config or inline tests in diff
+- L011: 1 — modifies test code: frontend/src/stores/projects.test.ts 
+- L012: 1 — modifies test code: libs/partners/qdrant/tests/integration_tests/async_api/test_add_texts.py libs/partners/qdrant/tests/integration_tests/async_api/test_from_texts.py 
+- L013: 1 — modifies test code: pkg/iac/scanners/helm/parser/parser_test.go pkg/iac/scanners/helm/parser/testdata/archive-with-symlinks/chart.tar.gz 
+- L014: 0 — production/docs/build files only; no test files, fixtures, snapshots, runner config or inline tests in diff
+- L015: 0 — production/docs/build files only; no test files, fixtures, snapshots, runner config or inline tests in diff
+- L016: 1 — modifies test code: pkg/api/norman/customization/clusterregistrationtokens/import_test.go 
+- L017: 1 — modifies test code: modules/workspaces/tests/src/Functional/WorkspaceBypassTest.php 
+- L018: 1 — modifies test code: .../xwiki-platform-administration-api/src/test/java/org/xwiki/administration/api/ConfigurableObjectEvaluatorTest.java .../xwiki-platform-administration-ui/src/test/java/org/xwiki/administration/ConfigurableClassPageTest.java 
+- L019: 0 — production/docs/build files only; no test files, fixtures, snapshots, runner config or inline tests in diff
+- L020: 1 — modifies test code: spec/security.js 
+- L021: 0 — production/docs/build files only; no test files, fixtures, snapshots, runner config or inline tests in diff
+- L022: 0 — production/docs/build files only; no test files, fixtures, snapshots, runner config or inline tests in diff
+- L023: 0 — production/docs/build files only; no test files, fixtures, snapshots, runner config or inline tests in diff
+- L024: 0 — production/docs/build files only; no test files, fixtures, snapshots, runner config or inline tests in diff
+- L025: 1 — modifies test code: agent/structs/config_entry_intentions_test.go agent/structs/config_entry_mesh_test.go 
+- L026: 1 — modifies test code: nltk/test/unit/test_ycoe_streamview_pathsec.py 
+- L027: 0 — production/docs/build files only; no test files, fixtures, snapshots, runner config or inline tests in diff
+- L028: 0 — production/docs/build files only; no test files, fixtures, snapshots, runner config or inline tests in diff
+- L029: 0 — production/docs/build files only; no test files, fixtures, snapshots, runner config or inline tests in diff
+- L030: 1 — modifies test code: tests/www/test_views.py 
+- L031: 0 — production/docs/build files only; no test files, fixtures, snapshots, runner config or inline tests in diff
+- L032: 0 — production/docs/build files only; no test files, fixtures, snapshots, runner config or inline tests in diff
+- L033: 1 — modifies test code: core/auth/auth_test.go 
+- L034: 1 — modifies test code: codec-http2/src/test/java/io/netty/handler/codec/http2/Http2MultiplexTest.java 
+- L035: 1 — modifies test code: src/test/java/com/fasterxml/jackson/databind/ser/SerializationOrderTest.java src/test/java/com/fasterxml/jackson/databind/ser/TestSerializationOrder.java 
+- L036: 1 — modifies test code: libs/grok/src/test/java/org/elasticsearch/grok/PatternBankTests.java 
+- L037: 0 — production/docs/build files only; no test files, fixtures, snapshots, runner config or inline tests in diff
+- L038: 1 — modifies test code: schema/v1.0/parser_test.go schema/v1.1/parser_test.go 
+- L039: 1 — modifies test code: pkg/tsdb/tempo/trace_transform_test.go 
+- L040: 0 — production/docs/build files only; no test files, fixtures, snapshots, runner config or inline tests in diff
+- L041: 1 — modifies test code: Tests/Functional/Backend/Shortcut/ShortcutRepositoryTest.php 
+- L042: 0 — production/docs/build files only; no test files, fixtures, snapshots, runner config or inline tests in diff
+- L043: 1 — modifies test code: spec/node-spec.ts 
+- L044: 0 — production/docs/build files only; no test files, fixtures, snapshots, runner config or inline tests in diff
+- L045: 1 — modifies test code: tests/legacy_oversized_declared_size.rs 
+- L046: 1 — modifies test code: pkg/packet/bgp/bgp_test.go 
+- L047: 0 — production/docs/build files only; no test files, fixtures, snapshots, runner config or inline tests in diff
+- L048: 1 — modifies test code: src/test/java/com/fasterxml/jackson/databind/interop/IllegalTypesCheckTest.java src/test/java/org/springframework/jacksontest/AbstractApplicationContext.java 
+- L049: 1 — modifies test code: spring-web/src/test/java/org/springframework/web/util/UrlPathHelperTests.java 
+- L050: 0 — production/docs/build files only; no test files, fixtures, snapshots, runner config or inline tests in diff
+- L051: 0 — production/docs/build files only; no test files, fixtures, snapshots, runner config or inline tests in diff
+- L052: 0 — production/docs/build files only; no test files, fixtures, snapshots, runner config or inline tests in diff
+- L053: 1 — modifies test code: llama-index-core/tests/text_splitter/test_sentence_splitter.py 
+- L054: 1 — modifies test code: pkg/auth/providers/common/transformer_test.go pkg/auth/providers/publicapi/login_test.go 
+- L055: 1 — modifies test code: packages/next-auth/src/client/__tests__/csrf.test.js packages/next-auth/src/client/__tests__/providers.test.js 
+- L056: 1 — modifies test code: test/with_dummyserver/test_proxy_poolmanager.py 
+- L057: 0 — production/docs/build files only; no test files, fixtures, snapshots, runner config or inline tests in diff
+- L058: 1 — modifies test code: test/model.countDocuments.test.js test/query.cursor.test.js 
+- L059: 1 — modifies test code: experimental/plugins/macro/macro_test.go 
+- L060: 0 — only .github/workflows/snapshot_release.yml (adds npm install step before Maven build/test); CI workflow, not test code/test-runner config [ambiguous]
+- L061: 1 — modifies test code: test/server.test.ts 
+- L062: 1 — modifies test code: packages/server/src/utilities/tests/fileUtils.spec.ts 
+- L063: 1 — modifies test code: test/test-id3v2.2.ts test/test-id3v2.3.ts 
+- L064: 1 — modifies test code: hazelcast/src/test/java/com/hazelcast/internal/util/XmlUtilTest.java 
+- L065: 1 — modifies test code: ui/src/dialogs/AddToPlaylistDialog.test.jsx ui/src/dialogs/SelectPlaylistInput.test.jsx 
+- L066: 0 — production/docs/build files only; no test files, fixtures, snapshots, runner config or inline tests in diff
+- L067: 0 — production/docs/build files only; no test files, fixtures, snapshots, runner config or inline tests in diff
+- L068: 1 — modifies test code: tests/test_cli.py tests/test_ui_web.py 
+- L069: 1 — modifies test code: src/tests/frontend-new/admin-spec/admintroubleshooting.spec.ts src/tests/frontend-new/admin-spec/adminupdateplugins.spec.ts 
+- L070: 1 — modifies test code: tests/by-util/test_od.rs 
+- L071: 0 — production/docs/build files only; no test files, fixtures, snapshots, runner config or inline tests in diff
+- L072: 1 — modifies test code: packages/gossipsub/test/unit/buildRawMessage.spec.ts 
+- L073: 1 — modifies test code: src/server/routers/lambda/__tests__/file.test.ts 
+- L074: 1 — modifies test code: typo3/sysext/core/Tests/Functional/TimeTracker/TimeTrackerTest.php 
+- L075: 0 — production/docs/build files only; no test files, fixtures, snapshots, runner config or inline tests in diff (removes env var from .github/workflows/r.yml CI workflow) [ambiguous]
+- L076: 0 — production/docs/build files only; no test files, fixtures, snapshots, runner config or inline tests in diff
+- L077: 1 — modifies test code: pkg/data/management/githubapp_refresh_users_test.go 
+- L078: 0 — production/docs/build files only; no test files, fixtures, snapshots, runner config or inline tests in diff
+- L079: 1 — modifies test code: src/shared/uriTemplate.test.ts 
+- L080: 0 — production/docs/build files only; no test files, fixtures, snapshots, runner config or inline tests in diff
+- L081: 0 — production/docs/build files only; no test files, fixtures, snapshots, runner config or inline tests in diff
+- L082: 0 — production/docs/build files only; no test files, fixtures, snapshots, runner config or inline tests in diff
+- L083: 1 — modifies test code: activerecord/test/cases/attribute_methods_test.rb activerecord/test/cases/base_test.rb 
+- L084: 0 — production/docs/build files only; no test files, fixtures, snapshots, runner config or inline tests in diff
+- L085: 0 — production/docs/build files only; no test files, fixtures, snapshots, runner config or inline tests in diff
+- L086: 1 — modifies test code: packages/core/src/execution-engine/node-execution-context/utils/__tests__/binary-helper-functions.test.ts packages/workflow/test/utils.test.ts 
+- L087: 1 — modifies test code: integration/rsc-csrf-action-test.ts 
+- L088: 1 — modifies test code: tests/unit/Grav/Common/InflectorTest.php 
+- L089: 1 — modifies test code: middleware/csrf/csrf_test.go 
+- L090: 1 — modifies test code: .../nifi-framework/nifi-web/nifi-web-api/src/test/java/org/apache/nifi/integration/accesscontrol/ITAccessTokenEndpoint.java .../nifi-framework/nifi-web/nifi-web-security/src/test/java/org/apache/nifi/web/security/jwt/JwtServiceTest.java 
+- L091: 1 — modifies test code: packages/seroval/test/sequence-metadata.test.ts 
+- L092: 0 — production/docs/build files only; no test files, fixtures, snapshots, runner config or inline tests in diff
+- L093: 0 — production/docs/build files only; no test files, fixtures, snapshots, runner config or inline tests in diff
+- L094: 0 — production/docs/build files only; no test files, fixtures, snapshots, runner config or inline tests in diff
+- L095: 0 — production/docs/build files only; no test files, fixtures, snapshots, runner config or inline tests in diff
+- L096: 0 — production/docs/build files only; no test files, fixtures, snapshots, runner config or inline tests in diff (mypy.ini/mypy plugin = type-check config, not test runner)
+- L097: 0 — production/docs/build files only; no test files, fixtures, snapshots, runner config or inline tests in diff
+- L098: 1 — modifies test code: analytics/tests/prediction_test.php 
+- L099: 0 — production/docs/build files only; no test files, fixtures, snapshots, runner config or inline tests in diff
+- L100: 1 — modifies test code: cmd/run/run_test.go cmd/run_test.go 
+- L101: 1 — modifies test code: test/net/imap/test_imap_store.rb 
+- L102: 1 — modifies test code: test/algorithmic-complexity-regression.test.js 
+- L103: 1 — actix-files/src/lib.rs adds inline #[actix_rt::test] test functions in test module
+- L104: 0 — production/docs/build files only; no test files, fixtures, snapshots, runner config or inline tests in diff (poetry.lock lists a dependency's 'testing' extras; dependency metadata only)
+- L105: 1 — modifies test code: tests/test_context.py 
+- L106: 1 — modifies test code: packages/cli-v3/src/deploy/buildLogs.test.ts 
+- L107: 0 — production/docs/build files only; no test files, fixtures, snapshots, runner config or inline tests in diff
+- L108: 1 — modifies test code: e2e-tests/cypress/tests/integration/channels/enterprise/system_console/about/edition_and_license_spec.js webapp/channels/src/components/admin_console/license_settings/__snapshots__/license_settings.test.tsx.snap 
+- L109: 1 — modifies test code: sagemaker-core/tests/integ/jumpstart/test_search_integ.py sagemaker-core/tests/unit/local/test_image.py 
+- L110: 1 — modifies test code: internal/email/email_test.go 
+- L111: 1 — modifies test code: gix/tests/fixtures/make_path_protection_repos.sh gix/tests/gix/repository/config/mod.rs 
+- L112: 0 — production/docs/build files only; no test files, fixtures, snapshots, runner config or inline tests in diff
+- L113: 0 — production/docs/build files only; no test files, fixtures, snapshots, runner config or inline tests in diff
+- L114: 0 — production/docs/build files only; no test files, fixtures, snapshots, runner config or inline tests in diff
+- L115: 1 — modifies test code: src/Management/test/Endpoint.Test/Actuators/Environment/EnvironmentActuatorTest.cs src/Management/test/Endpoint.Test/Actuators/HeapDump/HeapDumpActuatorTest.cs 
+- L116: 0 — production/docs/build files only; no test files, fixtures, snapshots, runner config or inline tests in diff
+- L117: 0 — production/docs/build files only; no test files, fixtures, snapshots, runner config or inline tests in diff
+- L118: 0 — production/docs/build files only; no test files, fixtures, snapshots, runner config or inline tests in diff
+- L119: 1 — modifies test code: packages/server/src/api/routes/tests/queries/mongodb.spec.ts packages/server/src/api/routes/tests/queries/rest.spec.ts 
+- L120: 1 — modifies test code: test/fuzzy.js test/test.js 

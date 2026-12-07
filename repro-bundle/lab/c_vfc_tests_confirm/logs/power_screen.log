@@ -1,0 +1,165 @@
+=== tools/power_screen.py generic screen, N_REPOS=450 ===
+=== POWER SCREEN: c_vfc_tests_confirm D (issue-linked primary) ===
+source: given   scale: additive   seed: 20261116
+SE = 0.016867
+MDE (2.8×SE) = 0.04723
+CI half-width (1.96×SE) = 0.03306
+checks:
+  [PASS] threshold 0.05: stat=0.04723 vs line=0.05  factor=0.94
+operating characteristics (Wald simulation):
+  P(KILL|true=0.0)=0.836  P(PIVOT|true=0.0)=0.141  P(GO|true=0.0)=0.023
+  P(KILL|true=0.02)=0.412  P(PIVOT|true=0.02)=0.360  P(GO|true=0.02)=0.229
+  P(PIVOT|true=0.04)=0.244  P(GO|true=0.04)=0.673  P(KILL|true=0.04)=0.083
+  P(GO|true=0.06)=0.947  P(PIVOT|true=0.06)=0.048  P(KILL|true=0.06)=0.005
+  P(GO|true=0.077)=0.996  P(PIVOT|true=0.077)=0.004  P(KILL|true=0.077)=0.000
+VERDICT: PASS
+reason: MDE meets every line and the CI half-width fits inside any margin.
+=== END POWER SCREEN ===
+{
+ "calibration": {
+  "SE_S2_first_study": 0.0253,
+  "repos": 190
+ },
+ "by_N": {
+  "200": {
+   "SE": 0.0253,
+   "MDE_2.8SE": 0.0708,
+   "halfwidth": 0.0496
+  },
+  "300": {
+   "SE": 0.0207,
+   "MDE_2.8SE": 0.0578,
+   "halfwidth": 0.0405
+  },
+  "400": {
+   "SE": 0.0179,
+   "MDE_2.8SE": 0.0501,
+   "halfwidth": 0.0351
+  },
+  "450": {
+   "SE": 0.0169,
+   "MDE_2.8SE": 0.0472,
+   "halfwidth": 0.0331
+  },
+  "500": {
+   "SE": 0.016,
+   "MDE_2.8SE": 0.0448,
+   "halfwidth": 0.0314
+  }
+ },
+ "N450": {
+  "SE": 0.016866666666666665,
+  "MDE": 0.04722666666666666,
+  "halfwidth": 0.033058059466666664
+ },
+ "OC_with_guards": {
+  "base_rho0.85": {
+   "-0.02": {
+    "GO": 0.0,
+    "KILL": 0.986,
+    "PIVOT": 0.014
+   },
+   "0.0": {
+    "GO": 0.006,
+    "KILL": 0.843,
+    "PIVOT": 0.15
+   },
+   "0.02": {
+    "GO": 0.103,
+    "KILL": 0.425,
+    "PIVOT": 0.471
+   },
+   "0.04": {
+    "GO": 0.472,
+    "KILL": 0.085,
+    "PIVOT": 0.443
+   },
+   "0.06": {
+    "GO": 0.865,
+    "KILL": 0.005,
+    "PIVOT": 0.13
+   },
+   "0.077": {
+    "GO": 0.981,
+    "KILL": 0.0,
+    "PIVOT": 0.019
+   }
+  },
+  "rho0.70": {
+   "-0.02": {
+    "GO": 0.0,
+    "KILL": 0.986,
+    "PIVOT": 0.014
+   },
+   "0.0": {
+    "GO": 0.002,
+    "KILL": 0.843,
+    "PIVOT": 0.155
+   },
+   "0.02": {
+    "GO": 0.066,
+    "KILL": 0.425,
+    "PIVOT": 0.509
+   },
+   "0.04": {
+    "GO": 0.402,
+    "KILL": 0.085,
+    "PIVOT": 0.512
+   },
+   "0.06": {
+    "GO": 0.837,
+    "KILL": 0.005,
+    "PIVOT": 0.158
+   },
+   "0.077": {
+    "GO": 0.977,
+    "KILL": 0.0,
+    "PIVOT": 0.023
+   }
+  },
+  "S1_at_0.6x": {
+   "-0.02": {
+    "GO": 0.0,
+    "KILL": 0.986,
+    "PIVOT": 0.014
+   },
+   "0.0": {
+    "GO": 0.006,
+    "KILL": 0.843,
+    "PIVOT": 0.15
+   },
+   "0.02": {
+    "GO": 0.073,
+    "KILL": 0.425,
+    "PIVOT": 0.501
+   },
+   "0.04": {
+    "GO": 0.281,
+    "KILL": 0.085,
+    "PIVOT": 0.634
+   },
+   "0.06": {
+    "GO": 0.568,
+    "KILL": 0.005,
+    "PIVOT": 0.426
+   },
+   "0.077": {
+    "GO": 0.784,
+    "KILL": 0.0,
+    "PIVOT": 0.216
+   }
+  }
+ },
+ "OC_N300_base": {
+  "0.0": {
+   "GO": 0.006,
+   "KILL": 0.676,
+   "PIVOT": 0.317
+  },
+  "0.06": {
+   "GO": 0.676,
+   "KILL": 0.007,
+   "PIVOT": 0.316
+  }
+ }
+}

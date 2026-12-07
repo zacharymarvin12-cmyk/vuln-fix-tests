@@ -1,0 +1,52 @@
+=== POWER SCREEN: E4a-window-SEprimary-vs0.7x0.103 ===
+source: given   scale: additive   seed: 20261116
+SE = 0.0146
+MDE (2.8×SE) = 0.04088
+CI half-width (1.96×SE) = 0.02862
+checks:
+  [PASS] threshold 0.0721: stat=0.04088 vs line=0.0721  factor=0.57
+operating characteristics (Wald simulation):
+  P(PIVOT|true=0.0)=1.000
+  P(PIVOT|true=0.0721)=0.487  P(GO|true=0.0721)=0.513
+VERDICT: PASS
+reason: MDE meets every line and the CI half-width fits inside any margin.
+=== END POWER SCREEN ===
+=== POWER SCREEN: E4a-window-SE_S1-vs0.7x0.103 ===
+source: given   scale: additive   seed: 20261116
+SE = 0.0117
+MDE (2.8×SE) = 0.03276
+CI half-width (1.96×SE) = 0.02293
+checks:
+  [PASS] threshold 0.0721: stat=0.03276 vs line=0.0721  factor=0.45
+operating characteristics (Wald simulation):
+  P(PIVOT|true=0.0)=1.000
+  P(PIVOT|true=0.0721)=0.487  P(GO|true=0.0721)=0.513
+VERDICT: PASS
+reason: MDE meets every line and the CI half-width fits inside any margin.
+=== END POWER SCREEN ===
+=== POWER SCREEN: E4a-conservative-vs0.7x0.085(E1) ===
+source: given   scale: additive   seed: 20261116
+SE = 0.0146
+MDE (2.8×SE) = 0.04088
+CI half-width (1.96×SE) = 0.02862
+checks:
+  [PASS] threshold 0.0595: stat=0.04088 vs line=0.0595  factor=0.69
+operating characteristics (Wald simulation):
+  P(PIVOT|true=0.0)=1.000
+  P(PIVOT|true=0.0595)=0.487  P(GO|true=0.0595)=0.513
+VERDICT: PASS
+reason: MDE meets every line and the CI half-width fits inside any margin.
+=== END POWER SCREEN ===
+=== POWER SCREEN: E4b-assert-vs0.7x0.126(E3) ===
+source: given   scale: additive   seed: 20261116
+SE = 0.0184
+MDE (2.8×SE) = 0.05152
+CI half-width (1.96×SE) = 0.03606
+checks:
+  [PASS] threshold 0.0882: stat=0.05152 vs line=0.0882  factor=0.58
+operating characteristics (Wald simulation):
+  P(PIVOT|true=0.0)=1.000
+  P(PIVOT|true=0.0882)=0.487  P(GO|true=0.0882)=0.513
+VERDICT: PASS
+reason: MDE meets every line and the CI half-width fits inside any margin.
+=== END POWER SCREEN ===

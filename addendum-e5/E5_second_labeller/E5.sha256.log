@@ -1,0 +1,3 @@
+codebook hashed 2026-11-25 15:14:34 EST; packets released after
+packet set hash 2a56914029290f5bcd868976b86c766071906e17cdda5fc885c0ab26e9286484
+  recipe: cd labelling/e5/packet && sha256sum *.txt | sha256sum   (computed at draw, before codebook; packets were in out/held/packet then)

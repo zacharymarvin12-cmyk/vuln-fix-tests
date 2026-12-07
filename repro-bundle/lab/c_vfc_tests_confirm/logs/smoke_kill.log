@@ -1,0 +1,154 @@
+extract done: repos 30 cases 750 controls_issue 3750 controls_allfix 3750 label_key sha256 57ddc631aab8f0c0b9807aefe989f8fe06c6c447b3dc87556c5d4a6479cd7952
+{
+ "primary_D_issue_linked": {
+  "D": -0.0088,
+  "lo": -0.0248,
+  "hi": 0.0093,
+  "n_cases": 750,
+  "n_repos": 30,
+  "p_sec": 0.4,
+  "p_ctl": 0.4088
+ },
+ "guards": {
+  "S1_author_3day_window": {
+   "D": -0.0043,
+   "lo": -0.0195,
+   "hi": 0.0125,
+   "n_cases": 750,
+   "n_repos": 30,
+   "p_sec": 0.408,
+   "p_ctl": 0.4123
+  },
+  "S3_leave_top5_repos": {
+   "D": -0.0064,
+   "lo": -0.024,
+   "hi": 0.0144,
+   "n_cases": 625,
+   "n_repos": 25,
+   "p_sec": 0.4,
+   "p_ctl": 0.4064
+  },
+  "S4_repo_equal_weight": {
+   "D": -0.0088,
+   "lo": -0.0248,
+   "hi": 0.0093,
+   "n_repos": 30
+  }
+ },
+ "top5_repos_by_cases": [
+  "synth/r0",
+  "synth/r1",
+  "synth/r10",
+  "synth/r11",
+  "synth/r12"
+ ],
+ "label_gate": {
+  "pass": true,
+  "acc_sec": [
+   1.0,
+   0.9398281469657729,
+   1.0
+  ],
+  "acc_ctl": [
+   1.0,
+   0.9398281469657729,
+   1.0
+  ],
+  "fn_gap": 0.0,
+  "fp_gap": 0.0,
+  "se_sec": 1.0,
+  "sp_sec": 1.0,
+  "se_ctl": 1.0,
+  "sp_ctl": 1.0,
+  "reason": "ok"
+ },
+ "label_counts": {
+  "sec": {
+   "correct": 60,
+   "n": 60,
+   "fn": 0,
+   "pos": 32,
+   "fp": 0,
+   "neg": 28
+  },
+  "ctl": {
+   "correct": 60,
+   "n": 60,
+   "fn": 0,
+   "pos": 23,
+   "fp": 0,
+   "neg": 37
+  }
+ },
+ "descriptive": {
+  "D_allfix_controls_v2rule (first-study primary construction, sign sec-ctl)": {
+   "D": -0.0091,
+   "lo": -0.024,
+   "hi": 0.0051,
+   "n_cases": 750,
+   "n_repos": 30,
+   "p_sec": 0.4,
+   "p_ctl": 0.4091
+  },
+  "D_S2filter_v2rule (first-study S2 construction)": {
+   "D": -0.0088,
+   "lo": -0.0278,
+   "hi": 0.0096,
+   "n_cases": 749,
+   "n_repos": 30,
+   "p_sec": 0.4005,
+   "p_ctl": 0.4093
+  },
+  "D_issue_linked_v1rule (first-study path rule, no inline)": {
+   "D": -0.2008,
+   "lo": -0.2296,
+   "hi": -0.1723,
+   "n_cases": 750,
+   "n_repos": 30,
+   "p_sec": 0.208,
+   "p_ctl": 0.4088
+  },
+  "D_issue_linked_pathv2_no_inline": {
+   "D": -0.2008,
+   "lo": -0.2296,
+   "hi": -0.1723,
+   "n_cases": 750,
+   "n_repos": 30,
+   "p_sec": 0.208,
+   "p_ctl": 0.4088
+  },
+  "D_issue_linked_osv_FIX_type_cases": {
+   "D": -0.0088,
+   "lo": -0.0248,
+   "hi": 0.0093,
+   "n_cases": 750,
+   "n_repos": 30,
+   "p_sec": 0.4,
+   "p_ctl": 0.4088
+  },
+  "D_issue_linked_nonmerge_cases": {
+   "D": -0.0088,
+   "lo": -0.0248,
+   "hi": 0.0093,
+   "n_cases": 750,
+   "n_repos": 30,
+   "p_sec": 0.4,
+   "p_ctl": 0.4088
+  },
+  "D_corrected_rogan_gladen (50-60 item Se/Sp; sanity only)": -0.008800000000000141,
+  "inline_rule_flips_0_to_1": {
+   "sec": 144,
+   "ctl_issue": 0
+  },
+  "realized_SE_primary": 0.0087,
+  "screen_SE_projection": 0.0169,
+  "cases_total": 750,
+  "cases_without_issue_control": 0
+ },
+ "decision": {
+  "call": "KILL",
+  "reason": "CI-hi 0.0093 < 0.05 and CI-lo -0.0248 <= 0"
+ }
+}
+FINAL CALL: {'call': 'KILL', 'reason': 'CI-hi 0.0093 < 0.05 and CI-lo -0.0248 <= 0'}
+SMOKE[kill] expected KILL, got KILL; inline flips (sec) 144; primary {'D': -0.0088, 'lo': np.float64(-0.0248), 'hi': np.float64(0.0093), 'n_cases': 750, 'n_repos': 30, 'p_sec': 0.4, 'p_ctl': 0.4088} -> PASS (synthetic only)

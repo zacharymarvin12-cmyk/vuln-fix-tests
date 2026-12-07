@@ -1,0 +1,55 @@
+{
+ "rows": [
+  {
+   "loc": "RESULTS.md:39",
+   "printed_erroneous": "0",
+   "quantity": "main-gate inline-only packets",
+   "reproduced": 1,
+   "corrected": 1,
+   "reproduced_equals_corrected": true,
+   "paper_prints_corrected": true,
+   "resolved": true
+  },
+  {
+   "loc": "RESULTS.md:57",
+   "printed_erroneous": "0",
+   "quantity": "main-gate inline-only packets (repeat)",
+   "reproduced": 1,
+   "corrected": 1,
+   "reproduced_equals_corrected": true,
+   "paper_prints_corrected": true,
+   "resolved": true
+  },
+  {
+   "loc": "RESULTS.md:39",
+   "printed_erroneous": "53",
+   "quantity": "production-template notes",
+   "reproduced": 51,
+   "corrected": 51,
+   "reproduced_equals_corrected": true,
+   "paper_prints_corrected": true,
+   "resolved": true
+  },
+  {
+   "loc": "RESULTS.md:48",
+   "printed_erroneous": "0.908",
+   "quantity": "A5 all CP95 lower bound",
+   "reproduced": 0.9074872385841217,
+   "corrected": 0.907,
+   "reproduced_equals_corrected": true,
+   "paper_prints_corrected": true,
+   "resolved": true
+  },
+  {
+   "loc": "depth/E1_RESULTS.md:4",
+   "printed_erroneous": "0.129",
+   "quantity": "E1 primary CI upper bound",
+   "reproduced": 0.1303,
+   "corrected": 0.13,
+   "reproduced_equals_corrected": true,
+   "paper_prints_corrected": true,
+   "resolved": true
+  }
+ ],
+ "all_resolved": true
+}

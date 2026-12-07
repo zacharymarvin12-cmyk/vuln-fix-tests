@@ -1,0 +1,151 @@
+{
+ "primary_D_issue_linked": {
+  "D": 0.141,
+  "lo": 0.1125,
+  "hi": 0.1697,
+  "n_cases": 3031,
+  "n_repos": 374,
+  "p_sec": 0.6269,
+  "p_ctl": 0.4858
+ },
+ "guards": {
+  "S1_author_3day_window": {
+   "D": 0.1031,
+   "lo": 0.0804,
+   "hi": 0.1257,
+   "n_cases": 3031,
+   "n_repos": 374,
+   "p_sec": 0.8011,
+   "p_ctl": 0.698
+  },
+  "S3_leave_top5_repos": {
+   "D": 0.1475,
+   "lo": 0.1203,
+   "hi": 0.1745,
+   "n_cases": 2893,
+   "n_repos": 369,
+   "p_sec": 0.6388,
+   "p_ctl": 0.4913
+  },
+  "S4_repo_equal_weight": {
+   "D": 0.1524,
+   "lo": 0.1193,
+   "hi": 0.1848,
+   "n_repos": 374
+  }
+ },
+ "top5_repos_by_cases": [
+  "apache/airflow",
+  "contao/contao",
+  "craftcms/cms",
+  "fasterxml/jackson-databind",
+  "getgrav/grav"
+ ],
+ "label_gate": {
+  "pass": true,
+  "acc_sec": [
+   1.0,
+   0.9398281469657729,
+   1.0
+  ],
+  "acc_ctl": [
+   1.0,
+   0.9398281469657729,
+   1.0
+  ],
+  "fn_gap": 0.0,
+  "fp_gap": 0.0,
+  "se_sec": 1.0,
+  "sp_sec": 1.0,
+  "se_ctl": 1.0,
+  "sp_ctl": 1.0,
+  "reason": "ok"
+ },
+ "label_counts": {
+  "sec": {
+   "correct": 60,
+   "n": 60,
+   "fn": 0,
+   "pos": 42,
+   "fp": 0,
+   "neg": 18
+  },
+  "ctl": {
+   "correct": 60,
+   "n": 60,
+   "fn": 0,
+   "pos": 26,
+   "fp": 0,
+   "neg": 34
+  }
+ },
+ "descriptive": {
+  "D_allfix_controls_v2rule (first-study primary construction, sign sec-ctl)": {
+   "D": 0.187,
+   "lo": 0.1615,
+   "hi": 0.2132,
+   "n_cases": 3752,
+   "n_repos": 427,
+   "p_sec": 0.629,
+   "p_ctl": 0.442
+  },
+  "D_S2filter_v2rule (first-study S2 construction)": {
+   "D": 0.1423,
+   "lo": 0.1117,
+   "hi": 0.1715,
+   "n_cases": 2629,
+   "n_repos": 356,
+   "p_sec": 0.6405,
+   "p_ctl": 0.4982
+  },
+  "D_issue_linked_v1rule (first-study path rule, no inline)": {
+   "D": 0.1437,
+   "lo": 0.1149,
+   "hi": 0.173,
+   "n_cases": 3031,
+   "n_repos": 374,
+   "p_sec": 0.6203,
+   "p_ctl": 0.4765
+  },
+  "D_issue_linked_pathv2_no_inline": {
+   "D": 0.1409,
+   "lo": 0.112,
+   "hi": 0.1696,
+   "n_cases": 3031,
+   "n_repos": 374,
+   "p_sec": 0.6239,
+   "p_ctl": 0.483
+  },
+  "D_issue_linked_osv_FIX_type_cases": {
+   "D": 0.1508,
+   "lo": 0.0926,
+   "hi": 0.2077,
+   "n_cases": 541,
+   "n_repos": 111,
+   "p_sec": 0.6599,
+   "p_ctl": 0.5091
+  },
+  "D_issue_linked_nonmerge_cases": {
+   "D": 0.1381,
+   "lo": 0.1095,
+   "hi": 0.1675,
+   "n_cases": 2870,
+   "n_repos": 364,
+   "p_sec": 0.6275,
+   "p_ctl": 0.4895
+  },
+  "D_corrected_rogan_gladen (50-60 item Se/Sp; sanity only)": 0.1411,
+  "inline_rule_flips_0_to_1": {
+   "sec": 17,
+   "ctl_issue": 41
+  },
+  "realized_SE_primary": 0.0146,
+  "screen_SE_projection": 0.0169,
+  "cases_total": 3752,
+  "cases_without_issue_control": 721
+ },
+ "decision": {
+  "call": "GO",
+  "reason": "D=0.1410, CI-lo 0.1125>0, gate and guards pass"
+ }
+}

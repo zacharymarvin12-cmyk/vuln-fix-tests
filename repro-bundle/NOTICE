@@ -1,0 +1,23 @@
+NOTICE — third-party data in the c_vfc_tests_confirm paper bundle
+
+Internal only. This file points at the project's data-terms record and repeats its attribution statement. It does not edit that hashed file. Our own code licence is TBD (pending user approval). This file does not choose or apply a release licence for our code. The draft MIT in LICENSE is not adopted.
+
+Written 24 November 2026, 10:14 AM ET (America/New_York).
+Round-2 update 24 November 2026, 11:11 AM ET: MoreFixes three-licence wording applied from r2/mf_oai.raw.
+
+Third-party data terms are recorded in `repro/DATA_LICENSES.md` (also shipped in this bundle under the hashed path `lab/c_vfc_tests_confirm/repro/DATA_LICENSES.md`). That file was not edited in this pass.
+
+Attribution statement from DATA_LICENSES.md §1 (CC BY 4.0 sources), repeated verbatim:
+
+> This work uses vulnerability advisory data from the GitHub Advisory Database (https://github.com/github/advisory-database),
+> the Python Packaging Advisory Database (https://github.com/pypa/advisory-database), the Go Vulnerability Database
+> (https://vuln.go.dev) and the RustSec Advisory Database (https://github.com/rustsec/advisory-db; CC0 1.0 except
+> GHSA-derived entries, CC BY 4.0). The data were obtained through the OSV.dev exports (gs://osv-vulnerabilities) on 2026-11-18.
+> The CC BY 4.0 data are licensed under https://creativecommons.org/licenses/by/4.0/. We modified the data: we extracted the
+> referenced GitHub fix commits and matched them to repositories. No endorsement by the data providers is implied.
+
+Upstream licences re-opened 24 Nov 2026 (TERMS_CHECK.md §9; snapshots in `/workspace/lab/terms_check_raw/`): GHSA, PYSEC, and Go database entries are CC BY 4.0; RustSec is CC0 1.0 except GHSA-imported entries, which are CC BY 4.0 — unchanged from DATA_LICENSES.md, and those snapshots match.
+
+MoreFixes v4 (Zenodo record 20776007, 2026-06-20): OAI-DataCite (`terms_check_raw/r2/mf_oai.raw`, HTTP 200, 24 Nov 2026) lists three rights: `cc-by-4.0` “Creative Commons Attribution 4.0 International”, `apache-2.0` “Apache License 2.0”, and `mit` “MIT License”. The Zenodo REST API `license` field (`r2/mf_api_ua.raw`, HTTP 200) shows only `cc-by-4.0`. DATA_LICENSES.md records only CC BY 4.0; that hashed file was not edited. The record does not say which licence applies to which file.
+
+Code licence TBD (pending user approval); the draft MIT in LICENSE is not adopted.

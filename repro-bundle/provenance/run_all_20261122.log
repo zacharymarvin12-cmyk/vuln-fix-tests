@@ -1,0 +1,37 @@
+== MANIFEST.sha256 OK (_lib/stats.py pinned)
+== main_score  11:06:07 ET
+   PREREG hash gate OK
+   main call: {'call': 'GO', 'reason': 'D=0.1410, CI-lo 0.1125>0, gate and guards pass'}
+   wrote /workspace/lab/c_vfc_tests_confirm/repro/out/results.json
+== a5_score  11:06:10 ET
+   wrote /workspace/lab/c_vfc_tests_confirm/repro/out/a5_results.json
+== a5_candidates  11:06:11 ET
+== gate0_score  11:07:54 ET
+   GATE0 hash gate OK
+   GATE0 call: {'call': 'PASS', 'reason': 'both legs CI-lo > 0 and >= 0.5 x primary'}
+   wrote /workspace/lab/c_vfc_tests_confirm/repro/out/gate0_results.json
+== e1_score  11:08:39 ET
+   DEPTH_PLAN hash gate OK
+   E1 call: {'call': 'GO', 'reason': 'D 0.0854 [0.0416, 0.1303] >= 0.0705, CI-lo > 0, guards pass'}
+   wrote /workspace/lab/c_vfc_tests_confirm/repro/out/e1_results.json
+   headtree identical to cached: True
+   wrote /workspace/lab/c_vfc_tests_confirm/repro/out/e1_report.json
+== e2_score  11:08:47 ET
+   E2 calls: GO NOT_EVALUABLE
+   wrote /workspace/lab/c_vfc_tests_confirm/repro/out/e2_results.json
+== e3_score  11:08:48 ET
+   E3 hash gate OK
+   E3 call: {'call': 'GO', 'reason': 'Dnew 0.1696 CI-lo 0.1433 > 0, FE guard passes'}
+   wrote /workspace/lab/c_vfc_tests_confirm/repro/out/e3_results.json
+   wrote /workspace/lab/c_vfc_tests_confirm/repro/out/e3_disclosures.json
+== derived  11:10:10 ET
+   wrote /workspace/lab/c_vfc_tests_confirm/repro/out/derived.json
+== paper_check  11:10:10 ET
+   {"rc": 0, "error": "", "summary": "389 MATCH / 0 MISMATCH / 0 other claims", "tokens": 1404, "unresolved_tokens": 0}
+== provenance  11:10:10 ET
+   {"cases_total": 3752, "cases_with_osv_reference_found": 3752, "cases_by_osv_source_prefix (a case can have several)": {"GHSA": 3707, "PYSEC": 647, "GO": 529, "RUSTSEC": 37}, "cases_only_non_GHSA": 45, "heads_json": {"when_utc": "2026-11-19T03:10:47Z", "n_repos": 900, "sha256": "b1b5c9ede7472c09bc4f47658677bc0dc4885589f7bb43e5b2259effead20838"}, "cloned_repos": 450, "e1_cloned": 300, "morefixes_dump": {"bytes": 3472298400, "mtime": "2026-11-20 20:02 ET", "md5_file": "bdff6120f1e65626c77d42656162316e  morefixes_dump-2026-06-20.sql.gz"}, "repos_du_note": "repos/ 8.8 GB (450 bare blobless clones, --shallow-since 2016), depth/repos 3.4 GB (300)"}
+== check_match
+{"tokens_total": 714, "MATCH": 545, "MISMATCH": 5, "NOT_REPRODUCED": 71, "UNSCRIPTED": 2, "NOT_A_RESULT": 91, "result_tokens (excl. NOT_A_RESULT)": 623, "json_files_identical": 9, "json_files": 9, "unspecified_lines": {}}
+== test_check_match
+14 passed in 0.02s
+TOTAL wall 247 s; per-stage wall/CPU in repro/out/timings.jsonl

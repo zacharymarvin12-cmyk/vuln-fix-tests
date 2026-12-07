@@ -1,0 +1,9 @@
+{
+ "conf_cases": 3752,
+ "conf_cases_in_morefixes_reliable": 2275,
+ "conf_cases_in_morefixes_any": 2324,
+ "conf_case_repos": 427,
+ "conf_case_repos_in_morefixes": 399,
+ "frame900_repos_in_morefixes_reliable": 831,
+ "e1_order_overlap_frame": 0
+}

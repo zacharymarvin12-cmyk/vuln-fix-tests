@@ -1,0 +1,189 @@
+=== POWER SCREEN: DEPTH E1 D (MoreFixes external, N=300 repos, keep 0.40) ===
+source: given   scale: additive   seed: 20261116
+SE = 0.0207
+MDE (2.8×SE) = 0.05796
+CI half-width (1.96×SE) = 0.04057
+checks:
+  [PASS] threshold 0.0705: stat=0.05796 vs line=0.0705  factor=0.82
+D needed so MDE meets each line:
+  0.0705: 0.0953
+operating characteristics (Wald simulation):
+  P(KILL|true=0.0)=1.000
+  P(KILL|true=0.035)=0.956  P(GO|true=0.035)=0.044
+  P(KILL|true=0.0705)=0.487  P(GO|true=0.0705)=0.513
+  P(GO|true=0.1)=0.925  P(KILL|true=0.1)=0.075
+  P(GO|true=0.141)=1.000  P(KILL|true=0.141)=0.000
+VERDICT: PASS
+reason: MDE meets every line and the CI half-width fits inside any margin.
+=== END POWER SCREEN ===
+=== POWER SCREEN: DEPTH E3 D_new (confirmatory data; branch labels = tool default, not the E3 rule) ===
+source: given   scale: additive   seed: 20261116
+SE = 0.0146
+MDE (2.8×SE) = 0.04088
+CI half-width (1.96×SE) = 0.02862
+checks:
+  [PASS] threshold 0.0705: stat=0.04088 vs line=0.0705  factor=0.58
+D needed so MDE meets each line:
+  0.0705: 0.0237
+operating characteristics (Wald simulation):
+  P(PIVOT|true=0.0)=1.000
+  P(PIVOT|true=0.0705)=0.487  P(GO|true=0.0705)=0.513
+VERDICT: PASS
+reason: MDE meets every line and the CI half-width fits inside any margin.
+=== END POWER SCREEN ===
+{
+ "calibration": {
+  "sd_d": 0.458,
+  "rho": 0.1705,
+  "SE_conf": 0.0146
+ },
+ "E1": {
+  "200_repos_keep0.4": {
+   "SE": 0.0253,
+   "MDE_2.8SE": 0.0708,
+   "cases": 596,
+   "repos": 200
+  },
+  "200_repos_keep0.52": {
+   "SE": 0.0232,
+   "MDE_2.8SE": 0.0651,
+   "cases": 821,
+   "repos": 200
+  },
+  "200_repos_keep0.65": {
+   "SE": 0.0227,
+   "MDE_2.8SE": 0.0636,
+   "cases": 994,
+   "repos": 200
+  },
+  "300_repos_keep0.4": {
+   "SE": 0.0207,
+   "MDE_2.8SE": 0.0581,
+   "cases": 868,
+   "repos": 300
+  },
+  "300_repos_keep0.52": {
+   "SE": 0.019,
+   "MDE_2.8SE": 0.0531,
+   "cases": 1200,
+   "repos": 300
+  },
+  "300_repos_keep0.65": {
+   "SE": 0.0186,
+   "MDE_2.8SE": 0.052,
+   "cases": 1449,
+   "repos": 300
+  },
+  "400_repos_keep0.4": {
+   "SE": 0.018,
+   "MDE_2.8SE": 0.0504,
+   "cases": 1154,
+   "repos": 400
+  },
+  "400_repos_keep0.52": {
+   "SE": 0.0165,
+   "MDE_2.8SE": 0.0461,
+   "cases": 1592,
+   "repos": 400
+  },
+  "400_repos_keep0.65": {
+   "SE": 0.0161,
+   "MDE_2.8SE": 0.0451,
+   "cases": 1928,
+   "repos": 400
+  },
+  "branch_probs_N300_keep0.40": {
+   "0.0": {
+    "KILL": 0.9999,
+    "GO": 0.0001
+   },
+   "0.035": {
+    "KILL": 0.9563,
+    "GO": 0.0437
+   },
+   "0.0705": {
+    "KILL": 0.4927,
+    "GO": 0.5073
+   },
+   "0.1": {
+    "GO": 0.924,
+    "KILL": 0.076
+   },
+   "0.141": {
+    "GO": 0.9999,
+    "KILL": 0.0001
+   }
+  }
+ },
+ "E2": {
+  "Go": {
+   "cases": 474,
+   "repos": 67,
+   "SE_proj": 0.0345,
+   "MDE_2.8SE": 0.0966
+  },
+  "Maven": {
+   "cases": 376,
+   "repos": 56,
+   "SE_proj": 0.0377,
+   "MDE_2.8SE": 0.1056
+  },
+  "NuGet": {
+   "cases": 52,
+   "repos": 6,
+   "SE_proj": 0.1153,
+   "MDE_2.8SE": 0.3228
+  },
+  "Packagist": {
+   "cases": 571,
+   "repos": 55,
+   "SE_proj": 0.0381,
+   "MDE_2.8SE": 0.1066
+  },
+  "PyPI": {
+   "cases": 752,
+   "repos": 82,
+   "SE_proj": 0.0312,
+   "MDE_2.8SE": 0.0873
+  },
+  "RubyGems": {
+   "cases": 60,
+   "repos": 16,
+   "SE_proj": 0.0706,
+   "MDE_2.8SE": 0.1976
+  },
+  "crates.io": {
+   "cases": 97,
+   "repos": 13,
+   "SE_proj": 0.0783,
+   "MDE_2.8SE": 0.2193
+  },
+  "npm": {
+   "cases": 649,
+   "repos": 79,
+   "SE_proj": 0.0318,
+   "MDE_2.8SE": 0.0889
+  },
+  "Other(NuGet+RubyGems+crates.io)": {
+   "cases": 209,
+   "repos": 35,
+   "SE_proj": 0.0477,
+   "MDE_2.8SE": 0.1336
+  },
+  "Q_noncentrality_for_+-0.035_spread": 5.71
+ },
+ "E3": {
+  "SE_Dnew_proj": 0.0146,
+  "MDE_Dnew": 0.0409,
+  "kill_line_Dnew_at_D0.141": 0.0705,
+  "SE_share_proj": 0.146,
+  "note": "share CI half-width ~0.29 -> rule uses the share POINT (>= 0.5); CI reported only",
+  "P_share_point_ge_0.5": {
+   "0.2": 0.02,
+   "0.35": 0.15,
+   "0.5": 0.501,
+   "0.65": 0.847,
+   "0.8": 0.981
+  }
+ }
+}

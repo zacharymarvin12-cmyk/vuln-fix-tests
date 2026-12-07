@@ -1,0 +1,49 @@
+# c_vfc_tests_confirm — AMENDMENTS (append-only, timestamped ET). Empty at hashing (2026-11-18 ~11 PM ET).
+
+## A1 OPERATIONAL (2026-11-19 07:13 AM ET; approved by Lead Innovator Thu 7:15 AM ET)
+- The --clone phase runs WITHOUT /workspace/lab/cpu.lock, at nice 19, via `clone_nolock.py` (sha256 3d6dba2492294fc16bd4894035ed4441af1ac8b88b674700b3f294f8e5231c69). It calls the frozen `run.gate()` (CRITIC_CLEARED + all PREREG.sha256 hashes) and then the frozen `run.clone()` unchanged. Reason: cpu.lock is held by B3 (~16 h of null draws) with HamLib also queued; cloning is network-bound.
+- Disk guard: if free space on /workspace drops below 5 GB, the clone process group is killed and the run aborts (logs/DISK_ABORT). Free space at start: see logs/clone.stdout.
+- --extract is unchanged: `run.py --extract`, which takes cpu.lock itself and runs at nice 19. --score is unchanged.
+- No change to the estimand, sample, sample order, N_REPOS, decision rule, label gate or analysis. PREREG.md and all hashed files are untouched; the original queued chain (PIDs 101472/101474, still waiting for the lock, nothing cloned) was stopped.
+
+## A2 OPERATIONAL (2026-11-19 07:11 PM ET; under Lead Innovator's Thu 7:10 PM ET restart instruction)
+- Run-1 clone crashed at 7:51 AM ET Nov 19 (exit 1) after 405 of 450 repos: run.du() raced on a vanishing git lock file (FileNotFoundError, n8n-io/n8n). Extract never started.
+- clone_nolock.py (new sha256 7b385e36…6e59) monkeypatches run.du to skip vanished files and adds a per-repo WALL-time alert (>2x running median of ok clones, seeded from run 1) to logs/SLOW_REPO_ALERTS.txt. run.py and all hashed files are unchanged.
+- The partial n8n-io__n8n.git was deleted. run.clone() skips the 404 complete clones and continues in the frozen sample order. Run-1 logs are kept as *_run1.*
+- No change to the estimand, sample, sample order, N_REPOS, decision rule, label gate or analysis.
+
+## A3 OPERATIONAL (2026-11-20 07:13 AM ET; approved by Lead Innovator Fri 7:11 AM ET)
+- --extract runs WITHOUT /workspace/lab/cpu.lock at nice 19 via `extract_nolock.py` (sha256 cda5d149407b3b3979d463da127cffc5687227853a6280b9a487e8dd20ecdbc7), which calls the frozen `run.gate()` then the frozen `run.extract()` unchanged. Conditions: single process (run.extract is serial; its git subprocesses run one at a time, no pool or threads), process-group peak RSS ≤ 2 GB, MemAvailable ≥ 3 GB. A watchdog samples both every 5 s; on breach it writes logs/MEM_ABORT and kills the group, and `chain_A3.sh` (sha256 35d119671933cca11d37e4bc4536d5c1c2f44f1173a35bae07854ef7ca78eeb0) removes partial out/ and labelling/ and falls back to the locked `run.py --extract`. Peak RSS and min MemAvailable: logs/extract_mem.json.
+- The waiting chain (sh 337752, run.py --extract 342266; nothing extracted) was stopped. B3, HamLib and cpu.lock were not touched.
+- backup.sh now verifies the store copy size and falls back to a slim tar / 8 MB parts (not hashed; operational).
+- No change to the estimand, sample, decision rule, label gate or analysis. PREREG.md and all hashed files unchanged.
+
+## GATE0 note (2026-11-20 07:17 AM ET)
+- GATE0.md + gate0.py + test_gate0.py (secondary / exploratory gate zero from DEPTH_NEXT.md: size matching on lines + files, repo-FE base-rate adjustment) were written and hashed in GATE0.sha256 (sha256 of that file: bebb125c4aa5aa6f6ffba55f1a752481f898b2827f3573370ee513ae9a80534e) during --extract, BEFORE any scoring, labels, outcome rates or numstat of sample commits were read. It does not alter the PREREG decision; runs only after a PREREG GO. PREREG.md and PREREG.sha256 unchanged.
+
+## LABELS (2026-11-20 07:39 AM ET)
+- labelling/labels.csv from Scout (blind non-builder labeller; reports opening only LABELLING.md, backup.sh and the packets): 120 rows, header id,label, ids L001-L120 complete and unique, labels in {0,1}. sha256 3d3fd8c70255744cb8f491d864f0e8bb6440bca9b1b30330f7d094cc48884cc0 (verified). Notes: labelling/labeller_notes.md.
+
+## A4 OPERATIONAL (2026-11-20 07:46 AM ET; approved by Lead Innovator Fri 7:42 AM ET)
+- `--score` and `gate0.py` run OFF /workspace/lab/cpu.lock at nice 19 under the A3 memory watchdog (group RSS ≤ 2 GB, MemAvailable ≥ 3 GB): `score_nolock.py` (9170827180f343dec85682843e8809f49416869f765185db5dabfda96838eb1b) calls run.gate() then the frozen run.score(); `gate0_nolock.py` (7d1f8c0f1455545f9936e9fe5a1ba90680866bc8e658c26de4f0f0d35477a7ef) calls the frozen gate0.main() (GATE0.sha256 + run.gate() checks inside) with fcntl.flock replaced by a no-op in that process only (cpu.lock is not locked, written or deleted). Chain: `chain_A4.sh` (fda8df1d4ad9734c478a08609f2ad146cb7b38a58b854fca4ea1ecdc793658a8); on MEM_ABORT each step falls back to its locked frozen command. The queued locked chain_score.sh (PIDs 430630/430631, still waiting, nothing scored) was stopped; B3, HamLib, cpu.lock untouched.
+- Label gate stands as registered (option a). RESULTS will state that the gate validated path-based detection only: 0 inline-only packets in the gate sample (all 120 labeller notes cite file paths; none an inline test).
+- No change to estimand, sample, decision rule, label gate or analysis; PREREG.md and all hashed files unchanged.
+
+## A5 (secondary, NON-GATING; pre-registered 2026-11-20 07:46 AM ET, BEFORE --score; approved by Lead Innovator Fri 7:42 AM ET)
+- Purpose: blind check of the frozen v2 detector where the main gate had no coverage: inline-only commits and the 8 truncated main-gate packets. Does NOT affect GO/KILL.
+- Code: `a5.py` (b16fba1b083ea322b6a07daf6d508f2aa661394c45202a8cc0ba5f381fabca60) + `test_a5.py` (9d91bea1a0f9189a1b078b021c179b82ed60e6d2d46b63d37608c6aec2a786ca; 4/4 pass).
+- Inline-only candidate (arm-blind; cases and drawn controls of both pools, dedup by repo+hash): path rule v2 finds no test path (yp = 0) AND the first-parent diff restricted to *.rs has ≥ 1 ADDED line matching `#\[\s*(?:cfg\s*\(\s*test\s*\)|(?:[A-Za-z_]\w*::)*test)\s*\]` (#[test], #[cfg(test)], #[tokio::test] …). Candidates sorted by (repo, hash); cap 30 by random.Random(20261120).sample.
+- Built before scoring (logs/a5_build.json): 13,384 yp=0 commits scanned; 82 inline-only candidates; 30 selected. Truncated subset: the 8 main-gate packets (L012 L013 L025 L065 L068 L069 L100 L109; mapped by replaying the frozen packet draw, checked against packet repo lines; the main sealed key was not opened), re-built with a 5,000-line cap (not uncapped); 3 of 8 are still cut at 5,000 (stat list complete). 0 overlap. 38 packets `labelling/a5_packet/A01–A38.txt` (same format as LABELLING.md, cap 5,000 for all, ids shuffled with seed 20261120); sealed key `out/a5_key.SEALED.json` sha256 e482666a003dcc4bc5efd37395ff8d82f5c136693374c2026877033cfa8c8030. Instructions: labelling/A5_INSTRUCTIONS.md; output labelling/a5_labels.csv (id,label).
+- Metric (`a5.py --score`): agreement of the frozen v2 detector's y with the labels, exact Clopper–Pearson 95% CI, separately for inline_only (n = 30) and truncated (n = 8), plus overall; rule1/label0 and rule0/label1 counts. Labeller: non-builder, not Scout's main-gate notes template; assigned by Lead.
+
+## LABELS-A5 (2026-11-20 07:51 AM ET)
+- labelling/a5_labels.csv from Engineer (blind non-builder; reports opening only A5_INSTRUCTIONS.md and a5_packet/A01-A38): 38 rows, header id,label, ids A01-A38 complete, all labels = 1. sha256 559f8f2306866ae092d5c88fd39ff35d87e4398f090e2e1a707da44f858a801e (verified). Notes: labelling/a5_labeller_notes.md (content-specific, per packet). Truncated at 5,000 lines: A04, A07, A08 (matches build log: 3). All-1 labels => A5 measures detector sensitivity only, not specificity.
+
+## A6 OPERATIONAL (2026-11-20 08:20 AM ET; approved by Lead Innovator Fri 8:19 AM ET)
+- GATE0 (A4 run) was aborted by its watchdog at 8:05 AM ET on box-wide MemAvailable 2.59 GB (< 3 GB; gate0 group RSS 0.09 GB) and fell back to the locked gate0.py (PID 501952), queued behind B3. That fallback and its chain_A4.sh wrapper (PID 462829) were stopped; B3, HamLib, cpu.lock untouched.
+- Retry off cpu.lock at nice 19: `gate0_nolock_a6.py` (137bbd53e18c8ebb3b56fbb5d19a4ea42678b6e1369cb55f7be625dd1f10e29a) = gate0_nolock.py with watchdog limits group RSS > 2 GB OR MemAvailable < 1.5 GB (protects B3 and the box). Resumes from out/gate0_lines.json (2,800/13,888 cached). Chain `chain_A6.sh` (f2dd370ded0d9669f66f0e6ba7e0b26e4dc536b476d0dbea768a3ddcc34d1b42): on abort, one fallback to the locked frozen gate0.py, no further retry; then logs/score_done.txt and backup.sh.
+- gate0.py, GATE0.md, GATE0.sha256, PREREG hashes unchanged; no change to any analysis.
+
+## ERRATA (2026-11-20 03:25 PM ET) — RESULTS.md wording only; no re-run; PREREG and outputs unchanged
+- RESULTS §3 said "0 of the 120 gate packets were inline-only", that all 120 labeller notes were one of two templates (67 "modifies test code", 53 "production/docs/build files only"), and that none cites an inline test or a truncated diff. Those statements are incorrect. `labelling/labeller_notes.md` has 67 + 51 of those templates and 2 other notes (L060, L103). The L103 packet (`labelling/packet/L103.txt`) touches only `actix-files/CHANGES.md`, `actix-files/src/lib.rs` and `actix-files/src/named.rs`, with no test path. `out/label_key.SEALED.json` records arm `ctl` and `rule_y = 1`; the label is 1. So **1 of the 120 gate packets is inline-only** (control arm; rule and label agree). RESULTS.md is not silently edited. This log and `paper/NUMBER_CHECK.md` (errata section) record the correction. Also in RESULTS §6 item 3 ("Main gate: 0 inline-only packets").
+- RESULTS §3 A5 overall Clopper–Pearson 95% interval was written [0.908, 1.000]; `out/a5_results.json` `all.cp95[0]` is 0.907487…, which rounds half-up to 0.907. The paper uses 0.907. RESULTS.md is not silently edited.

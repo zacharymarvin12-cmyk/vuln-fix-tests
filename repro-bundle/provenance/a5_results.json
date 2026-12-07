@@ -1,0 +1,65 @@
+{
+ "inline_only": {
+  "agree": 30,
+  "n": 30,
+  "agreement": 1.0,
+  "cp95": [
+   0.8842966917779722,
+   1.0
+  ],
+  "rule1_label0": 0,
+  "rule0_label1": 0,
+  "by_arm": {
+   "sec": {
+    "agree": 5,
+    "n": 5
+   },
+   "ctl": {
+    "agree": 25,
+    "n": 25
+   }
+  }
+ },
+ "truncated": {
+  "agree": 8,
+  "n": 8,
+  "agreement": 1.0,
+  "cp95": [
+   0.6305833524471807,
+   1.0
+  ],
+  "rule1_label0": 0,
+  "rule0_label1": 0,
+  "by_arm": {
+   "sec": {
+    "agree": 3,
+    "n": 3
+   },
+   "ctl": {
+    "agree": 5,
+    "n": 5
+   }
+  }
+ },
+ "all": {
+  "agree": 38,
+  "n": 38,
+  "agreement": 1.0,
+  "cp95": [
+   0.9074872385841217,
+   1.0
+  ],
+  "rule1_label0": 0,
+  "rule0_label1": 0,
+  "by_arm": {
+   "sec": {
+    "agree": 8,
+    "n": 8
+   },
+   "ctl": {
+    "agree": 30,
+    "n": 30
+   }
+  }
+ }
+}

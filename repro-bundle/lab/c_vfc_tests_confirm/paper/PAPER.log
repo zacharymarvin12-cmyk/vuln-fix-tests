@@ -1,0 +1,1378 @@
+**
+(PAPER.tex
+LaTeX2e <2021-11-15> patch level 1
+L3 programming layer <2022-02-24> (article.cls
+Document Class: article 2021/10/04 v1.4n Standard LaTeX document class
+(size11.clo
+File: size11.clo 2021/10/04 v1.4n Standard LaTeX file (size option)
+)
+\c@part=\count181
+\c@section=\count182
+\c@subsection=\count183
+\c@subsubsection=\count184
+\c@paragraph=\count185
+\c@subparagraph=\count186
+\c@figure=\count187
+\c@table=\count188
+\abovecaptionskip=\skip47
+\belowcaptionskip=\skip48
+\bibindent=\dimen138
+) (xcolor.sty
+Package: xcolor 2021/10/31 v2.13 LaTeX color extensions (UK)
+ (color.cfg
+File: color.cfg 2016/01/02 v1.6 sample color configuration
+)
+Package xcolor Info: Driver file: xetex.def on input line 227.
+ (xetex.def
+File: xetex.def 2021/03/18 v5.0k Graphics/color driver for xetex
+)
+Package xcolor Info: Model `cmy' substituted by `cmy0' on input line 1352.
+Package xcolor Info: Model `RGB' extended on input line 1368.
+Package xcolor Info: Model `HTML' substituted by `rgb' on input line 1370.
+Package xcolor Info: Model `Hsb' substituted by `hsb' on input line 1371.
+Package xcolor Info: Model `tHsb' substituted by `hsb' on input line 1372.
+Package xcolor Info: Model `HSB' substituted by `hsb' on input line 1373.
+Package xcolor Info: Model `Gray' substituted by `gray' on input line 1374.
+Package xcolor Info: Model `wave' substituted by `hsb' on input line 1375.
+) (geometry.sty
+Package: geometry 2020/01/02 v5.9 Page Geometry
+ (keyval.sty
+Package: keyval 2014/10/28 v1.15 key=value parser (DPC)
+\KV@toks@=\toks16
+)
+(ifvtex.sty
+Package: ifvtex 2019/10/25 v1.7 ifvtex legacy package. Use iftex instead.
+ (iftex.sty
+Package: iftex 2022/02/03 v1.0f TeX engine tests
+))
+\Gm@cnth=\count189
+\Gm@cntv=\count190
+\c@Gm@tempcnt=\count191
+\Gm@bindingoffset=\dimen139
+\Gm@wd@mp=\dimen140
+\Gm@odd@mp=\dimen141
+\Gm@even@mp=\dimen142
+\Gm@layoutwidth=\dimen143
+\Gm@layoutheight=\dimen144
+\Gm@layouthoffset=\dimen145
+\Gm@layoutvoffset=\dimen146
+\Gm@dimlist=\toks17
+) (amsmath.sty
+Package: amsmath 2021/10/15 v2.17l AMS math features
+\@mathmargin=\skip49
+
+For additional information on amsmath, use the `?' option.
+(amstext.sty
+Package: amstext 2021/08/26 v2.01 AMS text
+ (amsgen.sty
+File: amsgen.sty 1999/11/30 v2.0 generic functions
+\@emptytoks=\toks18
+\ex@=\dimen147
+)) (amsbsy.sty
+Package: amsbsy 1999/11/29 v1.2d Bold Symbols
+\pmbraise@=\dimen148
+) (amsopn.sty
+Package: amsopn 2021/08/26 v2.02 operator names
+)
+\inf@bad=\count192
+LaTeX Info: Redefining \frac on input line 234.
+\uproot@=\count193
+\leftroot@=\count194
+LaTeX Info: Redefining \overline on input line 399.
+\classnum@=\count195
+\DOTSCASE@=\count196
+LaTeX Info: Redefining \ldots on input line 496.
+LaTeX Info: Redefining \dots on input line 499.
+LaTeX Info: Redefining \cdots on input line 620.
+\Mathstrutbox@=\box50
+\strutbox@=\box51
+\big@size=\dimen149
+LaTeX Font Info:    Redeclaring font encoding OML on input line 743.
+LaTeX Font Info:    Redeclaring font encoding OMS on input line 744.
+\macc@depth=\count197
+\c@MaxMatrixCols=\count198
+\dotsspace@=\muskip16
+\c@parentequation=\count199
+\dspbrk@lvl=\count266
+\tag@help=\toks19
+\row@=\count267
+\column@=\count268
+\maxfields@=\count269
+\andhelp@=\toks20
+\eqnshift@=\dimen150
+\alignsep@=\dimen151
+\tagshift@=\dimen152
+\tagwidth@=\dimen153
+\totwidth@=\dimen154
+\lineht@=\dimen155
+\@envbody=\toks21
+\multlinegap=\skip50
+\multlinetaggap=\skip51
+\mathdisplay@stack=\toks22
+LaTeX Info: Redefining \[ on input line 2938.
+LaTeX Info: Redefining \] on input line 2939.
+) (amssymb.sty
+Package: amssymb 2013/01/14 v3.01 AMS font symbols
+
+(amsfonts.sty
+Package: amsfonts 2013/01/14 v3.01 Basic AMSFonts support
+\symAMSa=\mathgroup4
+\symAMSb=\mathgroup5
+LaTeX Font Info:    Redeclaring math symbol \hbar on input line 98.
+LaTeX Font Info:    Overwriting math alphabet `\mathfrak' in version `bold'
+(Font)                  U/euf/m/n --> U/euf/b/n on input line 106.
+)) (unicode-math.sty (expl3.sty
+Package: expl3 2022-02-24 L3 programming layer (loader) 
+ (l3backend-xetex.def
+File: l3backend-xetex.def 2022-02-07 L3 backend support: XeTeX
+\c__kernel_sys_dvipdfmx_version_int=\count270
+\l__color_backend_stack_int=\count271
+\g__color_backend_stack_int=\count272
+\g__graphics_track_int=\count273
+\l__pdf_internal_box=\box52
+\g__pdf_backend_object_int=\count274
+\g__pdf_backend_annotation_int=\count275
+\g__pdf_backend_link_int=\count276
+))
+Package: unicode-math 2020/01/31 v0.8q Unicode maths in XeLaTeX and LuaLaTeX
+
+(unicode-math-xetex.sty
+Package: unicode-math-xetex 2020/01/31 v0.8q Unicode maths in XeLaTeX and LuaLa
+TeX
+ (xparse.sty
+Package: xparse 2022-01-12 L3 Experimental document command parser
+) (l3keys2e.sty
+Package: l3keys2e 2022-01-12 LaTeX2e option processing using LaTeX3 keys
+) (fontspec.sty
+Package: fontspec 2022/01/15 v2.8a Font selection for XeLaTeX and LuaLaTeX
+
+(fontspec-xetex.sty
+Package: fontspec-xetex 2022/01/15 v2.8a Font selection for XeLaTeX and LuaLaTe
+X
+\l__fontspec_script_int=\count277
+\l__fontspec_language_int=\count278
+\l__fontspec_strnum_int=\count279
+\l__fontspec_tmp_int=\count280
+\l__fontspec_tmpa_int=\count281
+\l__fontspec_tmpb_int=\count282
+\l__fontspec_tmpc_int=\count283
+\l__fontspec_em_int=\count284
+\l__fontspec_emdef_int=\count285
+\l__fontspec_strong_int=\count286
+\l__fontspec_strongdef_int=\count287
+\l__fontspec_tmpa_dim=\dimen156
+\l__fontspec_tmpb_dim=\dimen157
+\l__fontspec_tmpc_dim=\dimen158
+ (fontenc.sty
+Package: fontenc 2021/04/29 v2.0v Standard LaTeX package
+) (fontspec.cfg))) (fix-cm.sty
+Package: fix-cm 2020/11/24 v1.1t fixes to LaTeX
+ (ts1enc.def
+File: ts1enc.def 2001/06/05 v3.0e (jk/car/fm) Standard LaTeX file
+LaTeX Font Info:    Redeclaring font encoding TS1 on input line 47.
+))
+\g__um_fam_int=\count288
+\g__um_fonts_used_int=\count289
+\l__um_primecount_int=\count290
+\g__um_primekern_muskip=\muskip17
+
+(unicode-math-table.tex))) (lmodern.sty
+Package: lmodern 2015/05/01 v1.6.1 Latin Modern Fonts
+LaTeX Font Info:    Overwriting symbol font `operators' in version `normal'
+(Font)                  OT1/cmr/m/n --> OT1/lmr/m/n on input line 22.
+LaTeX Font Info:    Overwriting symbol font `letters' in version `normal'
+(Font)                  OML/cmm/m/it --> OML/lmm/m/it on input line 23.
+LaTeX Font Info:    Overwriting symbol font `symbols' in version `normal'
+(Font)                  OMS/cmsy/m/n --> OMS/lmsy/m/n on input line 24.
+LaTeX Font Info:    Overwriting symbol font `largesymbols' in version `normal'
+(Font)                  OMX/cmex/m/n --> OMX/lmex/m/n on input line 25.
+LaTeX Font Info:    Overwriting symbol font `operators' in version `bold'
+(Font)                  OT1/cmr/bx/n --> OT1/lmr/bx/n on input line 26.
+LaTeX Font Info:    Overwriting symbol font `letters' in version `bold'
+(Font)                  OML/cmm/b/it --> OML/lmm/b/it on input line 27.
+LaTeX Font Info:    Overwriting symbol font `symbols' in version `bold'
+(Font)                  OMS/cmsy/b/n --> OMS/lmsy/b/n on input line 28.
+LaTeX Font Info:    Overwriting symbol font `largesymbols' in version `bold'
+(Font)                  OMX/cmex/m/n --> OMX/lmex/m/n on input line 29.
+LaTeX Font Info:    Overwriting math alphabet `\mathbf' in version `normal'
+(Font)                  OT1/cmr/bx/n --> OT1/lmr/bx/n on input line 31.
+LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `normal'
+(Font)                  OT1/cmss/m/n --> OT1/lmss/m/n on input line 32.
+LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `normal'
+(Font)                  OT1/cmr/m/it --> OT1/lmr/m/it on input line 33.
+LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `normal'
+(Font)                  OT1/cmtt/m/n --> OT1/lmtt/m/n on input line 34.
+LaTeX Font Info:    Overwriting math alphabet `\mathbf' in version `bold'
+(Font)                  OT1/cmr/bx/n --> OT1/lmr/bx/n on input line 35.
+LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `bold'
+(Font)                  OT1/cmss/bx/n --> OT1/lmss/bx/n on input line 36.
+LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `bold'
+(Font)                  OT1/cmr/bx/it --> OT1/lmr/bx/it on input line 37.
+LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `bold'
+(Font)                  OT1/cmtt/m/n --> OT1/lmtt/m/n on input line 38.
+) (upquote.sty
+Package: upquote 2012/04/19 v1.3 upright-quote and grave-accent glyphs in verba
+tim
+ (textcomp.sty
+Package: textcomp 2020/02/02 v2.0n Standard LaTeX package
+))
+(microtype.sty
+Package: microtype 2022/03/14 v3.0d Micro-typographical refinements (RS)
+ (etoolbox.sty
+Package: etoolbox 2020/10/05 v2.5k e-TeX tools for LaTeX (JAW)
+\etb@tempcnta=\count291
+)
+\MT@toks=\toks23
+\MT@tempbox=\box53
+\MT@count=\count292
+LaTeX Info: Redefining \noprotrusionifhmode on input line 1027.
+LaTeX Info: Redefining \leftprotrusion on input line 1028.
+LaTeX Info: Redefining \rightprotrusion on input line 1036.
+LaTeX Info: Redefining \textls on input line 1195.
+\MT@outer@kern=\dimen159
+LaTeX Info: Redefining \textmicrotypecontext on input line 1781.
+\MT@listname@count=\count293
+ (microtype-xetex.def
+File: microtype-xetex.def 2022/03/14 v3.0d Definitions specific to xetex (RS)
+LaTeX Info: Redefining \lsstyle on input line 236.
+)
+Package microtype Info: Loading configuration file microtype.cfg.
+ (microtype.cfg
+File: microtype.cfg 2022/03/14 v3.0d microtype main configuration file (RS)
+))
+(parskip.sty
+Package: parskip 2021-03-14 v2.0h non-zero parskip adjustments
+ (kvoptions.sty
+Package: kvoptions 2020-10-07 v3.14 Key value format for package options (HO)
+ (ltxcmds.sty
+Package: ltxcmds 2020-05-10 v1.25 LaTeX kernel commands for general use (HO)
+) (kvsetkeys.sty
+Package: kvsetkeys 2019/12/15 v1.18 Key value parser (HO)
+))) (longtable.sty
+Package: longtable 2021-09-01 v4.17 Multi-page Table package (DPC)
+\LTleft=\skip52
+\LTright=\skip53
+\LTpre=\skip54
+\LTpost=\skip55
+\LTchunksize=\count294
+\LTcapwidth=\dimen160
+\LT@head=\box54
+\LT@firsthead=\box55
+\LT@foot=\box56
+\LT@lastfoot=\box57
+\LT@gbox=\box58
+\LT@cols=\count295
+\LT@rows=\count296
+\c@LT@tables=\count297
+\c@LT@chunks=\count298
+\LT@p@ftn=\toks24
+)
+(booktabs.sty
+Package: booktabs 2020/01/12 v1.61803398 Publication quality tables
+\heavyrulewidth=\dimen161
+\lightrulewidth=\dimen162
+\cmidrulewidth=\dimen163
+\belowrulesep=\dimen164
+\belowbottomsep=\dimen165
+\aboverulesep=\dimen166
+\abovetopsep=\dimen167
+\cmidrulesep=\dimen168
+\cmidrulekern=\dimen169
+\defaultaddspace=\dimen170
+\@cmidla=\count299
+\@cmidlb=\count300
+\@aboverulesep=\dimen171
+\@belowrulesep=\dimen172
+\@thisruleclass=\count301
+\@lastruleclass=\count302
+\@thisrulewidth=\dimen173
+) (array.sty
+Package: array 2021/10/04 v2.5f Tabular extension package (FMi)
+\col@sep=\dimen174
+\ar@mcellbox=\box59
+\extrarowheight=\dimen175
+\NC@list=\toks25
+\extratabsurround=\skip56
+\backup@length=\skip57
+\ar@cellbox=\box60
+) (caption.sty
+Package: caption 2022/03/01 v3.6b Customizing captions (AR)
+ (caption3.sty
+Package: caption3 2022/03/17 v2.3b caption3 kernel (AR)
+\caption@tempdima=\dimen176
+\captionmargin=\dimen177
+\caption@leftmargin=\dimen178
+\caption@rightmargin=\dimen179
+\caption@width=\dimen180
+\caption@indent=\dimen181
+\caption@parindent=\dimen182
+\caption@hangindent=\dimen183
+Package caption Info: Standard document class detected.
+)
+\c@caption@flags=\count303
+\c@continuedfloat=\count304
+Package caption Info: longtable package is loaded.
+ (ltcaption.sty
+Package: ltcaption 2021/01/08 v1.4c longtable captions (AR)
+))
+\c@none=\count305
+
+(calc.sty
+Package: calc 2017/05/25 v4.3 Infix arithmetic (KKT,FJ)
+\calc@Acount=\count306
+\calc@Bcount=\count307
+\calc@Adimen=\dimen184
+\calc@Bdimen=\dimen185
+\calc@Askip=\skip58
+\calc@Bskip=\skip59
+LaTeX Info: Redefining \setlength on input line 80.
+LaTeX Info: Redefining \addtolength on input line 81.
+\calc@Ccount=\count308
+\calc@Cskip=\skip60
+)
+\cslhangindent=\skip61
+\csllabelwidth=\skip62
+
+Package fontspec Info: DejaVu Serif scale = 0.8303729636271867.
+
+
+Package fontspec Info: Could not resolve font "DejaVu Serif/I" (it probably
+(fontspec)             doesn't exist).
+
+
+Package fontspec Info: DejaVu Serif scale = 0.8303729636271867.
+
+
+Package fontspec Info: DejaVu Serif/B scale = 0.8303729636271867.
+
+
+Package fontspec Info: DejaVu Serif/BI scale = 0.8303729636271867.
+
+
+Package fontspec Info: Font family 'DejaVuSerif(0)' created for font 'DejaVu
+(fontspec)             Serif' with options
+(fontspec)             [Ligatures=TeX,Scale=MatchLowercase,Ligatures=TeX,Scale=
+1].
+(fontspec)              
+(fontspec)              This font family consists of the following NFSS
+(fontspec)             series/shapes:
+(fontspec)              
+(fontspec)             - 'normal' (m/n) with NFSS spec.: <->s*[1]"DejaVu
+(fontspec)             Serif/OT:script=latn;language=dflt;mapping=tex-text;"
+(fontspec)             - 'small caps'  (m/sc) with NFSS spec.: 
+(fontspec)             - 'bold' (b/n) with NFSS spec.: <->s*[1]"DejaVu
+(fontspec)             Serif/B/OT:script=latn;language=dflt;mapping=tex-text;"
+(fontspec)             - 'bold small caps'  (b/sc) with NFSS spec.: 
+(fontspec)             - 'bold italic' (b/it) with NFSS spec.: <->s*[1]"DejaVu
+(fontspec)             Serif/BI/OT:script=latn;language=dflt;mapping=tex-text;"
+
+(fontspec)             - 'bold italic small caps'  (b/scit) with NFSS spec.: 
+
+LaTeX Font Info:    Font shape `TU/DejaVuSerif(0)/m/n' will be
+(Font)              scaled to size 10.95pt on input line 93.
+
+Package fontspec Info: DejaVu Serif scale = 0.9999973152632654.
+
+
+Package fontspec Info: Could not resolve font "DejaVu Serif/I" (it probably
+(fontspec)             doesn't exist).
+
+
+Package fontspec Info: DejaVu Serif scale = 0.9999973152632654.
+
+
+Package fontspec Info: DejaVu Serif/B scale = 0.9999973152632654.
+
+
+Package fontspec Info: DejaVu Serif/BI scale = 0.9999973152632654.
+
+
+Package fontspec Info: Font family 'DejaVuSerif(1)' created for font 'DejaVu
+(fontspec)             Serif' with options
+(fontspec)             [Ligatures=TeX,Scale=MatchLowercase].
+(fontspec)              
+(fontspec)              This font family consists of the following NFSS
+(fontspec)             series/shapes:
+(fontspec)              
+(fontspec)             - 'normal' (m/n) with NFSS spec.:
+(fontspec)             <->s*[0.9999973152632654]"DejaVu
+(fontspec)             Serif/OT:script=latn;language=dflt;mapping=tex-text;"
+(fontspec)             - 'small caps'  (m/sc) with NFSS spec.: 
+(fontspec)             - 'bold' (b/n) with NFSS spec.:
+(fontspec)             <->s*[0.9999973152632654]"DejaVu
+(fontspec)             Serif/B/OT:script=latn;language=dflt;mapping=tex-text;"
+(fontspec)             - 'bold small caps'  (b/sc) with NFSS spec.: 
+(fontspec)             - 'bold italic' (b/it) with NFSS spec.:
+(fontspec)             <->s*[0.9999973152632654]"DejaVu
+(fontspec)             Serif/BI/OT:script=latn;language=dflt;mapping=tex-text;"
+
+(fontspec)             - 'bold italic small caps'  (b/scit) with NFSS spec.: 
+
+LaTeX Font Info:    Overwriting math alphabet `\mathrm' in version `normal'
+(Font)                  OT1/lmr/m/n --> TU/DejaVuSerif(1)/m/n on input line 93.
+
+LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `normal'
+(Font)                  OT1/lmr/m/it --> TU/DejaVuSerif(1)/m/it on input line 9
+3.
+LaTeX Font Info:    Overwriting math alphabet `\mathbf' in version `normal'
+(Font)                  OT1/lmr/bx/n --> TU/DejaVuSerif(1)/b/n on input line 93
+.
+
+Package fontspec Info: DejaVu Sans scale = 0.9491042148151736.
+
+
+Package fontspec Info: Could not resolve font "DejaVu Sans/I" (it probably
+(fontspec)             doesn't exist).
+
+
+Package fontspec Info: DejaVu Sans scale = 0.9491042148151736.
+
+
+Package fontspec Info: DejaVu Sans/B scale = 0.9491042148151736.
+
+
+Package fontspec Info: DejaVu Sans/BI scale = 0.9491042148151736.
+
+
+Package fontspec Info: Font family 'DejaVuSans(0)' created for font 'DejaVu
+(fontspec)             Sans' with options
+(fontspec)             [Ligatures=TeX,Scale=MatchLowercase,Ligatures=TeX].
+(fontspec)              
+(fontspec)              This font family consists of the following NFSS
+(fontspec)             series/shapes:
+(fontspec)              
+(fontspec)             - 'normal' (m/n) with NFSS spec.:
+(fontspec)             <->s*[0.9491042148151736]"DejaVu
+(fontspec)             Sans/OT:script=latn;language=dflt;mapping=tex-text;"
+(fontspec)             - 'small caps'  (m/sc) with NFSS spec.: 
+(fontspec)             - 'bold' (b/n) with NFSS spec.:
+(fontspec)             <->s*[0.9491042148151736]"DejaVu
+(fontspec)             Sans/B/OT:script=latn;language=dflt;mapping=tex-text;"
+(fontspec)             - 'bold small caps'  (b/sc) with NFSS spec.: 
+(fontspec)             - 'bold italic' (b/it) with NFSS spec.:
+(fontspec)             <->s*[0.9491042148151736]"DejaVu
+(fontspec)             Sans/BI/OT:script=latn;language=dflt;mapping=tex-text;"
+(fontspec)             - 'bold italic small caps'  (b/scit) with NFSS spec.: 
+
+
+Package fontspec Info: DejaVu Sans scale = 0.9491042148151736.
+
+
+Package fontspec Info: Could not resolve font "DejaVu Sans/I" (it probably
+(fontspec)             doesn't exist).
+
+
+Package fontspec Info: DejaVu Sans scale = 0.9491042148151736.
+
+
+Package fontspec Info: DejaVu Sans/B scale = 0.9491042148151736.
+
+
+Package fontspec Info: DejaVu Sans/BI scale = 0.9491042148151736.
+
+
+Package fontspec Info: Font family 'DejaVuSans(1)' created for font 'DejaVu
+(fontspec)             Sans' with options
+(fontspec)             [Ligatures=TeX,Scale=MatchLowercase].
+(fontspec)              
+(fontspec)              This font family consists of the following NFSS
+(fontspec)             series/shapes:
+(fontspec)              
+(fontspec)             - 'normal' (m/n) with NFSS spec.:
+(fontspec)             <->s*[0.9491042148151736]"DejaVu
+(fontspec)             Sans/OT:script=latn;language=dflt;mapping=tex-text;"
+(fontspec)             - 'small caps'  (m/sc) with NFSS spec.: 
+(fontspec)             - 'bold' (b/n) with NFSS spec.:
+(fontspec)             <->s*[0.9491042148151736]"DejaVu
+(fontspec)             Sans/B/OT:script=latn;language=dflt;mapping=tex-text;"
+(fontspec)             - 'bold small caps'  (b/sc) with NFSS spec.: 
+(fontspec)             - 'bold italic' (b/it) with NFSS spec.:
+(fontspec)             <->s*[0.9491042148151736]"DejaVu
+(fontspec)             Sans/BI/OT:script=latn;language=dflt;mapping=tex-text;"
+(fontspec)             - 'bold italic small caps'  (b/scit) with NFSS spec.: 
+
+LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `normal'
+(Font)                  OT1/lmss/m/n --> TU/DejaVuSans(1)/m/n on input line 94.
+
+LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `bold'
+(Font)                  OT1/lmss/bx/n --> TU/DejaVuSans(1)/b/n on input line 94
+.
+
+Package fontspec Info: DejaVu Sans Mono scale = 0.9491042148151736.
+
+
+Package fontspec Info: DejaVu Sans Mono scale = 0.9491042148151736.
+
+
+Package fontspec Info: DejaVu Sans Mono/B scale = 0.9491042148151736.
+
+
+Package fontspec Info: DejaVu Sans Mono/I scale = 0.9491042148151736.
+
+
+Package fontspec Info: DejaVu Sans Mono/BI scale = 0.9491042148151736.
+
+
+Package fontspec Info: Font family 'DejaVuSansMono(0)' created for font
+(fontspec)             'DejaVu Sans Mono' with options
+(fontspec)             [Ligatures=TeX,Scale=MatchLowercase,WordSpace={1,0,0},Hy
+phenChar=None,PunctuationSpace=WordSpace,Scale=0.92].
+(fontspec)              
+(fontspec)              This font family consists of the following NFSS
+(fontspec)             series/shapes:
+(fontspec)              
+(fontspec)             - 'normal' (m/n) with NFSS spec.: <->s*[0.92]"DejaVu
+(fontspec)             Sans
+(fontspec)             Mono/OT:script=latn;language=dflt;mapping=tex-text;"
+(fontspec)             - 'small caps'  (m/sc) with NFSS spec.: 
+(fontspec)             and font adjustment code:
+(fontspec)             \fontdimen 2\font =1\fontdimen 2\font \fontdimen 3\font
+(fontspec)             =0\fontdimen 3\font \fontdimen 4\font =0\fontdimen
+(fontspec)             4\font \fontdimen 7\font =0\fontdimen 2\font
+(fontspec)             \tex_hyphenchar:D \font =-1\scan_stop: 
+(fontspec)             - 'bold' (b/n) with NFSS spec.: <->s*[0.92]"DejaVu Sans
+(fontspec)             Mono/B/OT:script=latn;language=dflt;mapping=tex-text;"
+(fontspec)             - 'bold small caps'  (b/sc) with NFSS spec.: 
+(fontspec)             and font adjustment code:
+(fontspec)             \fontdimen 2\font =1\fontdimen 2\font \fontdimen 3\font
+(fontspec)             =0\fontdimen 3\font \fontdimen 4\font =0\fontdimen
+(fontspec)             4\font \fontdimen 7\font =0\fontdimen 2\font
+(fontspec)             \tex_hyphenchar:D \font =-1\scan_stop: 
+(fontspec)             - 'italic' (m/it) with NFSS spec.: <->s*[0.92]"DejaVu
+(fontspec)             Sans
+(fontspec)             Mono/I/OT:script=latn;language=dflt;mapping=tex-text;"
+(fontspec)             - 'italic small caps'  (m/scit) with NFSS spec.: 
+(fontspec)             and font adjustment code:
+(fontspec)             \fontdimen 2\font =1\fontdimen 2\font \fontdimen 3\font
+(fontspec)             =0\fontdimen 3\font \fontdimen 4\font =0\fontdimen
+(fontspec)             4\font \fontdimen 7\font =0\fontdimen 2\font
+(fontspec)             \tex_hyphenchar:D \font =-1\scan_stop: 
+(fontspec)             - 'bold italic' (b/it) with NFSS spec.:
+(fontspec)             <->s*[0.92]"DejaVu Sans
+(fontspec)             Mono/BI/OT:script=latn;language=dflt;mapping=tex-text;"
+(fontspec)             - 'bold italic small caps'  (b/scit) with NFSS spec.: 
+(fontspec)             and font adjustment code:
+(fontspec)             \fontdimen 2\font =1\fontdimen 2\font \fontdimen 3\font
+(fontspec)             =0\fontdimen 3\font \fontdimen 4\font =0\fontdimen
+(fontspec)             4\font \fontdimen 7\font =0\fontdimen 2\font
+(fontspec)             \tex_hyphenchar:D \font =-1\scan_stop: 
+
+
+Package fontspec Info: DejaVu Sans Mono scale = 0.9491042148151736.
+
+
+Package fontspec Info: DejaVu Sans Mono scale = 0.9491042148151736.
+
+
+Package fontspec Info: DejaVu Sans Mono/B scale = 0.9491042148151736.
+
+
+Package fontspec Info: DejaVu Sans Mono/I scale = 0.9491042148151736.
+
+
+Package fontspec Info: DejaVu Sans Mono/BI scale = 0.9491042148151736.
+
+
+Package fontspec Info: Font family 'DejaVuSansMono(1)' created for font
+(fontspec)             'DejaVu Sans Mono' with options
+(fontspec)             [Ligatures=TeX,Scale=MatchLowercase,Scale=0.92].
+(fontspec)              
+(fontspec)              This font family consists of the following NFSS
+(fontspec)             series/shapes:
+(fontspec)              
+(fontspec)             - 'normal' (m/n) with NFSS spec.: <->s*[0.92]"DejaVu
+(fontspec)             Sans
+(fontspec)             Mono/OT:script=latn;language=dflt;mapping=tex-text;"
+(fontspec)             - 'small caps'  (m/sc) with NFSS spec.: 
+(fontspec)             - 'bold' (b/n) with NFSS spec.: <->s*[0.92]"DejaVu Sans
+(fontspec)             Mono/B/OT:script=latn;language=dflt;mapping=tex-text;"
+(fontspec)             - 'bold small caps'  (b/sc) with NFSS spec.: 
+(fontspec)             - 'italic' (m/it) with NFSS spec.: <->s*[0.92]"DejaVu
+(fontspec)             Sans
+(fontspec)             Mono/I/OT:script=latn;language=dflt;mapping=tex-text;"
+(fontspec)             - 'italic small caps'  (m/scit) with NFSS spec.: 
+(fontspec)             - 'bold italic' (b/it) with NFSS spec.:
+(fontspec)             <->s*[0.92]"DejaVu Sans
+(fontspec)             Mono/BI/OT:script=latn;language=dflt;mapping=tex-text;"
+(fontspec)             - 'bold italic small caps'  (b/scit) with NFSS spec.: 
+
+LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `normal'
+(Font)                  OT1/lmtt/m/n --> TU/DejaVuSansMono(1)/m/n on input line
+ 94.
+LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `bold'
+(Font)                  OT1/lmtt/m/n --> TU/DejaVuSansMono(1)/b/n on input line
+ 94.
+ (multirow.sty
+Package: multirow 2021/03/15 v2.8 Span multiple rows of a table
+\multirow@colwidth=\skip63
+\multirow@cntb=\count309
+\multirow@dima=\skip64
+\bigstrutjot=\dimen186
+) (float.sty
+Package: float 2001/11/08 v1.3d Float enhancements (AL)
+\c@float@type=\count310
+\float@exts=\toks26
+\float@box=\box61
+\@float@everytoks=\toks27
+\@floatcapt=\box62
+) (newunicodechar.sty
+Package: newunicodechar 2018/04/08 v1.2 Defining Unicode characters
+) (xurl.sty
+Package: xurl 2022/01/09 v 0.10 modify URL breaks
+ (url.sty
+\Urlmuskip=\muskip18
+Package: url 2013/09/16  ver 3.4  Verb mode for urls, etc.
+)) (fancyhdr.sty
+Package: fancyhdr 2021/01/28 v4.0.1 Extensive control of page headers and foote
+rs
+\f@nch@headwidth=\skip65
+\f@nch@O@elh=\skip66
+\f@nch@O@erh=\skip67
+\f@nch@O@olh=\skip68
+\f@nch@O@orh=\skip69
+\f@nch@O@elf=\skip70
+\f@nch@O@erf=\skip71
+\f@nch@O@olf=\skip72
+\f@nch@O@orf=\skip73
+) (enumitem.sty
+Package: enumitem 2019/06/20 v3.9 Customized lists
+\labelindent=\skip74
+\enit@outerparindent=\dimen187
+\enit@toks=\toks28
+\enit@inbox=\box63
+\enit@count@id=\count311
+\enitdp@description=\count312
+) (bookmark.sty
+Package: bookmark 2020-11-06 v1.29 PDF bookmarks (HO)
+ (hyperref.sty
+Package: hyperref 2022-02-21 v7.00n Hypertext links for LaTeX
+ (pdftexcmds.sty
+Package: pdftexcmds 2020-06-27 v0.33 Utility functions of pdfTeX for LuaTeX (HO
+)
+
+(infwarerr.sty
+Package: infwarerr 2019/12/03 v1.5 Providing info/warning/error messages (HO)
+)
+Package pdftexcmds Info: \pdf@primitive is available.
+Package pdftexcmds Info: \pdf@ifprimitive is available.
+Package pdftexcmds Info: \pdfdraftmode not found.
+) (kvdefinekeys.sty
+Package: kvdefinekeys 2019-12-19 v1.6 Define keys (HO)
+) (pdfescape.sty
+Package: pdfescape 2019/12/09 v1.15 Implements pdfTeX's escape features (HO)
+) (hycolor.sty
+Package: hycolor 2020-01-27 v1.10 Color options for hyperref/bookmark (HO)
+)
+(letltxmacro.sty
+Package: letltxmacro 2019/12/03 v1.6 Let assignment for LaTeX macros (HO)
+) (auxhook.sty
+Package: auxhook 2019-12-17 v1.6 Hooks for auxiliary files (HO)
+)
+\@linkdim=\dimen188
+\Hy@linkcounter=\count313
+\Hy@pagecounter=\count314
+ (pd1enc.def
+File: pd1enc.def 2022-02-21 v7.00n Hyperref: PDFDocEncoding definition (HO)
+) (intcalc.sty
+Package: intcalc 2019/12/15 v1.3 Expandable calculations with integers (HO)
+) (etexcmds.sty
+Package: etexcmds 2019/12/15 v1.7 Avoid name clashes with e-TeX commands (HO)
+)
+\Hy@SavedSpaceFactor=\count315
+
+(puenc.def
+File: puenc.def 2022-02-21 v7.00n Hyperref: PDF Unicode definition (HO)
+)
+Package hyperref Info: Option `unicode' set `true' on input line 4018.
+Package hyperref Info: Hyper figures OFF on input line 4137.
+Package hyperref Info: Link nesting OFF on input line 4142.
+Package hyperref Info: Hyper index ON on input line 4145.
+Package hyperref Info: Plain pages OFF on input line 4152.
+Package hyperref Info: Backreferencing OFF on input line 4157.
+Package hyperref Info: Implicit mode ON; LaTeX internals redefined.
+Package hyperref Info: Bookmarks ON on input line 4390.
+\c@Hy@tempcnt=\count316
+LaTeX Info: Redefining \url on input line 4749.
+\XeTeXLinkMargin=\dimen189
+ (bitset.sty
+Package: bitset 2019/12/09 v1.3 Handle bit-vector datatype (HO)
+ (bigintcalc.sty
+Package: bigintcalc 2019/12/15 v1.5 Expandable calculations on big integers (HO
+)
+))
+\Fld@menulength=\count317
+\Field@Width=\dimen190
+\Fld@charsize=\dimen191
+Package hyperref Info: Hyper figures OFF on input line 6027.
+Package hyperref Info: Link nesting OFF on input line 6032.
+Package hyperref Info: Hyper index ON on input line 6035.
+Package hyperref Info: backreferencing OFF on input line 6042.
+Package hyperref Info: Link coloring OFF on input line 6047.
+Package hyperref Info: Link coloring with OCG OFF on input line 6052.
+Package hyperref Info: PDF/A mode OFF on input line 6057.
+LaTeX Info: Redefining \ref on input line 6097.
+LaTeX Info: Redefining \pageref on input line 6101.
+ (atbegshi-ltx.sty
+Package: atbegshi-ltx 2021/01/10 v1.0c Emulation of the original atbegshi
+package with kernel methods
+)
+\Hy@abspage=\count318
+\c@Item=\count319
+\c@Hfootnote=\count320
+)
+Package hyperref Info: Driver (autodetected): hxetex.
+ (hxetex.def
+File: hxetex.def 2022-02-21 v7.00n Hyperref driver for XeTeX
+
+(stringenc.sty
+Package: stringenc 2019/11/29 v1.12 Convert strings between diff. encodings (HO
+)
+)
+\pdfm@box=\box64
+\c@Hy@AnnotLevel=\count321
+\HyField@AnnotCount=\count322
+\Fld@listcount=\count323
+\c@bookmark@seq@number=\count324
+ (rerunfilecheck.sty
+Package: rerunfilecheck 2019/12/05 v1.9 Rerun checks for auxiliary files (HO)
+ (atveryend-ltx.sty
+Package: atveryend-ltx 2020/08/19 v1.0a Emulation of the original atveryend pac
+kage
+with kernel methods
+) (uniquecounter.sty
+Package: uniquecounter 2019/12/15 v1.4 Provide unlimited unique counter (HO)
+)
+Package uniquecounter Info: New unique counter `rerunfilecheck' on input line 2
+86.
+)
+\Hy@SectionHShift=\skip75
+)
+(bkm-dvipdfm.def
+File: bkm-dvipdfm.def 2020-11-06 v1.29 bookmark driver for dvipdfm (HO)
+\BKM@id=\count325
+)) (PAPER.aux)
+\openout1 = `PAPER.aux'.
+
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 151.
+LaTeX Font Info:    ... okay on input line 151.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 151.
+LaTeX Font Info:    ... okay on input line 151.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 151.
+LaTeX Font Info:    ... okay on input line 151.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 151.
+LaTeX Font Info:    ... okay on input line 151.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 151.
+LaTeX Font Info:    ... okay on input line 151.
+LaTeX Font Info:    Checking defaults for TU/lmr/m/n on input line 151.
+LaTeX Font Info:    ... okay on input line 151.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 151.
+LaTeX Font Info:    ... okay on input line 151.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 151.
+LaTeX Font Info:    ... okay on input line 151.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 151.
+LaTeX Font Info:    ... okay on input line 151.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 151.
+LaTeX Font Info:    ... okay on input line 151.
+
+*geometry* driver: auto-detecting
+*geometry* detected driver: xetex
+*geometry* verbose mode - [ preamble ] result:
+* driver: xetex
+* paper: <default>
+* layout: <same size as paper>
+* layoutoffset:(h,v)=(0.0pt,0.0pt)
+* modes: 
+* h-part:(L,W,R)=(72.26999pt, 469.75502pt, 72.26999pt)
+* v-part:(T,H,B)=(72.26999pt, 650.43001pt, 72.26999pt)
+* \paperwidth=614.295pt
+* \paperheight=794.96999pt
+* \textwidth=469.75502pt
+* \textheight=650.43001pt
+* \oddsidemargin=0.0pt
+* \evensidemargin=0.0pt
+* \topmargin=-37.0pt
+* \headheight=12.0pt
+* \headsep=25.0pt
+* \topskip=11.0pt
+* \footskip=30.0pt
+* \marginparwidth=59.0pt
+* \marginparsep=10.0pt
+* \columnsep=10.0pt
+* \skip\footins=10.0pt plus 4.0pt minus 2.0pt
+* \hoffset=0.0pt
+* \voffset=0.0pt
+* \mag=1000
+* \@twocolumnfalse
+* \@twosidefalse
+* \@mparswitchfalse
+* \@reversemarginfalse
+* (1in=72.27pt=25.4mm, 1cm=28.453pt)
+
+
+Package fontspec Info: latinmodern-math scale = 1.204271003410983.
+
+
+Package fontspec Info: latinmodern-math scale = 1.204271003410983.
+
+
+Package fontspec Info: latinmodern-math scale = 1.204271003410983.
+
+
+Package fontspec Info: Font family 'latinmodern-math.otf(0)' created for font
+(fontspec)             'latinmodern-math.otf' with options
+(fontspec)             [Ligatures=TeX,Scale=MatchLowercase,BoldItalicFont={},It
+alicFont={},SmallCapsFont={},Script=Math,BoldFont={latinmodern-math.otf}].
+(fontspec)              
+(fontspec)              This font family consists of the following NFSS
+(fontspec)             series/shapes:
+(fontspec)              
+(fontspec)             - 'normal' (m/n) with NFSS spec.:
+(fontspec)             <->s*[1.204271003410983]"[latinmodern-math.otf]/OT:scrip
+t=math;language=dflt;mapping=tex-text;"
+(fontspec)             - 'small caps'  (m/sc) with NFSS spec.: 
+(fontspec)             - 'bold' (b/n) with NFSS spec.:
+(fontspec)             <->s*[1.204271003410983]"[latinmodern-math.otf]/OT:scrip
+t=math;language=dflt;mapping=tex-text;"
+(fontspec)             - 'bold small caps'  (b/sc) with NFSS spec.: 
+
+LaTeX Font Info:    Font shape `TU/latinmodern-math.otf(0)/m/n' will be
+(Font)              scaled to size 13.18674pt on input line 151.
+
+Package fontspec Info: latinmodern-math scale = 1.204271003410983.
+
+
+Package fontspec Info: latinmodern-math scale = 1.204271003410983.
+
+
+Package fontspec Info: latinmodern-math scale = 1.204271003410983.
+
+
+Package fontspec Info: latinmodern-math scale = 1.204271003410983.
+
+
+Package fontspec Info: latinmodern-math scale = 1.204271003410983.
+
+
+Package fontspec Info: Font family 'latinmodern-math.otf(1)' created for font
+(fontspec)             'latinmodern-math.otf' with options
+(fontspec)             [Ligatures=TeX,Scale=MatchLowercase,BoldItalicFont={},It
+alicFont={},SmallCapsFont={},Script=Math,SizeFeatures={{Size=9.3075-},{Size=6.5
+7-9.3075,Font=latinmodern-math.otf,Style=MathScript},{Size=-6.57,Font=latinmode
+rn-math.otf,Style=MathScriptScript}},BoldFont={latinmodern-math.otf}].
+(fontspec)              
+(fontspec)              This font family consists of the following NFSS
+(fontspec)             series/shapes:
+(fontspec)              
+(fontspec)             - 'normal' (m/n) with NFSS spec.:
+(fontspec)             <9.3075->s*[1.204271003410983]"[latinmodern-math.otf]/OT
+:script=math;language=dflt;mapping=tex-text;"<6.57-9.3075>s*[1.204271003410983]
+"[latinmodern-math.otf]/OT:script=math;language=dflt;+ssty=0;mapping=tex-text;"
+<-6.57>s*[1.204271003410983]"[latinmodern-math.otf]/OT:script=math;language=dfl
+t;+ssty=1;mapping=tex-text;"
+(fontspec)             - 'small caps'  (m/sc) with NFSS spec.: 
+(fontspec)             - 'bold' (b/n) with NFSS spec.:
+(fontspec)             <->s*[1.204271003410983]"[latinmodern-math.otf]/OT:scrip
+t=math;language=dflt;mapping=tex-text;"
+(fontspec)             - 'bold small caps'  (b/sc) with NFSS spec.: 
+
+LaTeX Font Info:    Font shape `TU/latinmodern-math.otf(1)/m/n' will be
+(Font)              scaled to size 13.18674pt on input line 151.
+LaTeX Font Info:    Encoding `OT1' has changed to `TU' for symbol font
+(Font)              `operators' in the math version `normal' on input line 151.
+
+LaTeX Font Info:    Overwriting symbol font `operators' in version `normal'
+(Font)                  OT1/lmr/m/n --> TU/latinmodern-math.otf(1)/m/n on input
+ line 151.
+LaTeX Font Info:    Encoding `OT1' has changed to `TU' for symbol font
+(Font)              `operators' in the math version `bold' on input line 151.
+LaTeX Font Info:    Overwriting symbol font `operators' in version `bold'
+(Font)                  OT1/lmr/bx/n --> TU/latinmodern-math.otf(1)/b/n on inpu
+t line 151.
+
+Package fontspec Info: latinmodern-math scale = 1.204271003410983.
+
+
+Package fontspec Info: latinmodern-math scale = 1.204391430511324.
+
+
+Package fontspec Info: latinmodern-math scale = 1.204271003410983.
+
+
+Package fontspec Info: latinmodern-math scale = 1.204391430511324.
+
+
+Package fontspec Info: latinmodern-math scale = 1.204271003410983.
+
+
+Package fontspec Info: latinmodern-math scale = 1.204391430511324.
+
+
+Package fontspec Info: latinmodern-math scale = 1.204271003410983.
+
+
+Package fontspec Info: latinmodern-math scale = 1.204391430511324.
+
+
+Package fontspec Info: latinmodern-math scale = 1.204271003410983.
+
+
+Package fontspec Info: latinmodern-math scale = 1.204391430511324.
+
+
+Package fontspec Info: Font family 'latinmodern-math.otf(2)' created for font
+(fontspec)             'latinmodern-math.otf' with options
+(fontspec)             [Ligatures=TeX,Scale=MatchLowercase,BoldItalicFont={},It
+alicFont={},SmallCapsFont={},Script=Math,SizeFeatures={{Size=9.3075-},{Size=6.5
+7-9.3075,Font=latinmodern-math.otf,Style=MathScript},{Size=-6.57,Font=latinmode
+rn-math.otf,Style=MathScriptScript}},BoldFont={latinmodern-math.otf},ScaleAgain
+=1.0001,FontAdjustment={\fontdimen
+(fontspec)             8\font =8.92741pt\relax \fontdimen 9\font
+(fontspec)             =5.19557pt\relax \fontdimen 10\font =5.8549pt\relax
+(fontspec)             \fontdimen 11\font =9.0461pt\relax \fontdimen 12\font
+(fontspec)             =4.54942pt\relax \fontdimen 13\font =4.78679pt\relax
+(fontspec)             \fontdimen 14\font =4.78679pt\relax \fontdimen 15\font
+(fontspec)             =3.81097pt\relax \fontdimen 16\font =3.25713pt\relax
+(fontspec)             \fontdimen 17\font =3.25713pt\relax \fontdimen 18\font
+(fontspec)             =3.29669pt\relax \fontdimen 19\font =2.63734pt\relax
+(fontspec)             \fontdimen 22\font =3.29669pt\relax \fontdimen 20\font
+(fontspec)             =0pt\relax \fontdimen 21\font =0pt\relax }].
+(fontspec)              
+(fontspec)              This font family consists of the following NFSS
+(fontspec)             series/shapes:
+(fontspec)              
+(fontspec)             - 'normal' (m/n) with NFSS spec.:
+(fontspec)             <9.3075->s*[1.204391430511324]"[latinmodern-math.otf]/OT
+:script=math;language=dflt;mapping=tex-text;"<6.57-9.3075>s*[1.204391430511324]
+"[latinmodern-math.otf]/OT:script=math;language=dflt;+ssty=0;mapping=tex-text;"
+<-6.57>s*[1.204391430511324]"[latinmodern-math.otf]/OT:script=math;language=dfl
+t;+ssty=1;mapping=tex-text;"
+(fontspec)             - 'small caps'  (m/sc) with NFSS spec.: 
+(fontspec)             and font adjustment code:
+(fontspec)             \fontdimen 8\font =8.92741pt\relax \fontdimen 9\font
+(fontspec)             =5.19557pt\relax \fontdimen 10\font =5.8549pt\relax
+(fontspec)             \fontdimen 11\font =9.0461pt\relax \fontdimen 12\font
+(fontspec)             =4.54942pt\relax \fontdimen 13\font =4.78679pt\relax
+(fontspec)             \fontdimen 14\font =4.78679pt\relax \fontdimen 15\font
+(fontspec)             =3.81097pt\relax \fontdimen 16\font =3.25713pt\relax
+(fontspec)             \fontdimen 17\font =3.25713pt\relax \fontdimen 18\font
+(fontspec)             =3.29669pt\relax \fontdimen 19\font =2.63734pt\relax
+(fontspec)             \fontdimen 22\font =3.29669pt\relax \fontdimen 20\font
+(fontspec)             =0pt\relax \fontdimen 21\font =0pt\relax 
+(fontspec)             - 'bold' (b/n) with NFSS spec.:
+(fontspec)             <->s*[1.204391430511324]"[latinmodern-math.otf]/OT:scrip
+t=math;language=dflt;mapping=tex-text;"
+(fontspec)             - 'bold small caps'  (b/sc) with NFSS spec.: 
+(fontspec)             and font adjustment code:
+(fontspec)             \fontdimen 8\font =8.92741pt\relax \fontdimen 9\font
+(fontspec)             =5.19557pt\relax \fontdimen 10\font =5.8549pt\relax
+(fontspec)             \fontdimen 11\font =9.0461pt\relax \fontdimen 12\font
+(fontspec)             =4.54942pt\relax \fontdimen 13\font =4.78679pt\relax
+(fontspec)             \fontdimen 14\font =4.78679pt\relax \fontdimen 15\font
+(fontspec)             =3.81097pt\relax \fontdimen 16\font =3.25713pt\relax
+(fontspec)             \fontdimen 17\font =3.25713pt\relax \fontdimen 18\font
+(fontspec)             =3.29669pt\relax \fontdimen 19\font =2.63734pt\relax
+(fontspec)             \fontdimen 22\font =3.29669pt\relax \fontdimen 20\font
+(fontspec)             =0pt\relax \fontdimen 21\font =0pt\relax 
+
+LaTeX Font Info:    Encoding `OMS' has changed to `TU' for symbol font
+(Font)              `symbols' in the math version `normal' on input line 151.
+LaTeX Font Info:    Overwriting symbol font `symbols' in version `normal'
+(Font)                  OMS/lmsy/m/n --> TU/latinmodern-math.otf(2)/m/n on inpu
+t line 151.
+LaTeX Font Info:    Encoding `OMS' has changed to `TU' for symbol font
+(Font)              `symbols' in the math version `bold' on input line 151.
+LaTeX Font Info:    Overwriting symbol font `symbols' in version `bold'
+(Font)                  OMS/lmsy/b/n --> TU/latinmodern-math.otf(2)/b/n on inpu
+t line 151.
+
+Package fontspec Info: latinmodern-math scale = 1.204271003410983.
+
+
+Package fontspec Info: latinmodern-math scale = 1.204150576310642.
+
+
+Package fontspec Info: latinmodern-math scale = 1.204271003410983.
+
+
+Package fontspec Info: latinmodern-math scale = 1.204150576310642.
+
+
+Package fontspec Info: latinmodern-math scale = 1.204271003410983.
+
+
+Package fontspec Info: latinmodern-math scale = 1.204150576310642.
+
+
+Package fontspec Info: latinmodern-math scale = 1.204271003410983.
+
+
+Package fontspec Info: latinmodern-math scale = 1.204150576310642.
+
+
+Package fontspec Info: latinmodern-math scale = 1.204271003410983.
+
+
+Package fontspec Info: latinmodern-math scale = 1.204150576310642.
+
+
+Package fontspec Info: Font family 'latinmodern-math.otf(3)' created for font
+(fontspec)             'latinmodern-math.otf' with options
+(fontspec)             [Ligatures=TeX,Scale=MatchLowercase,BoldItalicFont={},It
+alicFont={},SmallCapsFont={},Script=Math,SizeFeatures={{Size=9.3075-},{Size=6.5
+7-9.3075,Font=latinmodern-math.otf,Style=MathScript},{Size=-6.57,Font=latinmode
+rn-math.otf,Style=MathScriptScript}},BoldFont={latinmodern-math.otf},ScaleAgain
+=0.9999,FontAdjustment={\fontdimen
+(fontspec)             8\font =0.52747pt\relax \fontdimen 9\font
+(fontspec)             =2.63734pt\relax \fontdimen 10\font =2.20218pt\relax
+(fontspec)             \fontdimen 11\font =1.46373pt\relax \fontdimen 12\font
+(fontspec)             =7.91205pt\relax \fontdimen 13\font =0pt\relax }].
+(fontspec)              
+(fontspec)              This font family consists of the following NFSS
+(fontspec)             series/shapes:
+(fontspec)              
+(fontspec)             - 'normal' (m/n) with NFSS spec.:
+(fontspec)             <9.3075->s*[1.204150576310642]"[latinmodern-math.otf]/OT
+:script=math;language=dflt;mapping=tex-text;"<6.57-9.3075>s*[1.204150576310642]
+"[latinmodern-math.otf]/OT:script=math;language=dflt;+ssty=0;mapping=tex-text;"
+<-6.57>s*[1.204150576310642]"[latinmodern-math.otf]/OT:script=math;language=dfl
+t;+ssty=1;mapping=tex-text;"
+(fontspec)             - 'small caps'  (m/sc) with NFSS spec.: 
+(fontspec)             and font adjustment code:
+(fontspec)             \fontdimen 8\font =0.52747pt\relax \fontdimen 9\font
+(fontspec)             =2.63734pt\relax \fontdimen 10\font =2.20218pt\relax
+(fontspec)             \fontdimen 11\font =1.46373pt\relax \fontdimen 12\font
+(fontspec)             =7.91205pt\relax \fontdimen 13\font =0pt\relax 
+(fontspec)             - 'bold' (b/n) with NFSS spec.:
+(fontspec)             <->s*[1.204150576310642]"[latinmodern-math.otf]/OT:scrip
+t=math;language=dflt;mapping=tex-text;"
+(fontspec)             - 'bold small caps'  (b/sc) with NFSS spec.: 
+(fontspec)             and font adjustment code:
+(fontspec)             \fontdimen 8\font =0.52747pt\relax \fontdimen 9\font
+(fontspec)             =2.63734pt\relax \fontdimen 10\font =2.20218pt\relax
+(fontspec)             \fontdimen 11\font =1.46373pt\relax \fontdimen 12\font
+(fontspec)             =7.91205pt\relax \fontdimen 13\font =0pt\relax 
+
+LaTeX Font Info:    Encoding `OMX' has changed to `TU' for symbol font
+(Font)              `largesymbols' in the math version `normal' on input line 1
+51.
+LaTeX Font Info:    Overwriting symbol font `largesymbols' in version `normal'
+(Font)                  OMX/lmex/m/n --> TU/latinmodern-math.otf(3)/m/n on inpu
+t line 151.
+LaTeX Font Info:    Encoding `OMX' has changed to `TU' for symbol font
+(Font)              `largesymbols' in the math version `bold' on input line 151
+.
+LaTeX Font Info:    Overwriting symbol font `largesymbols' in version `bold'
+(Font)                  OMX/lmex/m/n --> TU/latinmodern-math.otf(3)/b/n on inpu
+t line 151.
+LaTeX Info: Redefining \microtypecontext on input line 151.
+Package microtype Info: Applying patch `item' on input line 151.
+Package microtype Info: Applying patch `toc' on input line 151.
+Package microtype Info: Applying patch `eqnum' on input line 151.
+Package microtype Info: Applying patch `footnote' on input line 151.
+Package microtype Info: Character protrusion enabled (level 2).
+Package microtype Info: Using protrusion set `basicmath'.
+Package microtype Info: No adjustment of tracking.
+Package microtype Info: No adjustment of spacing.
+Package microtype Info: No adjustment of kerning.
+Package microtype Info: Loading generic protrusion settings for font family
+(microtype)             `DejaVuSerif' (encoding: TU).
+(microtype)             For optimal results, create family-specific settings.
+(microtype)             See the microtype manual for details.
+Package caption Info: Begin \AtBeginDocument code.
+Package caption Info: float package is loaded.
+Package caption Info: hyperref package is loaded.
+Package caption Info: End \AtBeginDocument code.
+Package hyperref Info: Link coloring OFF on input line 151.
+(nameref.sty
+Package: nameref 2021-04-02 v2.47 Cross-referencing by name of section
+ (refcount.sty
+Package: refcount 2019/12/15 v3.6 Data extraction from label references (HO)
+) (gettitlestring.sty
+Package: gettitlestring 2019/12/15 v1.6 Cleanup title references (HO)
+)
+\c@section@level=\count326
+)
+LaTeX Info: Redefining \ref on input line 151.
+LaTeX Info: Redefining \pageref on input line 151.
+LaTeX Info: Redefining \nameref on input line 151.
+LaTeX Font Info:    Font shape `TU/DejaVuSerif(0)/m/n' will be
+(Font)              scaled to size 17.28pt on input line 153.
+LaTeX Font Info:    Font shape `TU/DejaVuSerif(0)/m/n' will be
+(Font)              scaled to size 12.0pt on input line 153.
+LaTeX Font Info:    Font shape `TU/DejaVuSerif(0)/m/n' will be
+(Font)              scaled to size 10.0pt on input line 153.
+LaTeX Font Info:    Font shape `TU/latinmodern-math.otf(1)/m/n' will be
+(Font)              scaled to size 12.0427pt on input line 153.
+LaTeX Font Info:    Font shape `TU/latinmodern-math.otf(1)/m/n' will be
+(Font)              scaled to size 8.42989pt on input line 153.
+LaTeX Font Info:    Font shape `TU/latinmodern-math.otf(1)/m/n' will be
+(Font)              scaled to size 6.02135pt on input line 153.
+LaTeX Font Info:    Trying to load font information for OML+lmm on input line 1
+53.
+ (omllmm.fd
+File: omllmm.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
+)
+LaTeX Font Info:    Font shape `TU/latinmodern-math.otf(2)/m/n' will be
+(Font)              scaled to size 12.04391pt on input line 153.
+LaTeX Font Info:    Font shape `TU/latinmodern-math.otf(2)/m/n' will be
+(Font)              scaled to size 8.43074pt on input line 153.
+LaTeX Font Info:    Font shape `TU/latinmodern-math.otf(2)/m/n' will be
+(Font)              scaled to size 6.02196pt on input line 153.
+LaTeX Font Info:    Font shape `TU/latinmodern-math.otf(3)/m/n' will be
+(Font)              scaled to size 12.04147pt on input line 153.
+LaTeX Font Info:    Font shape `TU/latinmodern-math.otf(3)/m/n' will be
+(Font)              scaled to size 8.42903pt on input line 153.
+LaTeX Font Info:    Font shape `TU/latinmodern-math.otf(3)/m/n' will be
+(Font)              scaled to size 6.02074pt on input line 153.
+LaTeX Font Info:    Trying to load font information for U+msa on input line 153
+.
+ (umsa.fd
+File: umsa.fd 2013/01/14 v3.01 AMS symbols A
+)
+(mt-msa.cfg
+File: mt-msa.cfg 2006/02/04 v1.1 microtype config. file: AMS symbols (a) (RS)
+)
+LaTeX Font Info:    Trying to load font information for U+msb on input line 153
+.
+ (umsb.fd
+File: umsb.fd 2013/01/14 v3.01 AMS symbols B
+) (mt-msb.cfg
+File: mt-msb.cfg 2005/06/01 v1.0 microtype config. file: AMS symbols (b) (RS)
+)
+LaTeX Font Info:    Font shape `TU/DejaVuSerif(0)/b/n' will be
+(Font)              scaled to size 10.95pt on input line 153.
+LaTeX Font Info:    Font shape `TU/DejaVuSansMono(0)/m/n' will be
+(Font)              scaled to size 10.07397pt on input line 160.
+LaTeX Font Info:    Font shape `TU/DejaVuSerif(0)/b/n' will be
+(Font)              scaled to size 10.0pt on input line 171.
+
+
+LaTeX Font Warning: Font shape `TU/DejaVuSerif(0)/m/it' undefined
+(Font)              using `TU/DejaVuSerif(0)/m/n' instead on input line 174.
+
+[1
+
+]
+LaTeX Font Info:    Font shape `TU/DejaVuSerif(1)/m/n' will be
+(Font)              scaled to size 10.0pt on input line 239.
+LaTeX Font Info:    Font shape `TU/DejaVuSerif(1)/m/n' will be
+(Font)              scaled to size 7.0pt on input line 239.
+LaTeX Font Info:    Font shape `TU/DejaVuSerif(1)/m/n' will be
+(Font)              scaled to size 5.0pt on input line 239.
+LaTeX Font Info:    Font shape `TU/DejaVuSerif(0)/m/n' will be
+(Font)              scaled to size 14.4pt on input line 263.
+LaTeX Font Info:    Font shape `TU/DejaVuSerif(0)/b/n' will be
+(Font)              scaled to size 14.4pt on input line 263.
+LaTeX Font Info:    Font shape `TU/DejaVuSerif(0)/m/it' will be
+(Font)              scaled to size 10.95pt on input line 268.
+ [2]
+LaTeX Font Info:    Font shape `TU/latinmodern-math.otf(1)/m/n' will be
+(Font)              scaled to size 9.23071pt on input line 274.
+LaTeX Font Info:    Font shape `TU/latinmodern-math.otf(1)/m/n' will be
+(Font)              scaled to size 6.59337pt on input line 274.
+LaTeX Font Info:    Font shape `TU/DejaVuSerif(1)/m/n' will be
+(Font)              scaled to size 10.95pt on input line 274.
+LaTeX Font Info:    Font shape `TU/DejaVuSerif(1)/m/n' will be
+(Font)              scaled to size 7.665pt on input line 274.
+LaTeX Font Info:    Font shape `TU/DejaVuSerif(1)/m/n' will be
+(Font)              scaled to size 5.475pt on input line 274.
+LaTeX Font Info:    Font shape `TU/latinmodern-math.otf(2)/m/n' will be
+(Font)              scaled to size 13.18808pt on input line 274.
+LaTeX Font Info:    Font shape `TU/latinmodern-math.otf(2)/m/n' will be
+(Font)              scaled to size 9.23164pt on input line 274.
+LaTeX Font Info:    Font shape `TU/latinmodern-math.otf(2)/m/n' will be
+(Font)              scaled to size 6.59404pt on input line 274.
+LaTeX Font Info:    Font shape `TU/latinmodern-math.otf(3)/m/n' will be
+(Font)              scaled to size 13.18541pt on input line 274.
+LaTeX Font Info:    Font shape `TU/latinmodern-math.otf(3)/m/n' will be
+(Font)              scaled to size 9.22977pt on input line 274.
+LaTeX Font Info:    Font shape `TU/latinmodern-math.otf(3)/m/n' will be
+(Font)              scaled to size 6.59271pt on input line 274.
+LaTeX Font Info:    Font shape `TU/DejaVuSerif(0)/m/n' will be
+(Font)              scaled to size 7.665pt on input line 276.
+LaTeX Font Info:    Font shape `TU/DejaVuSerif(0)/m/n' will be
+(Font)              scaled to size 5.475pt on input line 276.
+ [3] [4] [5]
+LaTeX Font Info:    Font shape `TU/DejaVuSerif(0)/b/n' will be
+(Font)              scaled to size 12.0pt on input line 508.
+ [6]
+Underfull \hbox (badness 1038) in paragraph at lines 552--573
+\TU/DejaVuSerif(1)/m/n/10.95 2016-07-01, at least one production file under the
+ v2 rule (dependency mani-
+ []
+
+
+Underfull \hbox (badness 1629) in paragraph at lines 552--573
+\TU/DejaVuSerif(1)/m/n/10.95 case (\TU/DejaVuSansMono(0)/m/n/10.95 out/repo_cou
+nts.json\TU/DejaVuSerif(1)/m/n/10.95 , field \TU/DejaVuSansMono(0)/m/n/10.95 el
+igible_capped\TU/DejaVuSerif(1)/m/n/10.95 ). 427 of those contributed
+ []
+
+
+Underfull \hbox (badness 1424) in paragraph at lines 552--573
+\TU/DejaVuSerif(1)/m/n/10.95 at least one scored case (3,752 cases in \TU/DejaV
+uSansMono(0)/m/n/10.95 out/matched.json\TU/DejaVuSerif(1)/m/n/10.95 ). The othe
+r nine
+ []
+
+
+Underfull \hbox (badness 5077) in paragraph at lines 552--573
+\TU/DejaVuSerif(1)/m/n/10.95 (casework/case-utilities-python, ezsystems/ezplatf
+orm-richtext, npm/node-semver,
+ []
+
+[7]
+Underfull \hbox (badness 3657) in paragraph at lines 639--644
+\TU/DejaVuSerif(1)/m/n/10.95 (\TU/DejaVuSansMono(0)/m/n/10.95 apache/airflow\TU
+/DejaVuSerif(1)/m/n/10.95 , \TU/DejaVuSansMono(0)/m/n/10.95 contao/contao\TU/De
+jaVuSerif(1)/m/n/10.95 , \TU/DejaVuSansMono(0)/m/n/10.95 craftcms/cms\TU/DejaVu
+Serif(1)/m/n/10.95 , \TU/DejaVuSansMono(0)/m/n/10.95 fasterxml/jackson-databind
+\TU/DejaVuSerif(1)/m/n/10.95 ,
+ []
+
+[8] [9] [10] [11] [12]
+LaTeX Font Info:    Font shape `TU/DejaVuSerif(0)/m/n' will be
+(Font)              scaled to size 7.0pt on input line 1006.
+LaTeX Font Info:    Font shape `TU/DejaVuSerif(0)/m/n' will be
+(Font)              scaled to size 5.0pt on input line 1006.
+ [13]
+Overfull \hbox (29.22473pt too wide) in paragraph at lines 1039--1041
+[]\TU/DejaVuSerif(0)/b/n/10.95 Table 2. \TU/DejaVuSerif(1)/m/n/10.95 Descriptiv
+e secondaries (not used in the decision rule). Source: \TU/DejaVuSansMono(0)/m/
+n/10.95 out/results.json\TU/DejaVuSerif(1)/m/n/10.95 . 
+ []
+
+[14]
+Overfull \hbox (52.95753pt too wide) in paragraph at lines 1175--1196
+\TU/DejaVuSansMono(0)/m/n/10.95 files/src/lib.rs \TU/DejaVuSerif(1)/m/n/10.95 a
+nd \TU/DejaVuSansMono(0)/m/n/10.95 actix-files/src/named.rs\TU/DejaVuSerif(1)/m
+/n/10.95 , with no test path; \TU/DejaVuSansMono(0)/m/n/10.95 out/label_key.SEA
+LED.json
+ []
+
+[15]
+Underfull \hbox (badness 1383) in paragraph at lines 1218--1225
+\TU/DejaVuSerif(1)/m/n/10.95 GATE0 is secondary and exploratory relative to \TU
+/DejaVuSansMono(0)/m/n/10.95 PREREG.md\TU/DejaVuSerif(1)/m/n/10.95 . The specif
+ication
+ []
+
+
+Underfull \hbox (badness 1057) in paragraph at lines 1218--1225
+\TU/DejaVuSerif(1)/m/n/10.95 (\TU/DejaVuSansMono(0)/m/n/10.95 GATE0.md\TU/DejaV
+uSerif(1)/m/n/10.95 , hashed in \TU/DejaVuSansMono(0)/m/n/10.95 GATE0.sha256 \T
+U/DejaVuSerif(1)/m/n/10.95 before any scoring) never changes the pre-
+ []
+
+[16]
+Overfull \hbox (55.39255pt too wide) in paragraph at lines 1299--1301
+[]\TU/DejaVuSerif(0)/b/n/10.95 Table 5. \TU/DejaVuSerif(1)/m/n/10.95 E1 primary
+ estimate and downgrade-only guards. Source: \TU/DejaVuSansMono(0)/m/n/10.95 de
+pth/out/e1_results.json\TU/DejaVuSerif(1)/m/n/10.95 . 
+ []
+
+[17] [18]
+Overfull \hbox (102.20268pt too wide) in paragraph at lines 1440--1440
+\TU/DejaVuSerif(1)/m/n/10 (NuGet+RubyGems+crates.io)|  
+ []
+
+
+Overfull \hbox (44.92055pt too wide) in paragraph at lines 1455--1458
+[]\TU/DejaVuSerif(0)/b/n/10.95 Table 7. \TU/DejaVuSerif(1)/m/n/10.95 E1 (MoreFi
+xes) by language family, descriptive. Source: \TU/DejaVuSansMono(0)/m/n/10.95 d
+epth/out/e2_results.json\TU/DejaVuSerif(1)/m/n/10.95 .
+ []
+
+[19]
+Overfull \hbox (14.12502pt too wide) in paragraph at lines 1518--1544
+[]\TU/DejaVuSerif(1)/m/n/10.95 The official figures behind that line, from \TU/
+DejaVuSansMono(0)/m/n/10.95 depth/out/e3_results.json\TU/DejaVuSerif(1)/m/n/10.
+95 , are $[][][] []
+ []
+
+[20]
+Overfull \hbox (45.94554pt too wide) in paragraph at lines 1578--1581
+[]\TU/DejaVuSerif(0)/b/n/10.95 Table 9. \TU/DejaVuSerif(1)/m/n/10.95 E3 label g
+ate (50 + 50 packets, seed 20261121). Source: \TU/DejaVuSansMono(0)/m/n/10.95 d
+epth/out/e3_results.json
+ []
+
+[21]
+Overfull \hbox (9.89334pt too wide) in paragraph at lines 1722--1727
+[]\TU/DejaVuSerif(1)/m/n/10.95 The weak any-author 7-day window is $[][][][][]$
+ $[][][][][][][] [][][][][][]$ (JSON $[][][][][][]$ $[][][][][][][][] [][][][][
+][][]$;
+ []
+
+[22]
+Underfull \hbox (badness 1584) in paragraph at lines 1728--1742
+\TU/DejaVuSerif(1)/m/n/10.95 it and keycloak/keycloak, and a guard estimate of 
+$[][][][][]$ $[][][][][][][] [][][][][][]$ (2,881
+ []
+
+
+Overfull \hbox (1.22932pt too wide) in paragraph at lines 1786--1786
+\TU/DejaVuSerif(1)/m/n/10 (repository- 
+ []
+
+[23] [24] [25]
+Underfull \hbox (badness 1242) in paragraph at lines 1953--1957
+[]\TU/DejaVuSerif(1)/m/n/10.95 OSV-recorded and MoreFixes-listed fixes may lean
+ toward reviewed, well-
+ []
+
+[26]
+Overfull \hbox (50.90527pt too wide) in paragraph at lines 2001--2011
+[]\TU/DejaVuSerif(1)/m/n/10.95 All nine result JSONs (the confirmatory \TU/Deja
+VuSansMono(0)/m/n/10.95 results.json\TU/DejaVuSerif(1)/m/n/10.95 , \TU/DejaVuSa
+nsMono(0)/m/n/10.95 a5_results.json \TU/DejaVuSerif(1)/m/n/10.95 and \TU/DejaVu
+SansMono(0)/m/n/10.95 gate0_results.json\TU/DejaVuSerif(1)/m/n/10.95 ,
+ []
+
+
+Overfull \hbox (0.46292pt too wide) in paragraph at lines 2001--2011
+\TU/DejaVuSerif(1)/m/n/10.95 and the DEPTH \TU/DejaVuSansMono(0)/m/n/10.95 e1_r
+esults.json\TU/DejaVuSerif(1)/m/n/10.95 , \TU/DejaVuSansMono(0)/m/n/10.95 e1_re
+port.json\TU/DejaVuSerif(1)/m/n/10.95 , \TU/DejaVuSansMono(0)/m/n/10.95 e1_head
+tree.json\TU/DejaVuSerif(1)/m/n/10.95 , \TU/DejaVuSansMono(0)/m/n/10.95 e2_resu
+lts.json\TU/DejaVuSerif(1)/m/n/10.95 ,
+ []
+
+
+Underfull \hbox (badness 2762) in paragraph at lines 2023--2036
+\TU/DejaVuSansMono(0)/m/n/10.95 run.py\TU/DejaVuSerif(1)/m/n/10.95 , \TU/DejaVu
+SansMono(0)/m/n/10.95 common_confirm.py\TU/DejaVuSerif(1)/m/n/10.95 , \TU/DejaV
+uSansMono(0)/m/n/10.95 decide.py\TU/DejaVuSerif(1)/m/n/10.95 , \TU/DejaVuSansMo
+no(0)/m/n/10.95 sample_confirm.py\TU/DejaVuSerif(1)/m/n/10.95 , \TU/DejaVuSansM
+ono(0)/m/n/10.95 LABELLING.md\TU/DejaVuSerif(1)/m/n/10.95 , \TU/DejaVuSansMono(
+0)/m/n/10.95 a5.py\TU/DejaVuSerif(1)/m/n/10.95 ,
+ []
+
+
+Overfull \hbox (58.73737pt too wide) in paragraph at lines 2037--2057
+[]\TU/DejaVuSerif(1)/m/n/10.95 The official DEPTH protocol and entry points are
+ \TU/DejaVuSansMono(0)/m/n/10.95 depth/DEPTH_PLAN.md\TU/DejaVuSerif(1)/m/n/10.9
+5 , \TU/DejaVuSansMono(0)/m/n/10.95 depth/DEPTH_PLAN.sha256\TU/DejaVuSerif(1)/m
+/n/10.95 ,
+ []
+
+
+Underfull \hbox (badness 2452) in paragraph at lines 2037--2057
+\TU/DejaVuSansMono(0)/m/n/10.95 depth/E3_PLAN.md \TU/DejaVuSerif(1)/m/n/10.95 (
+SHA256 \TU/DejaVuSansMono(0)/m/n/10.95 0e1a170a…29e8\TU/DejaVuSerif(1)/m/n/10.9
+5 ), \TU/DejaVuSansMono(0)/m/n/10.95 depth/decide_depth.py\TU/DejaVuSerif(1)/m/
+n/10.95 , \TU/DejaVuSansMono(0)/m/n/10.95 depth/e1.py\TU/DejaVuSerif(1)/m/n/10.
+95 ,
+ []
+
+[27] [28] [29]
+
+Package caption Warning: Unused \captionsetup[table] on input line 43.
+See the caption package documentation for explanation.
+
+[30] (PAPER.aux)
+
+LaTeX Font Warning: Some font shapes were not available, defaults substituted.
+
+ )
+Output written on PAPER.xdv (30 pages, 922016 bytes).

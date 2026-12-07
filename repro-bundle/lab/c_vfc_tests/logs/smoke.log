@@ -1,0 +1,75 @@
+extract done: repos 7 cases 84 controls 420 label_key sha256 c1dab7b8caeafb895d932cecdd59f032cfbda4adc1ec835162ffed5d269e6cd6
+{
+ "label_gate": {
+  "pass": true,
+  "acc_sec": [
+   1.0,
+   0.9286523998213857,
+   0.9999999999999999
+  ],
+  "acc_ctl": [
+   1.0,
+   0.9286523998213857,
+   0.9999999999999999
+  ],
+  "fn_gap": 0.0,
+  "reason": "ok"
+ },
+ "primary": {
+  "G": 0.05,
+  "lo": -0.0286,
+  "hi": 0.1334,
+  "n_cases": 84,
+  "n_repos": 7
+ },
+ "rates": {
+  "P_test_sec": 0.369,
+  "P_test_ctl": 0.419
+ },
+ "guards": {
+  "S1_author_3day_window": {
+   "G": 0.0762,
+   "lo": -0.0429,
+   "hi": 0.2048,
+   "n_cases": 84,
+   "n_repos": 7
+  },
+  "S2_issue_linked_controls": {
+   "G": 0.0761,
+   "lo": -0.0672,
+   "hi": 0.2477,
+   "n_cases": 69,
+   "n_repos": 7
+  },
+  "S3_leave_top5_repos": {
+   "G": 0.05,
+   "lo": -0.0833,
+   "hi": 0.1833,
+   "n_cases": 24,
+   "n_repos": 2
+  },
+  "S4_repo_equal_weight": {
+   "G": 0.05,
+   "lo": -0.0286,
+   "hi": 0.1334,
+   "n_repos": 7
+  }
+ },
+ "top5_repos_by_case_count": [
+  "synth/repo0",
+  "synth/repo1",
+  "synth/repo2",
+  "synth/repo3",
+  "synth/repo4"
+ ],
+ "realized_SE_vs_screen": {
+  "SE_realized": 0.0413,
+  "SE_screen_conservative": 0.0236
+ },
+ "decision": {
+  "call": "PIVOT",
+  "reason": "G=0.0500 CI [-0.0286,0.1334] meets neither line"
+ }
+}
+FINAL CALL: {'call': 'PIVOT', 'reason': 'G=0.0500 CI [-0.0286,0.1334] meets neither line'}
+SMOKE OK (synthetic repo; numbers meaningless): /tmp/vfc_smoke_kr4hkv0e

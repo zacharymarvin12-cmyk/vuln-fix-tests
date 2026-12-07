@@ -1,0 +1,27 @@
+{
+ "n_anchors": 15541,
+ "coverage": 1.0,
+ "n_y0_anchors": 7636,
+ "n_repos": 353,
+ "capture_real": 0.41199580932425356,
+ "capture_placebo": 0.3074908328968046,
+ "excess": 0.10450497642744892,
+ "excess_lo": 0.08534897914722608,
+ "excess_hi": 0.12734570580775192,
+ "false_capture_share": 0.7463445645263826,
+ "linked_share_of_captures": 0.1417673235855054,
+ "events_real_captures": 3146,
+ "events_placebo": 2348,
+ "B": 2000,
+ "seed": 20261122,
+ "gate": {
+  "pass": true,
+  "reason": "coverage 1.0000, excess CI-lo 0.0853 > 0"
+ },
+ "missing_anchors": 0,
+ "wall_s": 762,
+ "mem": {
+  "peak_rss_gb": 0.775,
+  "min_avail_gb": 7.443
+ }
+}

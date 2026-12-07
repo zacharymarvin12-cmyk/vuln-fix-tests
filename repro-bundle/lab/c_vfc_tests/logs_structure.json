@@ -1,0 +1,42 @@
+{
+ "advisories": 292947,
+ "advisories_with_fix_commit_by_eco": {
+  "npm": 4293,
+  "Maven": 3395,
+  "NuGet": 544,
+  "RubyGems": 678,
+  "PyPI": 8417,
+  "Go": 5604,
+  "crates.io": 962,
+  "Packagist": 3519
+ },
+ "distinct_fix_commits": 26129,
+ "distinct_repos": 5860,
+ "repos_ge3": 1611,
+ "repos_ge5": 900,
+ "commits_in_repos_ge3": 20896,
+ "top_repo_share": 0.0278,
+ "top5": [
+  [
+   "moodle/moodle",
+   727
+  ],
+  [
+   "openclaw/openclaw",
+   523
+  ],
+  [
+   "apache/tomcat",
+   513
+  ],
+  [
+   "tensorflow/tensorflow",
+   468
+  ],
+  [
+   "django/django",
+   373
+  ]
+ ],
+ "kish_neff_repos": 273.7
+}

@@ -1,0 +1,12 @@
+{
+ "peak_rss_bytes": 803008512,
+ "min_memavailable_bytes": 8444571648,
+ "max_procs_in_group": 5,
+ "samples": 169,
+ "done": true,
+ "wall_s": 974,
+ "cpu_s": 689,
+ "peak_rss_gb": 0.748,
+ "min_memavailable_gb": 7.865,
+ "updated": "Fri Nov 20 12:29:40 2026"
+}

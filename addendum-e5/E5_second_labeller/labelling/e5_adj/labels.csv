@@ -1,0 +1,20 @@
+id,label,reason
+A01,0,R3: only changes the expected exception type inside an existing test; no new case
+A02,1,R1: three new mocha it(...) blocks in test/vm.js not present among removed lines
+A03,1,R1/R4: new t.Run subtest added to TestPermanentDeletePost; runner reports subtests separately
+A04,1,R1/R12: new describe_* block with nested test function; file already uses pytest-describe describe_ convention so it is collected
+A05,1,R4: new row added to an existing PHPUnit data provider; runner gets a new case
+A06,1,R5 (+R14): replaceTeePointByVoltageLevelOnLineNbTest split into Nb1Test/Nb2Test and Nb1Test adds assertDoesNotThrow checks not previously present; packet truncated (38 files listed, 25 diffs) but one 1 is enough
+A07,0,R4/R6: changes values of an existing Go table row and an expected-config fixture string; no new row or test
+A08,1,R1/R7: new itTurbopackDev(...) test in server-hmr.test.ts (conditionally run, counts); other files are snapshot outputs (R6)
+A09,1,R1: four new pytest test_* functions added
+A10,1,R1: five new QUnit.test(...) cases added
+A11,1,R1: two new PHPUnit test_* methods in CreateUserTest
+A12,0,R2/R3 (+R6): existing it() renamed in place and its body edited (loop over loopback addresses, expected 401); plus mock-request helper change; no new case
+A13,1,R1: new test file with collected Minitest method test_render_with_relation_collection
+A14,1,R1: three new QUnit.test(...) cases added
+A15,0,R6/R11: only Dockerfile ENV syntax and a shell script changed; no test cases
+A16,1,R1: new describe block with three it() tests plus two new it() tests in ssrf-gate.test.ts
+A17,0,R11: new entry in tests/pathological/test.php cases array; standalone size-scaling script with no test-runner pattern (benchmark-like), plus convert.php helper (R6)
+A18,1,R1: new @Test method testSuccessfulParWithRequiredRequestUri in ParTest
+ATTEST,,I opened only files in labelling/e5_adj

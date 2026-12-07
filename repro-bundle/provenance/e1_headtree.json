@@ -1,0 +1,1517 @@
+{
+ "split": {
+  "C_Cpp": {
+   "repos": 99,
+   "with_test_path": 93,
+   "share": 0.9394
+  },
+  "other": {
+   "repos": 201,
+   "with_test_path": 180,
+   "share": 0.8955
+  }
+ },
+ "per_repo": {
+  "projectcapsule/capsule-proxy": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "kde/kdeconnect-kde": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": true
+  },
+  "arelle/arelle": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "jooby-project/jooby": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "python-hyper/hpack": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "rudderlabs/rudder-server": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "cloudamqp/lavinmq": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "open-telemetry/opentelemetry-dotnet": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "iahispano/applio": {
+   "ok": true,
+   "has_test_path": false,
+   "cfam": false
+  },
+  "drpaulbrewer/cumulative-distribution-function": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "ankitects/anki": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "diplodoc-platform/search-extension": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "theonedev/onedev": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "dfir-iris/iris-web": {
+   "ok": true,
+   "has_test_path": false,
+   "cfam": false
+  },
+  "nim-lang/nim": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "openmrs/openmrs-module-adminui": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "rpm-software-management/rpm": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": true
+  },
+  "element-hq/element-web": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "php/frankenphp": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "anchorcms/anchor-cms": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "nginxproxymanager/nginx-proxy-manager": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "tritonmc/triton": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "libexif/libexif": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": true
+  },
+  "atutor/atutor": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "memcached/memcached": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": true
+  },
+  "shopify/quilt": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "heimdal/heimdal": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": true
+  },
+  "vim/vim": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "karelzak/util-linux": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "sartlabs/osce-prep": {
+   "ok": true,
+   "has_test_path": false,
+   "cfam": false
+  },
+  "nicmx/fort-validator": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": true
+  },
+  "michaelrsweet/mxml": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": true
+  },
+  "proglottis/gpgme": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "tomwright/dasel": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "bytedance/deer-flow": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "kde/ark": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": true
+  },
+  "ratpack/ratpack": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "billz/raspap-webgui": {
+   "ok": true,
+   "has_test_path": false,
+   "cfam": false
+  },
+  "linux-pam/linux-pam": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": true
+  },
+  "apache/brpc": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": true
+  },
+  "hyperledger/fabric": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "windmill-labs/windmill": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "h2database/h2database": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "zencart/zencart": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "magnussolution/magnusbilling7": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "letta-ai/letta": {
+   "ok": true,
+   "has_test_path": false,
+   "cfam": false
+  },
+  "apache/logging-log4cxx": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": true
+  },
+  "artifexsoftware/mupdf": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": true
+  },
+  "chatwoot/chatwoot": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "net-snmp/net-snmp": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": true
+  },
+  "intel/openlldp": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": true
+  },
+  "weston-embedded/uc-ftps": {
+   "ok": true,
+   "has_test_path": false,
+   "cfam": true
+  },
+  "frappe/frappe": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "lyaobol/iotsec": {
+   "ok": true,
+   "has_test_path": false,
+   "cfam": false
+  },
+  "google/guava": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "zendesk/samlr": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "rubygems/rubygems.org": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "sssd/sssd": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": true
+  },
+  "apache/incubator-superset": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "frozencemetery/pesign": {
+   "ok": true,
+   "has_test_path": false,
+   "cfam": false
+  },
+  "fudforum/fudforum": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "node-formidable/formidable": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "knik0/faad2": {
+   "ok": true,
+   "has_test_path": false,
+   "cfam": true
+  },
+  "akrennmair/newsbeuter": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": true
+  },
+  "madler/zlib": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": true
+  },
+  "vmware/photon": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "humhub/humhub": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "eugeny/tabby": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "ultimatemember/ultimatemember": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "moinwiki/moin-1.9": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "greenshot/greenshot": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "jitsi/jitsi-meet": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "minetest/minetest": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": true
+  },
+  "file/file": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": true
+  },
+  "greenbone/gsa": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "dogtagpki/pki": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "crossbeam-rs/crossbeam": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "obgm/libcoap": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": true
+  },
+  "libraw/libraw": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": true
+  },
+  "libimobiledevice/libplist": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": true
+  },
+  "givanz/vvvebjs": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "bitcoinjs/tiny-secp256k1": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "jenkinsci/bitbucket-branch-source-plugin": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "kde/kate": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": true
+  },
+  "expressjs/express": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "gugoan/economizzer": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "zhblue/hustoj": {
+   "ok": true,
+   "has_test_path": false,
+   "cfam": false
+  },
+  "hap-wi/roxy-wi": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "erlyaws/yaws": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "3s3s/opentrade": {
+   "ok": true,
+   "has_test_path": false,
+   "cfam": false
+  },
+  "vancluever/z2d": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "eosphoros-ai/db-gpt": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "tclahr/uac": {
+   "ok": true,
+   "has_test_path": false,
+   "cfam": false
+  },
+  "exiv2/exiv2": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": true
+  },
+  "yubico/libu2f-host": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": true
+  },
+  "kindspells/astro-shield": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "wixtoolset/wix": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "zadewg/rius": {
+   "ok": true,
+   "has_test_path": false,
+   "cfam": false
+  },
+  "golioth/golioth-firmware-sdk": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": true
+  },
+  "nmap/nmap": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": true
+  },
+  "nolimits4web/swiper": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "nats-io/nats.deno": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "chocobozzz/peertube": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "koharin/koharin2": {
+   "ok": true,
+   "has_test_path": false,
+   "cfam": false
+  },
+  "danthedeckie/simpleeval": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "jasper-software/jasper": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": true
+  },
+  "aaron-junker/usoc": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "nvidia/nvflare": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "nabby27/cms": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "shevek/libspf2": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": true
+  },
+  "pluginsglpi/databaseinventory": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "zavy86/wikidocs": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "h2o/h2o": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": true
+  },
+  "dinhvh/libetpan": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": true
+  },
+  "tinyproxy/tinyproxy": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": true
+  },
+  "grafana/piechart-panel": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "clusterlabs/pcs": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "quarkiverse/quarkus-openapi-generator": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "acassen/keepalived": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": true
+  },
+  "getsimplecms/getsimplecms": {
+   "ok": true,
+   "has_test_path": false,
+   "cfam": false
+  },
+  "yeraze/ytnef": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "zabbix/zabbix": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "svgpp/svgpp": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": true
+  },
+  "b2evolution/b2evolution": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "facebook/fbthrift": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": true
+  },
+  "hashenudara/edoc-doctor-appointment-system": {
+   "ok": true,
+   "has_test_path": false,
+   "cfam": false
+  },
+  "firebirdsql/firebird": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": true
+  },
+  "requarks/wiki": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "apache/trafficserver": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": true
+  },
+  "troglobit/mini-snmpd": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": true
+  },
+  "hl7/fhir-ig-publisher": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "langgenius/dify": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "openscad/openscad": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": true
+  },
+  "freecad/freecad": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": true
+  },
+  "swoole/swoole-src": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": true
+  },
+  "cvat-ai/cvat": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "rawtherapee/rawtherapee": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": true
+  },
+  "ahmedadelfahim/express-xss-sanitizer": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "npm/arborist": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "google/asylo": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": true
+  },
+  "xiph/vorbis-tools": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": true
+  },
+  "falkordb/falkordb-browser": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "schismtracker/schismtracker": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": true
+  },
+  "qbittorrent/qbittorrent": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": true
+  },
+  "luajit/luajit": {
+   "ok": true,
+   "has_test_path": false,
+   "cfam": true
+  },
+  "stigtsp/net-cidr-lite": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "nghttp2/nghttp2": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": true
+  },
+  "dumbwareio/dumbdrop": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "meetecho/janus-gateway": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": true
+  },
+  "libgit2/libgit2": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": true
+  },
+  "docmost/docmost": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "kkos/oniguruma": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": true
+  },
+  "nextcloud/desktop": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": true
+  },
+  "hardysimpson/zlog": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": true
+  },
+  "wireapp/wire-server": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "pkgconf/pkgconf": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": true
+  },
+  "webmproject/libwebp": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": true
+  },
+  "python/cpython": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "polarnl/polarlearn": {
+   "ok": true,
+   "has_test_path": false,
+   "cfam": false
+  },
+  "michaelforney/samurai": {
+   "ok": true,
+   "has_test_path": false,
+   "cfam": true
+  },
+  "onlyoffice/server": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "shirasagi/shirasagi": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "cisco-talos/clamav": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": true
+  },
+  "eyesofnetworkcommunity/eonapi": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "pbatard/rufus": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": true
+  },
+  "drupal/drupal": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "polarssl/polarssl": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "vorner/arc-swap": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "gomarkdown/markdown": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "wireapp/wire-webapp": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "opengamepanel/ogp-website": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "autolab/autolab": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "jenkinsci/ansible-plugin": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "exponentcms/exponent-cms": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "capstone-engine/capstone": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": true
+  },
+  "tj-actions/branch-names": {
+   "ok": true,
+   "has_test_path": false,
+   "cfam": false
+  },
+  "simstudioai/sim": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "weidai11/cryptopp": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": true
+  },
+  "chamilo/chamilo-lms": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "getsentry/symbolicator": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "navigatecms/navigate-cms": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "apptainer/apptainer": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "sympa-community/sympa": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "wayned/rsync": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": true
+  },
+  "gwsw/less": {
+   "ok": true,
+   "has_test_path": false,
+   "cfam": true
+  },
+  "simonw/datasette": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "dcit/perl-cryptx": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "bbalet/jorani": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "ninenines/cowlib": {
+   "ok": true,
+   "has_test_path": false,
+   "cfam": false
+  },
+  "pete4abw/lrzip-next": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": true
+  },
+  "tbeu/matio": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": true
+  },
+  "openexr/openexr": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "viewvc/viewvc": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "discourse/discourse": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "mganss/htmlsanitizer": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "gitlabhq/gitlabhq": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "cri-o/cri-o": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "libarchive/libarchive": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": true
+  },
+  "sylabs/scs-library-client": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "factionsecurity/faction": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "jenkinsci/build-failure-analyzer-plugin": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "jasonraimondi/url-to-png": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "f/prompts.chat": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "kubernetes/kops": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "inspircd/inspircd": {
+   "ok": true,
+   "has_test_path": false,
+   "cfam": true
+  },
+  "freebsd/freebsd": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "idno/known": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "boonebgorges/invite-anyone": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "awslabs/aws-c-io": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": true
+  },
+  "canonical/lightdm": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": true
+  },
+  "rizinorg/rizin": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": true
+  },
+  "opencart/opencart": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "vaadin/flow": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "transmission/transmission": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": true
+  },
+  "toktok/c-toxcore": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": true
+  },
+  "mattermost/mattermost-plugin-jira": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "eclipse/openj9": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "hpjansson/chafa": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": true
+  },
+  "icsharpcode/sharpziplib": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "rundeck/rundeck": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "bitlbee/bitlbee": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": true
+  },
+  "unetworking/uwebsockets": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": true
+  },
+  "ubuntu/authd": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "libsixel/libsixel": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": true
+  },
+  "containers/bubblewrap": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": true
+  },
+  "enonic/xp": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "aerospike/aerospike-client-java": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "httpie/httpie": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "apache/druid": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "prestashop/blockreassurance": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "bigprof-software/online-invoicing-system": {
+   "ok": true,
+   "has_test_path": false,
+   "cfam": false
+  },
+  "d8ahazard/flextv": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "xoops/xoopscore25": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "michaelrsweet/pdfio": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": true
+  },
+  "owasp-modsecurity/modsecurity": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": true
+  },
+  "kubernetes-incubator/cri-o": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "rabbitmq/rabbitmq-server": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "mikro-orm/mikro-orm": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "icinga/icingaweb2": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "spray/spray-json": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "tznb1/twonav": {
+   "ok": true,
+   "has_test_path": false,
+   "cfam": false
+  },
+  "opcfoundation/ua-.netstandard": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "nextcloud/richdocuments": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "yaml/pyyaml": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "simplesamlphp/xml-security": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "chocolate-doom/chocolate-doom": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": true
+  },
+  "podofo/podofo": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": true
+  },
+  "valvesoftware/gamenetworkingsockets": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": true
+  },
+  "jenkinsci/bitbucket-oauth-plugin": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "hoppscotch/hoppscotch": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "mtrojnar/osslsigncode": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": true
+  },
+  "sillytavern/sillytavern": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "argoproj/argo-events": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "openshift/origin": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "bluez/bluez": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": true
+  },
+  "tatsuhiro-t/nghttp2": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "nektos/act": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "irontec/sngrep": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": true
+  },
+  "lizardbyte/sunshine": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": true
+  },
+  "bludit/bludit": {
+   "ok": true,
+   "has_test_path": false,
+   "cfam": false
+  },
+  "fail2ban/fail2ban": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "smartstore/smartstorenet": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "sysstat/sysstat": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": true
+  },
+  "arangodb/arangodb": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": true
+  },
+  "vi39/webmin-2.100": {
+   "ok": true,
+   "has_test_path": false,
+   "cfam": false
+  },
+  "dmtf/libspdm": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": true
+  },
+  "ysurac/flightairmap": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "libjpeg-turbo/libjpeg-turbo": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": true
+  },
+  "coreshop/coreshop": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "assimp/assimp": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": true
+  },
+  "notrinos/notrinoserp": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "ether/etherpad-lite": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "201206030/novel-plus": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "openxiangshan/nemu": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": true
+  },
+  "openwrt/routing": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "russellhaering/gosaml2": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "freeopcua/opcua-asyncio": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "zcaceres/markdownify-mcp": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "exim/exim": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": true
+  },
+  "vcftools/vcftools": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": true
+  },
+  "eclipse-ee4j/mojarra": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "containers/crun": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": true
+  },
+  "os4ed/opensis-responsive-design": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "nextcloud/circles": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "docker/docker-ce": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "pingcap/tidb": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "eclipse-omr/omr": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": true
+  },
+  "httplib2/httplib2": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "open-metadata/openmetadata": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "morethanwords/tweb": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "lambda-science/impatient": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "ledgersmb/ledgersmb": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "nixos/patchelf": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": true
+  },
+  "freetype/freetype": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": true
+  },
+  "wireapp/wire-ios": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "adminerevo/adminerevo": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "snyk/cli": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "lookyloo/lookyloo": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "tinytag/tinytag": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  },
+  "folio-org/raml-module-builder": {
+   "ok": true,
+   "has_test_path": true,
+   "cfam": false
+  }
+ },
+ "ls_tree_failures": 0
+}

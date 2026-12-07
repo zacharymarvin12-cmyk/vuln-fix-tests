@@ -1,0 +1,73 @@
+{
+ "label_gate": {
+  "pass": true,
+  "acc_sec": 0.9,
+  "acc_ctl": 0.94,
+  "fn_gap": 0.0314,
+  "fp_gap": 0.0,
+  "reason": "gate pass"
+ },
+ "label_counts": {
+  "sec": {
+   "correct": 45,
+   "n": 50,
+   "fn": 5,
+   "pos": 39,
+   "fp": 0,
+   "neg": 11
+  },
+  "ctl": {
+   "correct": 47,
+   "n": 50,
+   "fn": 3,
+   "pos": 31,
+   "fp": 0,
+   "neg": 19
+  }
+ },
+ "joint": {
+  "D_new": {
+   "D": 0.1696,
+   "lo": 0.1433,
+   "hi": 0.1964
+  },
+  "D": {
+   "D": 0.141,
+   "lo": 0.1125,
+   "hi": 0.1697
+  },
+  "D_other": {
+   "D": -0.0286,
+   "lo": -0.0495,
+   "hi": -0.0083
+  },
+  "share": {
+   "D": 1.2027,
+   "lo": 1.0516,
+   "hi": 1.3997
+  }
+ },
+ "fe_guard": {
+  "D": 0.1403,
+  "lo": 0.1139,
+  "hi": 0.1653,
+  "n_rows": 15541,
+  "n_repos": 374
+ },
+ "share_wording": "mainly new tests (share 1.20, 95% CI 1.05-1.40)",
+ "descriptive": {
+  "D_new_via_a_only (new test files)": {
+   "D": 0.0696,
+   "lo": 0.0501,
+   "hi": 0.0899
+  },
+  "P_newtest_sec": 0.4847,
+  "P_newtest_ctl": 0.3151,
+  "n_cases": 3031,
+  "n_repos": 374
+ },
+ "decision": {
+  "call": "GO",
+  "reason": "Dnew 0.1696 CI-lo 0.1433 > 0, FE guard passes"
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "frame_repos_ge5": 900,
+ "R100_p0.3_tau0.15": {
+  "n_sec_commits": 1360,
+  "SE_commitweighted": 0.0226,
+  "SE_repoequal": 0.0224
+ },
+ "R100_p0.3_tau0.25": {
+  "n_sec_commits": 1360,
+  "SE_commitweighted": 0.033,
+  "SE_repoequal": 0.03
+ },
+ "R100_p0.5_tau0.15": {
+  "n_sec_commits": 1360,
+  "SE_commitweighted": 0.0234,
+  "SE_repoequal": 0.0236
+ },
+ "R100_p0.5_tau0.25": {
+  "n_sec_commits": 1360,
+  "SE_commitweighted": 0.0335,
+  "SE_repoequal": 0.0309
+ },
+ "R200_p0.3_tau0.15": {
+  "n_sec_commits": 2551,
+  "SE_commitweighted": 0.016,
+  "SE_repoequal": 0.0159
+ },
+ "R200_p0.3_tau0.25": {
+  "n_sec_commits": 2551,
+  "SE_commitweighted": 0.0232,
+  "SE_repoequal": 0.0213
+ },
+ "R200_p0.5_tau0.15": {
+  "n_sec_commits": 2551,
+  "SE_commitweighted": 0.0166,
+  "SE_repoequal": 0.0167
+ },
+ "R200_p0.5_tau0.25": {
+  "n_sec_commits": 2551,
+  "SE_commitweighted": 0.0236,
+  "SE_repoequal": 0.0219
+ }
+}

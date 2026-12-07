@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this software or paper, please cite it as below."
+title: "Vulnerability-Fix Commits Change Test Files More Often than Matched Issue- or PR-Referencing Fixes: A Pre-registered Confirmation"
+type: software
+authors:
+  - family-names: Marvin
+    given-names: Zachary
+license: MIT
+date-released: "2026-12-07"
+year: 2026
+# TODO at push time: add url and repository-code (GitHub URL not set in this local release candidate).
+# The paper text is licensed CC BY 4.0 (see LICENSE-paper); this file records the software licence (MIT).

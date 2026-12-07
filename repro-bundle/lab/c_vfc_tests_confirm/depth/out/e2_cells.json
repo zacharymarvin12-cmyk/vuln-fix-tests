@@ -1,0 +1,37 @@
+{
+ "cells": {
+  "Go": {
+   "cases": 474,
+   "repos": 67
+  },
+  "Maven": {
+   "cases": 376,
+   "repos": 56
+  },
+  "NuGet": {
+   "cases": 52,
+   "repos": 6
+  },
+  "Packagist": {
+   "cases": 571,
+   "repos": 55
+  },
+  "PyPI": {
+   "cases": 752,
+   "repos": 82
+  },
+  "RubyGems": {
+   "cases": 60,
+   "repos": 16
+  },
+  "crates.io": {
+   "cases": 97,
+   "repos": 13
+  },
+  "npm": {
+   "cases": 649,
+   "repos": 79
+  }
+ },
+ "repos_with_multiple_ecosystems": 18
+}

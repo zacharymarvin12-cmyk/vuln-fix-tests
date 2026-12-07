@@ -1,0 +1,25 @@
+{
+ "label": "POST-HOC S3 with confirmatory top-5",
+ "top5": [
+  "apache/airflow",
+  "contao/contao",
+  "craftcms/cms",
+  "fasterxml/jackson-databind",
+  "getgrav/grav"
+ ],
+ "est": {
+  "D": 0.12031916119368591,
+  "lo": 0.09699869048427073,
+  "hi": 0.14543143585004414,
+  "n_cases": 2893,
+  "n_repos": 369,
+  "p_sec": 0.8040096785343933,
+  "p_ctl": 0.6836905173407074
+ },
+ "guard_pass": true,
+ "wall_s": 483,
+ "mem": {
+  "peak_rss_gb": 0.767,
+  "min_avail_gb": 9.929
+ }
+}

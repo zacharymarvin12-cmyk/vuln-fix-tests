@@ -1,0 +1,154 @@
+extract done: repos 30 cases 750 controls_issue 3750 controls_allfix 3750 label_key sha256 d14047cff0a74ec245a0e6975c6355935ef2655d5e794324b2a519dff413791c
+{
+ "primary_D_issue_linked": {
+  "D": 0.2979,
+  "lo": 0.2843,
+  "hi": 0.3107,
+  "n_cases": 750,
+  "n_repos": 30,
+  "p_sec": 0.6,
+  "p_ctl": 0.3021
+ },
+ "guards": {
+  "S1_author_3day_window": {
+   "D": 0.2957,
+   "lo": 0.2824,
+   "hi": 0.3099,
+   "n_cases": 750,
+   "n_repos": 30,
+   "p_sec": 0.6013,
+   "p_ctl": 0.3056
+  },
+  "S3_leave_top5_repos": {
+   "D": 0.3005,
+   "lo": 0.2854,
+   "hi": 0.3152,
+   "n_cases": 625,
+   "n_repos": 25,
+   "p_sec": 0.6,
+   "p_ctl": 0.2995
+  },
+  "S4_repo_equal_weight": {
+   "D": 0.2979,
+   "lo": 0.2843,
+   "hi": 0.3107,
+   "n_repos": 30
+  }
+ },
+ "top5_repos_by_cases": [
+  "synth/r0",
+  "synth/r1",
+  "synth/r10",
+  "synth/r11",
+  "synth/r12"
+ ],
+ "label_gate": {
+  "pass": true,
+  "acc_sec": [
+   1.0,
+   0.9398281469657729,
+   1.0
+  ],
+  "acc_ctl": [
+   1.0,
+   0.9398281469657729,
+   1.0
+  ],
+  "fn_gap": 0.0,
+  "fp_gap": 0.0,
+  "se_sec": 1.0,
+  "sp_sec": 1.0,
+  "se_ctl": 1.0,
+  "sp_ctl": 1.0,
+  "reason": "ok"
+ },
+ "label_counts": {
+  "sec": {
+   "correct": 60,
+   "n": 60,
+   "fn": 0,
+   "pos": 38,
+   "fp": 0,
+   "neg": 22
+  },
+  "ctl": {
+   "correct": 60,
+   "n": 60,
+   "fn": 0,
+   "pos": 22,
+   "fp": 0,
+   "neg": 38
+  }
+ },
+ "descriptive": {
+  "D_allfix_controls_v2rule (first-study primary construction, sign sec-ctl)": {
+   "D": 0.2941,
+   "lo": 0.2787,
+   "hi": 0.3083,
+   "n_cases": 750,
+   "n_repos": 30,
+   "p_sec": 0.6,
+   "p_ctl": 0.3059
+  },
+  "D_S2filter_v2rule (first-study S2 construction)": {
+   "D": 0.2927,
+   "lo": 0.2742,
+   "hi": 0.3103,
+   "n_cases": 750,
+   "n_repos": 30,
+   "p_sec": 0.6,
+   "p_ctl": 0.3073
+  },
+  "D_issue_linked_v1rule (first-study path rule, no inline)": {
+   "D": -0.0101,
+   "lo": -0.0451,
+   "hi": 0.0245,
+   "n_cases": 750,
+   "n_repos": 30,
+   "p_sec": 0.292,
+   "p_ctl": 0.3021
+  },
+  "D_issue_linked_pathv2_no_inline": {
+   "D": -0.0101,
+   "lo": -0.0451,
+   "hi": 0.0245,
+   "n_cases": 750,
+   "n_repos": 30,
+   "p_sec": 0.292,
+   "p_ctl": 0.3021
+  },
+  "D_issue_linked_osv_FIX_type_cases": {
+   "D": 0.2979,
+   "lo": 0.2843,
+   "hi": 0.3107,
+   "n_cases": 750,
+   "n_repos": 30,
+   "p_sec": 0.6,
+   "p_ctl": 0.3021
+  },
+  "D_issue_linked_nonmerge_cases": {
+   "D": 0.2979,
+   "lo": 0.2843,
+   "hi": 0.3107,
+   "n_cases": 750,
+   "n_repos": 30,
+   "p_sec": 0.6,
+   "p_ctl": 0.3021
+  },
+  "D_corrected_rogan_gladen (50-60 item Se/Sp; sanity only)": 0.29790000000000005,
+  "inline_rule_flips_0_to_1": {
+   "sec": 231,
+   "ctl_issue": 0
+  },
+  "realized_SE_primary": 0.0067,
+  "screen_SE_projection": 0.0169,
+  "cases_total": 750,
+  "cases_without_issue_control": 0
+ },
+ "decision": {
+  "call": "GO",
+  "reason": "D=0.2979, CI-lo 0.2843>0, gate and guards pass"
+ }
+}
+FINAL CALL: {'call': 'GO', 'reason': 'D=0.2979, CI-lo 0.2843>0, gate and guards pass'}
+SMOKE[go] expected GO, got GO; inline flips (sec) 231; primary {'D': 0.2979, 'lo': np.float64(0.2843), 'hi': np.float64(0.3107), 'n_cases': 750, 'n_repos': 30, 'p_sec': 0.6, 'p_ctl': 0.3021} -> PASS (synthetic only)

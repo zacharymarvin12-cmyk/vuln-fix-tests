@@ -1,0 +1,7 @@
+primary cases 3031 repos 374 kish n_eff repos 202.6 top repo share 0.01
+controls in primary 12510
+primary {'D': 0.141, 'lo': 0.1125, 'hi': 0.1697, 'n_cases': 3031, 'n_repos': 374, 'p_sec': 0.6269, 'p_ctl': 0.4858}
+S1 {'D': 0.1031, 'lo': 0.0804, 'hi': 0.1257, 'n_cases': 3031, 'n_repos': 374, 'p_sec': 0.8011, 'p_ctl': 0.698}
+SE primary 0.0146 SE S1 0.0116
+sec y=1 1900 y=0 1131
+S1-implied flips sec ~ 528 ctl ~ 2655

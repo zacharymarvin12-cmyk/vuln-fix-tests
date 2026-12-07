@@ -1,0 +1,1 @@
+score exit 0 (7:46 AM ET) gate0 exit 0 mode nolock_A6 at Fri Nov 20 09:41:24 EST 2026

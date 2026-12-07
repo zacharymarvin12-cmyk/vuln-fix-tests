@@ -1,0 +1,28 @@
+{
+ "text_pairs": [
+  [
+   "paper/PAPER.md",
+   "repro-bundle/PAPER.md"
+  ],
+  [
+   "paper/PAPER.tex",
+   "repro-bundle/PAPER.tex"
+  ],
+  [
+   "addendum-e5/ADDENDUM_E5.md",
+   "addendum-e5/ADDENDUM_E5.reviewed.md"
+  ]
+ ],
+ "pdf_pair": [
+  "paper/PAPER.pdf",
+  "repro-bundle/PAPER.pdf"
+ ],
+ "allowed_added_numbers": [
+  "2026",
+  "4.0",
+  "4"
+ ],
+ "pdf_repeated_header_lines": [
+  "Estimate 𝐷 95% CI Cases / repos 𝑃 (sec) 𝑃 (ctl)"
+ ]
+}

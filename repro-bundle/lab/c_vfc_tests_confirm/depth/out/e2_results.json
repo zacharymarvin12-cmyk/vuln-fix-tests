@@ -1,0 +1,256 @@
+{
+ "confirmatory_by_ecosystem": {
+  "cells": {
+   "Go": {
+    "D": 0.1604,
+    "lo": 0.1058,
+    "hi": 0.213,
+    "n_cases": 474,
+    "n_repos": 67
+   },
+   "Maven": {
+    "D": 0.1626,
+    "lo": 0.0561,
+    "hi": 0.2505,
+    "n_cases": 376,
+    "n_repos": 56
+   },
+   "Other": {
+    "D": 0.1732,
+    "lo": 0.0969,
+    "hi": 0.2609,
+    "n_cases": 209,
+    "n_repos": 35
+   },
+   "Packagist": {
+    "D": 0.0407,
+    "lo": -0.0074,
+    "hi": 0.0957,
+    "n_cases": 571,
+    "n_repos": 55
+   },
+   "PyPI": {
+    "D": 0.1721,
+    "lo": 0.1118,
+    "hi": 0.2382,
+    "n_cases": 752,
+    "n_repos": 82
+   },
+   "npm": {
+    "D": 0.1562,
+    "lo": 0.1003,
+    "hi": 0.2103,
+    "n_cases": 649,
+    "n_repos": 79
+   }
+  },
+  "loo": {
+   "Go": {
+    "D": 0.1374,
+    "lo": 0.1055,
+    "hi": 0.1683,
+    "n_cases": 2557,
+    "n_repos": 307
+   },
+   "Maven": {
+    "D": 0.138,
+    "lo": 0.1094,
+    "hi": 0.167,
+    "n_cases": 2655,
+    "n_repos": 318
+   },
+   "Other": {
+    "D": 0.1386,
+    "lo": 0.1088,
+    "hi": 0.1677,
+    "n_cases": 2822,
+    "n_repos": 339
+   },
+   "Packagist": {
+    "D": 0.1643,
+    "lo": 0.1343,
+    "hi": 0.1954,
+    "n_cases": 2460,
+    "n_repos": 319
+   },
+   "PyPI": {
+    "D": 0.1307,
+    "lo": 0.0999,
+    "hi": 0.1613,
+    "n_cases": 2279,
+    "n_repos": 292
+   },
+   "npm": {
+    "D": 0.1369,
+    "lo": 0.1057,
+    "hi": 0.1703,
+    "n_cases": 2382,
+    "n_repos": 295
+   }
+  },
+  "pooled": {
+   "D": 0.141,
+   "lo": 0.1125,
+   "hi": 0.1697,
+   "n_cases": 3031,
+   "n_repos": 374
+  },
+  "evaluable": [
+   "Go",
+   "Maven",
+   "Other",
+   "Packagist",
+   "PyPI",
+   "npm"
+  ],
+  "fail_minimums": {},
+  "decision": {
+   "evaluable": [
+    "Go",
+    "Maven",
+    "Other",
+    "Packagist",
+    "PyPI",
+    "npm"
+   ],
+   "holm_p": {
+    "Go": 0.0,
+    "npm": 0.0,
+    "PyPI": 0.0,
+    "Other": 0.0001,
+    "Maven": 0.0021,
+    "Packagist": 0.1218
+   },
+   "Q": 16.748,
+   "Q_dof": 5,
+   "Q_p": 0.005,
+   "heterogeneous": true,
+   "call": "GO",
+   "reason": "all 6 cells D > 0; Holm-significant in ['Go', 'Maven', 'Other', 'PyPI', 'npm']"
+  },
+  "raw_p": {
+   "Go": 0.0,
+   "Maven": 0.00104,
+   "Other": 3e-05,
+   "Packagist": 0.12175,
+   "PyPI": 0.0,
+   "npm": 0.0
+  },
+  "reversals_holm_sig": []
+ },
+ "E1_by_language_family": {
+  "cells": {
+   "C/C++": {
+    "D": 0.0803,
+    "lo": 0.0214,
+    "hi": 0.1416,
+    "n_cases": 353,
+    "n_repos": 64
+   },
+   "Go": {
+    "D": 0.0673,
+    "lo": -0.0951,
+    "hi": 0.246,
+    "n_cases": 26,
+    "n_repos": 12
+   },
+   "JS/TS": {
+    "D": 0.0821,
+    "lo": -0.046,
+    "hi": 0.1969,
+    "n_cases": 96,
+    "n_repos": 24
+   },
+   "Java/Kotlin": {
+    "D": 0.0428,
+    "lo": -0.1135,
+    "hi": 0.1951,
+    "n_cases": 51,
+    "n_repos": 16
+   },
+   "Other": {
+    "D": 0.1047,
+    "lo": -0.0053,
+    "hi": 0.2147,
+    "n_cases": 214,
+    "n_repos": 38
+   },
+   "PHP": {
+    "D": -0.0135,
+    "lo": -0.0349,
+    "hi": 0.0,
+    "n_cases": 89,
+    "n_repos": 16
+   },
+   "Python": {
+    "D": 0.1965,
+    "lo": -0.0138,
+    "hi": 0.2819,
+    "n_cases": 85,
+    "n_repos": 15
+   }
+  },
+  "loo": {
+   "C/C++": {
+    "D": 0.0886,
+    "lo": 0.0259,
+    "hi": 0.1489,
+    "n_cases": 561,
+    "n_repos": 121
+   },
+   "Other": {
+    "D": 0.0795,
+    "lo": 0.0335,
+    "hi": 0.1239,
+    "n_cases": 700,
+    "n_repos": 147
+   }
+  },
+  "pooled": {
+   "D": 0.0854,
+   "lo": 0.0416,
+   "hi": 0.1303,
+   "n_cases": 914,
+   "n_repos": 185
+  },
+  "evaluable": [
+   "C/C++",
+   "Other"
+  ],
+  "fail_minimums": {
+   "Go": {
+    "n_cases": 26,
+    "n_repos": 12
+   },
+   "JS/TS": {
+    "n_cases": 96,
+    "n_repos": 24
+   },
+   "Java/Kotlin": {
+    "n_cases": 51,
+    "n_repos": 16
+   },
+   "PHP": {
+    "n_cases": 89,
+    "n_repos": 16
+   },
+   "Python": {
+    "n_cases": 85,
+    "n_repos": 15
+   }
+  },
+  "decision": {
+   "call": "NOT_EVALUABLE",
+   "reason": "2 evaluable cells < 4",
+   "evaluable": [
+    "C/C++",
+    "Other"
+   ]
+  },
+  "raw_p": {
+   "C/C++": 0.00882,
+   "Other": 0.0621
+  },
+  "reversals_holm_sig": []
+ }
+}

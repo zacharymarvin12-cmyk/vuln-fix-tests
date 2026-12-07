@@ -1,0 +1,136 @@
+{
+ "primary_D_issue_linked": {
+  "D": 0.0854,
+  "lo": 0.0416,
+  "hi": 0.1303,
+  "n_cases": 914,
+  "n_repos": 185,
+  "p_sec": 0.2834,
+  "p_ctl": 0.198
+ },
+ "guards": {
+  "S1": {
+   "D": 0.0523,
+   "lo": 0.0103,
+   "hi": 0.0943,
+   "n_cases": 914,
+   "n_repos": 185,
+   "p_sec": 0.4519,
+   "p_ctl": 0.3996
+  },
+  "S3": {
+   "D": 0.0717,
+   "lo": 0.0351,
+   "hi": 0.107,
+   "n_cases": 771,
+   "n_repos": 180,
+   "p_sec": 0.2503,
+   "p_ctl": 0.1786
+  },
+  "S4": {
+   "D": 0.0813,
+   "lo": 0.0382,
+   "hi": 0.126,
+   "n_repos": 185
+  },
+  "S5": {
+   "D": 0.136,
+   "lo": 0.0729,
+   "hi": 0.1942,
+   "n_cases": 474,
+   "n_repos": 127,
+   "p_sec": 0.3776,
+   "p_ctl": 0.2417
+  }
+ },
+ "top5_repos_by_cases": [
+  "discourse/discourse",
+  "python/cpython",
+  "openexr/openexr",
+  "assimp/assimp",
+  "exiv2/exiv2"
+ ],
+ "reference_D_confirmatory": 0.141,
+ "descriptive": {
+  "D_allfix_controls": {
+   "D": 0.0663,
+   "lo": 0.0378,
+   "hi": 0.0963,
+   "n_cases": 1512,
+   "n_repos": 261,
+   "p_sec": 0.2401,
+   "p_ctl": 0.1738
+  },
+  "D_v1_rule": {
+   "D": 0.079,
+   "lo": 0.0372,
+   "hi": 0.1232,
+   "n_cases": 914,
+   "n_repos": 185,
+   "p_sec": 0.2637,
+   "p_ctl": 0.1847
+  },
+  "D_pathv2_no_inline": {
+   "D": 0.0858,
+   "lo": 0.042,
+   "hi": 0.1307,
+   "n_cases": 914,
+   "n_repos": 185,
+   "p_sec": 0.2834,
+   "p_ctl": 0.1975
+  },
+  "D_direct_score1337_cases": {
+   "D": 0.136,
+   "lo": 0.0729,
+   "hi": 0.1942,
+   "n_cases": 474,
+   "n_repos": 127,
+   "p_sec": 0.3776,
+   "p_ctl": 0.2417
+  },
+  "D_prospector_score65to240_cases": {
+   "D": 0.0309,
+   "lo": -0.0152,
+   "hi": 0.082,
+   "n_cases": 440,
+   "n_repos": 117,
+   "p_sec": 0.1818,
+   "p_ctl": 0.1509
+  },
+  "D_C_Cpp_repos": {
+   "D": 0.0803,
+   "lo": 0.0214,
+   "hi": 0.1416,
+   "n_cases": 353,
+   "n_repos": 64,
+   "p_sec": 0.1785,
+   "p_ctl": 0.0982
+  },
+  "D_non_C_Cpp_repos": {
+   "D": 0.0886,
+   "lo": 0.0259,
+   "hi": 0.1489,
+   "n_cases": 561,
+   "n_repos": 121,
+   "p_sec": 0.3494,
+   "p_ctl": 0.2608
+  },
+  "D_nonmerge_cases": {
+   "D": 0.0746,
+   "lo": 0.0305,
+   "hi": 0.1186,
+   "n_cases": 848,
+   "n_repos": 179,
+   "p_sec": 0.2795,
+   "p_ctl": 0.2049
+  },
+  "confirmatory_0.141_inside_CI": false,
+  "realized_SE": 0.0226,
+  "cases_total": 1512,
+  "cases_without_issue_control": 598
+ },
+ "decision": {
+  "call": "GO",
+  "reason": "D 0.0854 [0.0416, 0.1303] >= 0.0705, CI-lo > 0, guards pass"
+ }
+}

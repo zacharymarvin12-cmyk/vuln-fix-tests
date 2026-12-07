@@ -1,0 +1,28 @@
+{
+ "call": "GO",
+ "outcome_type": "GO",
+ "safe_line": "In 185 open-source repos outside the original study's sample, CVE-fix commits listed in MoreFixes changed test files in the same commit about 9 points more often than comparable issue- or PR-referencing fix commits in the same repos (28% vs 20%; 95% CI 4 to 13 points). This describes commit practice, not test quality or cause.",
+ "E1b_headtree": {
+  "C_Cpp": {
+   "repos": 99,
+   "with_test_path": 93,
+   "share": 0.9394
+  },
+  "other": {
+   "repos": 201,
+   "with_test_path": 180,
+   "share": 0.8955
+  }
+ },
+ "E1b_ls_tree_failures": 0,
+ "E1c_S5": {
+  "n_cases": 474,
+  "n_repos": 127,
+  "D": 0.136,
+  "lo": 0.0729,
+  "hi": 0.1942,
+  "SE": 0.0309,
+  "share_of_primary_cases": 0.5186
+ },
+ "note": "reporting only (AMENDMENTS E1-a/b/c); the call is decide_depth.e1_decide unchanged"
+}
