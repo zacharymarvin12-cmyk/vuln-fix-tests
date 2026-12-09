@@ -64,6 +64,8 @@ The clone-reading stages (`a5_candidates`, the E1 HEAD-tree recompute, E3 disclo
 and raw exports; `repro-bundle/lab/c_vfc_tests_confirm/repro/fetch_data.sh` re-creates them (network, several GB). Their cached
 outputs are used otherwise, and the run labels them as cached.
 
+Run it with `PYTHONUNBUFFERED` unset (`env -u PYTHONUNBUFFERED ./scripts/reproduce.sh`): the frozen `repro-bundle/run_all.sh` pipes `check_match.py | head -1`, which fails with `BrokenPipeError` when Python stdout is unbuffered.
+
 ## Rebuild the public PDF
 
 ```bash
@@ -71,6 +73,8 @@ cd paper && ./build.sh     # pandoc 3.14 + tectonic 0.17.0; SOURCE_DATE_EPOCH=17
 ```
 
 Two offline builds were byte-identical (sha256 in `MANIFEST.md`).
+
+pandoc 3.14 is required: download `pandoc-3.14-linux-amd64.tar.gz` from https://github.com/jgm/pandoc/releases/tag/3.14 (sha256 c5f4720cdefb3f7bdc5d07202ef579feef0d1370773c873804dd8fdaa8c4f1b8), put `pandoc-3.14/bin` on PATH; with pandoc 3.14 and tectonic 0.17.0 the PDF rebuilds byte for byte (sha256 c4c074ce...692a).
 
 ## Historical labels inside repro-bundle/
 
